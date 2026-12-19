@@ -6,9 +6,22 @@ function updateThemeIcon(){const dark=root.dataset.theme==='dark';themeToggle.te
 updateThemeIcon();
 themeToggle.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('hybrid-theme',root.dataset.theme);updateThemeIcon()});
 
-/* Ocultar/mostrar todos los paneles secundarios; el perfil central permanece visible. */
+/* Ocultar/mostrar todos los paneles secundarios; el perfil central permanece visible. 
 const collapseToggle=document.getElementById('collapseToggle');
-collapseToggle.addEventListener('click',()=>{const closed=document.body.classList.toggle('dashboard-collapsed');collapseToggle.setAttribute('aria-expanded',String(!closed));collapseToggle.querySelector('span').textContent=closed?'SHOW COMMUNITY PANELS':'HIDE COMMUNITY PANELS'});
+collapseToggle.addEventListener('click',()=>{const closed=document.body.classList.toggle('dashboard-collapsed');collapseToggle.setAttribute('aria-expanded',String(!closed));collapseToggle.querySelector('span').textContent=closed?'SHOW COMMUNITY PANELS':'HIDE COMMUNITY PANELS'});*/
+
+/* Ocultar/mostrar paneles secundarios */
+const collapseToggle = document.getElementById('collapseToggle');
+
+collapseToggle.addEventListener('click', () => {
+    const closed = document.body.classList.toggle('dashboard-collapsed');
+
+    collapseToggle.setAttribute('aria-expanded', String(!closed));
+
+    collapseToggle.querySelector('span').textContent = closed
+        ? 'SHOW PANELS'
+        : 'HIDE PANELS';
+});
 
 /* Selector de cuentas */
 const switcherToggle=document.getElementById('switcherToggle'),switcherList=document.getElementById('switcherList');
