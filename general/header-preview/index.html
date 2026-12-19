@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HYBRID — Header Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="header.css">
+</head>
+<body>
+<div class="topline"><i></i> SEOUL · AN ALTERNATE REALITY <span>COMMUNITY NETWORK ／ EST. 20XX</span></div>
+<header class="masthead">
+  <div class="photo left"></div><div class="photo right"></div><div class="shade"></div>
+  <div class="mast-copy"><small>THE CITY HAS MANY FACES　—　SEOUL, SOUTH KOREA</small>
+    <a class="logo" href="#">HYBRID<span>.</span></a>
+    <p>A WORLD BEYOND THE HUMAN CONDITION</p>
+  </div>
+  <div class="mast-foot"><span>HUMAN <b>·</b> THERIAN <b>·</b> HYBRID</span><span>VOL. 01　—　THE OTHER SIDE</span></div>
+  <label class="mast-index">H / 001</label>
+</header>
+<nav class="nav">
+  <a class="active" href="#">⌂　HOME</a><a href="#">MIEMBROS</a><a href="#">GRUPOS</a><a href="#">PERFIL</a><a href="#">MENSAJES <sup>2</sup></a><a href="#">LOGIN</a><a href="#">LOGOUT</a>
+  <div class="nav-tools"><button id="themeToggle" title="Cambiar tema">☾</button><button id="searchToggle" title="Buscar">⌕</button></div>
+</nav>
+<section class="utility">
+  <div class="welcome">✳　WELCOME BACK, <b>MINJAE.</b><small> YOUR STORY IS WAITING.</small></div>
+  <div class="account-wrap">
+    <button class="account-trigger" id="accountTrigger" aria-expanded="false"><img src="assets/header-horns.jpg"><span><small>CONNECTED AS</small><b>MINJAE KIM</b></span><i>⌄</i></button>
+    <div class="account-menu" id="accountMenu" hidden>
+      <div class="menu-title">ACCOUNT SWITCHER <button id="closeAccount">×</button></div>
+      <p>Cambia de personaje sin cerrar tu sesión.</p>
+      <button class="account-option selected" data-name="MINJAE KIM" data-image="assets/header-horns.jpg"><img src="assets/header-horns.jpg"><span><b>MINJAE KIM</b><small>THERIAN · FOX</small></span><i>✓</i></button>
+      <button class="account-option" data-name="SEO-YEON HAN" data-image="assets/header-ravens.jpg"><img src="assets/header-ravens.jpg"><span><b>SEO-YEON HAN</b><small>HYBRID · RAVEN</small></span><i></i></button>
+      <button class="add-account">＋ ADD / CONNECT ACCOUNT</button><small class="demo">DEMO SWITCHER · FORUMOTION INTEGRATION LATER</small>
+    </div>
+  </div>
+</section>
+<section class="search-panel" id="searchPanel" hidden><label for="searchInput">SEARCH THE COMMUNITY</label><div><input id="searchInput" placeholder="Topics, members, keywords…"><button id="searchSubmit">SEARCH ↗</button></div></section>
+<main class="dashboard">
+  <div class="dash-title"><div><small>THE HYBRID NETWORK / 01</small><h1>INSIDE THE <em>CITY.</em></h1></div><p>Everything happening across our little corner<br>of this not-so-ordinary Seoul.</p></div>
+  <div class="grid">
+    <section class="widget"><header>↗　LATEST TOPICS <a href="#">VIEW ALL ↗</a></header>
+      <a class="topic" href="#"><b>01</b><span><strong>THE QUIET HOURS OF HONGDAE</strong><small>by han seoyeon · 12 replies</small></span><time>08 MIN AGO</time></a>
+      <a class="topic" href="#"><b>02</b><span><strong>LOOKING FOR A ROOMMATE</strong><small>by minjae · 04 replies</small></span><time>1 HOUR AGO</time></a>
+      <a class="topic" href="#"><b>03</b><span><strong>UNDER THE GANGNAM LIGHTS</strong><small>by yoon jiho · 21 replies</small></span><time>3 HOURS AGO</time></a>
+      <a class="topic" href="#"><b>04</b><span><strong>THE STRANGE CASE OF ROOM 404</strong><small>by staff · 09 replies</small></span><time>YESTERDAY</time></a>
+    </section>
+    <section class="widget"><header>✳　UPCOMING EVENTS <a href="#">CALENDAR ↗</a></header>
+      <div class="event"><div class="date"><b>24</b><small>DEC</small></div><div><label>COMMUNITY EVENT</label><h3>WINTER IN THE CITY</h3><p>A night market, unexpected encounters and a little seasonal chaos.</p></div></div>
+      <div class="event-mini"><b>31 <small>DEC</small></b><span>NEW YEAR, NEW INSTINCTS<small>GLOBAL PLOT · 20:00 KST</small></span><i>↗</i></div>
+    </section>
+    <section class="widget"><header>✦　NEWS & UPDATES <a href="#">ARCHIVE ↗</a></header>
+      <div class="news"><label>ANNOUNCEMENT</label><h3>THE COMMUNITY<br>GUIDE HAS BEEN<br><em>UPDATED.</em></h3><small>STAFF TEAM · 18.12.20XX</small></div>
+      <p class="muted">A few important changes have been made to the setting guide and character application process.</p>
+    </section>
+    <section class="widget"><header>✧　THE STAFF <a href="#">CONTACT ↗</a></header>
+      <div class="staff"><img src="assets/header-horns.jpg"><span><b>YAMI</b><small>FOUNDER / ADMIN</small></span><i></i></div>
+      <div class="staff"><img src="assets/header-ravens.jpg"><span><b>SEO-YEON</b><small>MODERATOR</small></span><i></i></div>
+      <div class="staff"><div class="placeholder">＋</div><span><b>OPEN POSITION</b><small>COMMUNITY STAFF</small></span></div>
+    </section>
+  </div>
+  <footer>✳　A CITY OF MANY NATURES <span>STAY CURIOUS. STAY KIND.　<b>HYBRID © 20XX</b></span></footer>
+</main>
+<script src="header.js"></script>
+</body></html>
