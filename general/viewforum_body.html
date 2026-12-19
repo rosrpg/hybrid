@@ -1,1 +1,26 @@
+<div class="cat"><i class="th th-crystal-ball-o"></i><div class="cat-bg"><h2>{FORUM_NAME}</h2></div><h1><a href="{U_VIEW_FORUM}">{FORUM_NAME}</a></h1><div class="rossub"><i class="fa-solid fa-moon"></i> <span class="rossub-line"></span> <span class="rossub-text">Requiem of Souls</span></div></div>
+<div class="nav-botones"><div class="nbot-1"><!-- BEGIN switch_user_authpost --><a href="{U_POST_NEW_TOPIC}" accesskey="n" rel="nofollow">NUEVO TEMA</a><!-- END switch_user_authpost --><a href="{U_MARK_READ}">MARCAR COMO LEÍDO</a>
+{S_WATCH_FORUM}</div> <div class="nbot-2"><div class="pages-list">{PAGINATION}</div></div></div>
 
+{BOARD_INDEX}
+
+{TOPICS_LIST_BOX}
+
+<div class="clear"></div><div class="action-box">
+   <!-- BEGIN switch_sort_options -->
+<div id="sort-box"><form method="post" class="sort-form"><fieldset><label>{switch_sort_options.L_SORT_BY}: </label><select name="sort_method">
+{switch_sort_options.S_OPTIONS} </select> <input class="button2" type="submit" value="{switch_sort_options.L_SORT}" /></fieldset></form></div>
+   <!-- END switch_sort_options -->
+<form action="{S_JUMPBOX_ACTION}" method="get" name="jumpbox" onsubmit="if(document.jumpbox.f.value == -1){return false;}"> <fieldset class="vf_jumpbox"><label>{L_JUMP_TO}: </label>
+ {S_JUMPBOX_SELECT}&nbsp; <input class="button2" type="submit" value="{L_GO}" /></fieldset></form></div>
+
+
+<script>
+  $(function(){
+      $(".nbot-1").each(function(){
+          $(this).html($(this).html()
+            .replace("Dejar de vigilar este foro", "DEJAR DE VIGILAR")
+            .replace("Vigilar los nuevos mensajes de este foro", "VIGILAR FORO"));
+      }); 
+  });
+</script>
