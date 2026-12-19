@@ -16,7 +16,37 @@ html[data-theme=light]{--bg:#f2eff8;--panel:#fffdfd;--panel2:#e8e2f1;--text:#354
 .fact-card{grid-area:fact;position:relative;padding:17px 19px 16px;background:#d8d2e5;color:#39445a;border-radius:19px;box-shadow:0 7px 18px var(--shadow);min-height:150px}.fact-symbol{position:absolute;right:17px;top:6px;font:italic 600 43px 'Playfair Display',serif;color:#9b8bbd80}.fact-card .eyebrow{color:#8174a7}.fact-card p{min-height:62px;margin:12px 0 9px;font:italic 500 13px/1.4 'Playfair Display',serif;transition:opacity .18s}.fact-card button{padding:7px 10px;border:0;border-radius:14px;background:#b9afd1;color:#343b52;font-size:6px;font-weight:700;cursor:pointer}.fact-index{position:absolute;right:17px;bottom:20px;color:#85809a;font-size:5.5px;letter-spacing:.8px}
 .looking-card{grid-area:looking;display:grid;grid-template-columns:.85fr 1fr 1fr;gap:8px 12px;align-items:center;padding:17px 19px;background:var(--panel);border:1px solid var(--line);border-radius:19px;position:relative;overflow:hidden}.looking-card>.eyebrow{grid-column:1}.looking-card h2{grid-column:1;margin:0;font:600 24px/.98 'Playfair Display',serif}.looking-card h2 em{color:var(--accent)}.looking-card>a{display:flex;flex-direction:column;gap:6px;padding:11px 12px;border-radius:14px;background:var(--panel2);position:relative;z-index:1}.looking-card>a span{color:var(--accent);font-size:5.5px;font-weight:700;letter-spacing:.8px}.looking-card>a b{font-size:7px}.looking-card>a i{position:absolute;right:10px;top:10px;color:var(--accent);font-style:normal}.looking-decoration{position:absolute;right:5px;bottom:-13px;color:var(--accent);opacity:.07;font:700 43px/.8 var(--display);text-align:right;transform:rotate(-8deg)}
 .page-footer{display:flex;justify-content:space-between;margin-top:14px;padding:12px 4px 0;border-top:1px solid var(--line);color:var(--muted);font-size:6px;font-weight:700;letter-spacing:1.1px}.page-footer b{margin-left:10px;color:var(--text)}
-body.dashboard-collapsed .collage{display:flex;justify-content:center;min-height:0}body.dashboard-collapsed .collapsible-card{display:none}body.dashboard-collapsed .profile-feature{width:min(330px,100%)}
+/*body.dashboard-collapsed .collage{display:flex;justify-content:center;min-height:0}body.dashboard-collapsed .collapsible-card{display:none}body.dashboard-collapsed .profile-feature{width:min(330px,100%)}*/
+/* DASHBOARD CONTRAÍDO */
+body.dashboard-collapsed .collage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr) minmax(0, 1fr);
+    grid-template-areas: "topics profile notice";
+    gap: 11px;
+    align-items: center;
+    min-height: 0;
+}
+
+/* Ocultar las tarjetas secundarias */
+body.dashboard-collapsed .collapsible-card:not(.keep-visible) {
+    display: none;
+}
+
+/* Mantener las tres tarjetas principales */
+body.dashboard-collapsed .topics-card {
+    grid-area: topics;
+}
+
+body.dashboard-collapsed .profile-feature {
+    grid-area: profile;
+    width: 100%;
+    max-width: 330px;
+    justify-self: center;
+}
+
+body.dashboard-collapsed .notice-card {
+    grid-area: notice;
+}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes dropIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}@keyframes fadeIn{from{opacity:.35}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media(max-width:850px){.dashboard{width:94%}.collage{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"profile profile" "welcome switcher" "topics notice" "fact looking";gap:10px}.profile-feature{width:min(310px,85%);margin:0 auto 4px}.profile-photo-wrap{height:280px}.looking-card{grid-template-columns:1fr 1fr}.looking-card>.eyebrow,.looking-card h2{grid-column:1/-1}.looking-card h2{margin-bottom:3px}}
