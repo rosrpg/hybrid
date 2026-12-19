@@ -1,1 +1,11 @@
-
+<div class="headbusca"><div class="hb-icon"><div class="icon-search"></div></div> <div class="hb-info"> <div class="hb-i1">BÚSQUEDA DE TEMAS</div> <div class="hb-i2">{L_SEARCH_MATCHES}</div></div></div> <div class="paginasao">{PAGINATION}</div>
+<form action="{S_ACTION}" method="post" name="post" onsubmit="return verify_select();">
+<div class="forabg"><div class="inner"><span class="corners-top"><span></span></span> <ul id="memberlist" class="topiclist topics"> </ul><ul class="topiclist topics search">
+         <!-- BEGIN searchresults -->
+<div class="rowti"> <div class="rowti-icon" style="background-image: url('{searchresults.TOPIC_FOLDER_IMG}');"></div>                                
+<div class="rowt1-01"> <div class="rowt1-1-1"><a href="{searchresults.U_VIEW_TOPIC}">{searchresults.TOPIC_TITLE}</a></div> <div class="rowt1-1-2"><i class="fa-solid fa-turn-down-right"></i> <a href="{searchresults.U_VIEW_FORUM}">{searchresults.FORUM_NAME}</a></div> <div class="rowt1-1-3">{searchresults.GOTO_PAGE_NEW}</div> </div> 
+<div class="rowt1-02"> <div class="rowt1-2k"><i class="icon-pen-line"></i> {searchresults.REPLIES}</div> <div class="rowt1-2k"><i class="icon-eye"></i> {searchresults.VIEWS}</div></div>       
+<div class="rowt1-03"><div class="rowt1-3-1">ÚLTIMA RESPUESTA:</div> <div class="rowt1-3-2">{searchresults.LAST_POST_AUTHOR}</div> <div class="rowt1-3-3">{searchresults.LAST_POST_TIME}</div></div></div>                                
+<!-- END searchresults --> </ul> <div class="clear"></div></div></div>
+<div class="paginasao">{PAGINATION}</div></form><div class="clear"></div>
+{JUMPBOX}

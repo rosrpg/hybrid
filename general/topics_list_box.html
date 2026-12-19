@@ -1,1 +1,132 @@
+<!-- BEGIN topics_list_box -->
+<!-- BEGIN row -->
+<!-- BEGIN header_table -->
+   <!-- BEGIN multi_selection -->
+      <script type="text/javascript">
 
+      function check_uncheck_main_{topics_list_box.row.header_table.BOX_ID}()
+      {
+         alert('MAIN');
+
+         var all_checked = true;
+
+         for (i = 0; (i < document.{topics_list_box.FORMNAME}.elements.length) && all_checked; i++)
+         {
+            if (document.{topics_list_box.FORMNAME}.elements[i].name == '{topics_list_box.FIELDNAME}[]{topics_list_box.row.header_table.BOX_ID}')
+            {
+               all_checked = document.{topics_list_box.FORMNAME}.elements[i].checked;
+            }
+         }
+
+         document.{topics_list_box.FORMNAME}.all_mark_{topics_list_box.row.header_table.BOX_ID}.checked = all_checked;
+      }
+
+      function check_uncheck_all_{topics_list_box.row.header_table.BOX_ID}()
+      {
+         alert('ALL');
+
+         for (i = 0; i < document.{topics_list_box.FORMNAME}.length; i++)
+         {
+            if (document.{topics_list_box.FORMNAME}.elements[i].name == '{topics_list_box.FIELDNAME}[]{topics_list_box.row.header_table.BOX_ID}')
+            {
+               document.{topics_list_box.FORMNAME}.elements[i].checked = document.{topics_list_box.FORMNAME}.all_mark_{topics_list_box.row.header_table.BOX_ID}.checked;
+            }
+         }
+      }
+
+      </script>
+   <!-- END multi_selection -->
+<div class="forumbg announcement"><div class="inner"><span class="corners-top"><span></span></span> <ul class="topiclist topics bg_none">
+<!-- END header_table -->
+
+<link rel="stylesheet" href="https://joongd0k.github.io/Codes/ROSthred.css">
+<!-- BEGIN header_row -->
+<strong>{topics_list_box.row.L_TITLE}</strong>
+<!-- END header_row -->
+
+<!-- BEGIN topic -->
+<!-- BEGIN table_sticky -->
+</ul> <span class="corners-bottom"><span></span></span>
+</div> </div>
+<div class="forumbg">
+    <div class="inner">
+        <span class="corners-top"><span></span></span>
+
+        <div class="ros-cat">
+            <i class="th th-crystal-ball-o"></i>
+            <h1>{topics_list_box.row.topic.table_sticky.L_TITLE}</h1>
+            <div class="rostema">
+                <i class="fa-solid fa-moon"></i>
+                <span class="rostema-line"></span>
+                <span class="rostema-text">Requiem of Souls</span>
+            </div>
+        </div>
+
+<ul class="topiclist topics bg_none">
+<!-- END table_sticky -->
+
+<div class="ros-thred">
+<!-- BEGIN single_selection -->
+<input type="radio" name="{topics_list_box.FIELDNAME}" value="{topics_list_box.row.FID}" {topics_list_box.row.L_SELECT} />
+<!-- END single_selection -->
+<div class="ros-thred-img">
+<!-- BEGIN avatar -->
+<div> <span class="lastpost-avatar1"> {topics_list_box.row.topic.avatar.LAST_POST_AVATAR} </span>
+ </div>
+<!-- END avatar -->
+</div>
+
+    <div class="ros-thred-name">
+        <a href="{topics_list_box.row.U_VIEW_TOPIC}">
+            {topics_list_box.row.TOPIC_TITLE}
+        </a>
+
+        <span class="ros-thred-description">
+            <!-- BEGIN switch_description -->
+            {topics_list_box.row.topic.switch_description.TOPIC_DESCRIPTION}
+            <!-- END switch_description -->
+        </span>
+
+        <span class="ros-thred-author">
+            iniciado por {topics_list_box.row.TOPIC_AUTHOR}
+        </span>
+    </div>
+
+    <div class="ros-thred-num">
+        <div title="Respuestas">
+            {topics_list_box.row.REPLIES}
+            <i class="th th-pencil"></i>
+        </div>
+
+        <div title="Visitas">
+            {topics_list_box.row.VIEWS}
+            <i class="th th-search"></i>
+        </div>
+    </div>
+
+    <div class="ros-thred-bot">
+
+        último mensaje de
+        <a href="#">{topics_list_box.row.LAST_POST_AUTHOR}</a>
+
+        {topics_list_box.row.LAST_POST_TIME}
+
+        <div class="lista-paginas">
+            {topics_list_box.row.GOTO_PAGE_NEW}
+        </div>
+
+    </div>
+
+</div>
+
+<!-- END topic -->
+<!-- BEGIN no_topics -->
+<li class="row row1"><dl><dt><strong>{topics_list_box.row.L_NO_TOPICS}</strong></dt></dl></li>
+<!-- END no_topics -->
+
+<!-- BEGIN bottom -->
+</ul><span class="corners-bottom"><span></span></span></div></div>
+<!-- END bottom -->
+<!-- BEGIN spacer --><br /><!-- END spacer -->
+<!-- END row -->
+<!-- END topics_list_box -->
