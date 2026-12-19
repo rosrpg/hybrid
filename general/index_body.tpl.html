@@ -1,0 +1,364 @@
+{JAVASCRIPT}
+{CAT_NAME}
+
+{CHATBOX_TOP}
+{BOARD_INDEX}
+
+<link rel="stylesheet" href="https://joongd0k.github.io/Codes/ROStats.css">
+<!-- BEGIN disable_viewonline -->
+<div class="estadisticas">
+<!-- SELECTORES DE IMÁGENES -->
+<input type="radio" id="ros-group-1" name="ros-groups" checked>
+<input type="radio" id="ros-group-2" name="ros-groups">
+<input type="radio" id="ros-group-3" name="ros-groups">
+<input type="radio" id="ros-group-4" name="ros-groups">
+<input type="radio" id="ros-group-5" name="ros-groups">
+<input type="radio" id="ros-group-6" name="ros-groups">
+<input type="radio" id="ros-group-7" name="ros-groups">
+<input type="radio" id="ros-group-8" name="ros-groups">
+<input type="radio" id="ros-group-9" name="ros-groups">
+<!-- CABECERA -->
+<div class="es-header">
+<div class="es-header-icon"><i class="icon-chart-line"></i></div>
+<div class="es-header-title"> <span>Estadísticas</span></div>
+<!-- ICONOS GRUPOS -->
+<div class="es-group-tabs">
+
+        <label for="ros-group-1" title="Arcanos">
+            <i class="fa-solid fa-hand-sparkles"></i>
+        </label>
+
+        <label for="ros-group-2" title="Strigae">
+            <i class="fa-solid fa-hat-wizard"></i>
+        </label>
+
+        <label for="ros-group-3" title="Grim Reaper">
+            <i class="fa-solid fa-skull"></i>
+        </label>
+
+        <label for="ros-group-4" title="Dryad">
+            <i class="fab fa-pagelines"></i>
+        </label>
+
+        <label for="ros-group-5" title="Aquarii">
+            <i class="fas fa-water"></i>
+        </label>
+
+        <label for="ros-group-6" title="Eläin">
+            <i class="fas fa-paw"></i>
+        </label>
+
+        <label for="ros-group-7" title="Seer">
+            <i class="fa-solid fa-eye"></i>
+        </label>
+
+        <label for="ros-group-8" title="Medium">
+            <i class="th th-crystal-ball-o"></i>
+        </label>
+
+        <label for="ros-group-9" title="Umbrarum">
+            <i class="th th-bat"></i>
+        </label>
+</div>
+<div class="es-header-decoration"> ESTADÍSTICAS DEL FORO</div>
+</div>
+<!-- CONTENIDO PRINCIPAL -->
+<div class="es-body">
+<!-- COLUMNA IZQUIERDA -->
+<div class="es-profile">
+<div class="es-profile-icons">
+<a href="/?mark=forums" title="Marcar todo como leído">
+<i class="icon-eye"></i> </a>
+
+<a href="/?mode=delete_cookies" title="Borrar cookies">
+                    <i class="icon-cookie"></i>
+                </a>
+
+<a href="/search?search_id=newposts" title="Nuevos mensajes">
+                    <i class="icon-circle-alert"></i>
+                </a>
+
+<a href="/search?search_id=egosearch" title="Tus mensajes">
+                    <i class="icon-pen-line"></i>
+                </a>
+
+<a href="/search?search_id=activetopics" title="Temas activos del día">
+                    <i class="icon-chart-line"></i>
+                </a>
+
+<a href="/memberlist?mode=overall_posters" title="Top 20 posteadores">
+                    <i class="icon-chess-king"></i>
+                </a>
+</div>
+
+<div class="es-profile-card">
+<div class="newest-ava"></div>
+<div class="es-profile-welcome">
+<span>WELCOME TO</span>
+<strong>Requiem of Souls</strong>
+</div>
+<div class="newest-user"> {NEWEST_USER} </div>
+</div>
+</div>
+<!-- CENTRO -->
+<div class="es-center">
+<div class="es-online-title"> <i class="icon-user-round"></i> <span>¿Quién está en línea?</span> </div>
+<div class="es-online"> {LOGGED_IN_USER_LIST} </div>
+<div class="es-record">
+<span class="online-label">EN LÍNEA AHORA</span>
+<div class="online-users"> {TOTAL_USERS_ONLINE} </div></div>
+</div>
+<!-- DERECHA -->
+<div class="es-right">
+<div class="es-online-title"> <i class="icon-user-round"></i> <span>Últimos Conectados</span></div>
+<div class="es-last24"> {L_CONNECTED_MEMBERS} </div>
+<div class="es-record"><strong>{RECORD_USERS}</strong></div>
+<div class="es-stats-row">
+<div class="es-stat">
+        <strong>{TOTAL_POSTS}</strong>
+        <span>MENSAJES</span> </div>
+<div class="es-stat">
+        <strong>{TOTAL_USERS}</strong>
+        <span>HABITANTES</span> </div>
+</div></div>
+<!-- Imagenes de grupos -->
+<div class="es-image">
+<!-- ARCANOS -->
+    <div class="group-wrapper content-1">
+        <img src="https://2img.net/i.imgur.com/kV7W0oG.jpeg" class="arca" alt="Arcanos">
+        <div class="group-badge">
+            <h2>Arcanos</h2>
+        <span class="group-count"></span>
+        </div>
+    </div>
+<!-- STRIGAE -->
+    <div class="group-wrapper content-2">
+        <img src="https://2img.net/i.imgur.com/e1bMX5V.jpeg" class="sgae" alt="Strigae">
+        <div class="group-badge">
+            <h2>Strigae</h2>
+        <span class="group-count"></span>
+        </div>
+    </div>
+<!-- GRIM REAPER -->
+    <div class="group-wrapper content-3">
+        <img src="https://2img.net/i.imgur.com/NQqGhQs.jpeg" class="grim" alt="Grim Reaper">
+        <div class="group-badge">
+            <h2>Grim Reaper</h2>
+        <span class="group-count"></span>
+        </div>
+    </div>
+<!-- DRYAD -->
+    <div class="group-wrapper content-4">
+        <img src="https://2img.net/i.imgur.com/7u9gCYU.jpeg" class="dry" alt="Dryad">
+        <div class="group-badge">
+            <h2>Dryad</h2>
+        <span class="group-count"></span>
+        </div>
+    </div>
+<!-- AQUARII -->
+    <div class="group-wrapper content-5">
+        <img src="https://2img.net/i.imgur.com/aeIevTs.jpeg" class="aqua" alt="Aquarii">
+        <div class="group-badge">
+            <h2>Aquarii</h2>
+        <span class="group-count"></span>
+        </div>
+    </div>
+<!-- ELÄIN -->
+    <div class="group-wrapper content-6">
+        <img src="https://2img.net/i.imgur.com/zAzWrWc.jpeg" class="ela" alt="Eläin">
+        <div class="group-badge">
+            <h2>Eläin</h2>
+        <span class="group-count"></span>
+        </div>
+    </div>
+<!-- SEER -->
+    <div class="group-wrapper content-7">
+        <img src="https://2img.net/i.imgur.com/fZcHEee.jpeg" class="seer" alt="Seer">
+        <div class="group-badge">
+            <h2>Seer</h2>
+        <span class="group-count"></span>
+        </div>
+    </div>
+<!-- MEDIUM -->
+    <div class="group-wrapper content-8">
+        <img src="https://2img.net/i.imgur.com/WWUa0hW.jpeg" class="med" alt="Medium">
+        <div class="group-badge">
+            <h2>Medium</h2>
+        <span class="group-count"></span>
+        </div>
+    </div>
+<!-- UMBRARUM -->
+    <div class="group-wrapper content-9">
+        <img src="https://2img.net/i.imgur.com/H0t5dzY.jpeg" class="umbra" alt="Umbrarum">
+        <div class="group-badge">
+            <h2>Umbrarum</h2>
+        <span class="group-count"></span>
+        </div>
+    </div>
+</div>
+</div>
+
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+    const grupos = {
+        'g1-arcanos': '.content-1',
+        'g5-strigae': '.content-2',
+        'g4-grim-reapers': '.content-3',
+        'g9-dryad': '.content-4',
+        'g10-aquarii': '.content-5',
+        'g8-elain': '.content-6',
+        'g7-seer': '.content-7',
+        'g6-medium': '.content-8',
+        'g3-umbrarum': '.content-9'
+    };
+
+    fetch('/groups')
+        .then(response => response.text())
+        .then(html => {
+
+            const documento = new DOMParser().parseFromString(html, 'text/html');
+
+            documento.querySelectorAll('.grupozero').forEach(grupo => {
+
+                const enlace = grupo.querySelector('a');
+                const cantidad = grupo.querySelector('.gz-nummb');
+
+                if (!enlace || !cantidad) return;
+
+                const identificador = enlace.href.split('/').pop();
+                const destino = grupos[identificador];
+
+                if (!destino) return;
+
+                const contador = document.querySelector(
+                    destino + ' .group-count'
+                );
+
+                if (contador) {
+                    const numero = cantidad.textContent.match(/\d+/);
+if (numero) contador.textContent = numero[0];
+                }
+
+            });
+
+        })
+        .catch(error => console.error('Error al cargar los grupos:', error));
+
+});
+</script>
+      
+<script>
+$(function() {
+
+    $('.es-right .es-stat strong').each(function() {
+
+        var texto = $(this).text().trim();
+
+        var numero = texto.match(/\d+/);
+
+        if (numero) {
+            $(this).text(numero[0]);
+        }
+
+    });
+
+});
+</script>
+
+<script>
+$(function() {
+
+    $('.online-users').each(function() {
+
+        var $contenedor = $(this);
+
+        /* 
+         * ForoActivo devuelve:
+         * TOTAL + MIEMBROS + OCULTOS + INVITADOS
+         *
+         * Ejemplo:
+         * 4 usuarios conectados :: 2 registrados, 1 oculto y 1 invitado
+         */
+
+        var texto = $contenedor.text().trim();
+
+        /* Extraemos los cuatro números */
+        var numeros = texto.match(/\d+/g);
+
+        if (numeros && numeros.length >= 4) {
+
+            var total      = numeros[0];
+            var miembros   = numeros[1];
+            var ocultos     = numeros[2];
+            var invitados   = numeros[3];
+
+            var html =
+                '<div class="online-type">' +
+                    '<strong>' + total + '</strong>' +
+                    '<span>Total</span>' +
+                '</div>' +
+
+                '<div class="online-type">' +
+                    '<strong>' + miembros + '</strong>' +
+                    '<span>Miembros</span>' +
+                '</div>' +
+
+                '<div class="online-type">' +
+                    '<strong>' + ocultos + '</strong>' +
+                    '<span>Ocultos</span>' +
+                '</div>' +
+
+                '<div class="online-type">' +
+                    '<strong>' + invitados + '</strong>' +
+                    '<span>Invitados</span>' +
+                '</div>';
+
+            $contenedor.html(html);
+        }
+
+    });
+
+});
+</script>
+
+  <script>$(document).ready(function(){
+var newestperfil = $('.newest-user strong a').attr('href');
+$.get(newestperfil, function( data ) {
+var newestavatar = $(data).find('.celebrity img');
+$('.newest-ava').html( newestavatar );
+});
+});</script>
+
+
+<!-- END disable_viewonline -->
+
+{CHATBOX_BOTTOM}
+
+<!-- BEGIN switch_user_login_form_footer -->
+<form action="{S_LOGIN_ACTION}" method="post" name="form_login"><div class="loginllt">
+<label><em class="icon-user-round"></em><span>USERNAME</span> <input class="post" type="text" size="10" name="username" /></label> <label><em class="icon-key-round"></em><span>PASSWORD</span> <input class="post" type="password" size="10" name="password" /></label> <label><em class="icon-circle-check-big"></em><span>AUTO LOG-IN</span>  <input class="radio" type="checkbox" name="autologin" {AUTOLOGIN_CHECKED} /></label>
+{S_HIDDEN_FIELDS}<input class="mainoption button1" type="submit" name="login" value="{L_LOGIN}" /></div></form>
+
+<!-- END switch_user_login_form_footer -->
+
+<script>$(function(){
+      $(".estadisticas").each(function(){
+          $(this).html($(this).html()
+            .replace("Nuestros miembros han publicado un total de", " ")
+            .replace("Miembros conectados en las últimas 24 horas:", " ")
+            .replace("Usuarios registrados:", " ")
+            .replace("Tenemos ", " ")
+            .replace(" mensajes", " ")
+            .replace(" miembros registrados", " ")
+            .replace(" miembro registrado.", " ")
+            .replace("El último usuario registrado es", " ")
+            .replace("usuario en línea:", " ")
+            .replace("usuarios en línea:", " ")
+            .replace("En total hay ", " "));
+      }); 
+  });</script>
+
+{AUTO_DST}
