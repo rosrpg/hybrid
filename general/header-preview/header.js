@@ -109,3 +109,31 @@ const facts=[
 'A scent can carry memories. For some species, it is as vivid as a photograph.'
 ];let factPosition=0;
 document.getElementById('nextFact').addEventListener('click',()=>{factPosition=(factPosition+1)%facts.length;const el=document.getElementById('factText');el.style.opacity='0';setTimeout(()=>{el.textContent=facts[factPosition];document.getElementById('factIndex').textContent=String(factPosition+1).padStart(2,'0');el.style.opacity='1'},180)});
+
+/* SEOUL CLOCK */
+
+const seoulClock = document.getElementById('seoulClock');
+
+function updateSeoulClock() {
+
+    const now = new Date();
+
+    const time = new Intl.DateTimeFormat('en-GB', {
+
+        timeZone: 'Asia/Seoul',
+
+        hour: '2-digit',
+
+        minute: '2-digit',
+
+        hour12: false
+
+    }).format(now);
+
+    seoulClock.textContent = time;
+
+}
+
+updateSeoulClock();
+
+setInterval(updateSeoulClock, 1000);
