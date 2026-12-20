@@ -6,10 +6,6 @@ function updateThemeIcon(){const dark=root.dataset.theme==='dark';themeToggle.te
 updateThemeIcon();
 themeToggle.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('hybrid-theme',root.dataset.theme);updateThemeIcon()});
 
-/* Ocultar/mostrar todos los paneles secundarios; el perfil central permanece visible. 
-const collapseToggle=document.getElementById('collapseToggle');
-collapseToggle.addEventListener('click',()=>{const closed=document.body.classList.toggle('dashboard-collapsed');collapseToggle.setAttribute('aria-expanded',String(!closed));collapseToggle.querySelector('span').textContent=closed?'SHOW COMMUNITY PANELS':'HIDE COMMUNITY PANELS'});*/
-
 /* Ocultar/mostrar paneles secundarios */
 const collapseToggle = document.getElementById('collapseToggle');
 
@@ -37,6 +33,57 @@ const searchPanel=document.getElementById('searchPanel');
 document.getElementById('searchToggle').addEventListener('click',()=>{searchPanel.hidden=!searchPanel.hidden;if(!searchPanel.hidden)document.getElementById('searchInput').focus()});
 document.getElementById('closeSearch').addEventListener('click',()=>searchPanel.hidden=true);
 document.getElementById('searchForm').addEventListener('submit',event=>{event.preventDefault();const query=document.getElementById('searchInput').value.trim();if(query)alert(`Búsqueda de demostración: "${query}". Luego conectaremos este campo con el buscador de ForoActivo.`)});
+
+/* ==== WEATHER POPUP ==== */
+
+const weatherToggle = document.getElementById('weatherToggle');
+const weatherPopup = document.getElementById('weatherPopup');
+const closeWeather = document.getElementById('closeWeather');
+
+function openWeather() {
+weatherPopup.hidden = false;
+weatherToggle.setAttribute('aria-expanded', 'true');
+}
+
+function hideWeather() {
+weatherPopup.hidden = true;
+weatherToggle.setAttribute('aria-expanded', 'false');
+}
+
+weatherToggle.addEventListener('click', () => {
+
+if (weatherPopup.hidden) {
+    openWeather();
+} else {
+    hideWeather();
+}
+
+});
+
+closeWeather.addEventListener('click', hideWeather);
+
+/* Cerrar al hacer clic fuera */
+
+document.addEventListener('click', (event) => {
+
+if (
+    !weatherPopup.hidden &&
+    !document.querySelector('.nav-shell').contains(event.target)
+) {
+    hideWeather();
+}
+
+});
+
+/* Cerrar con Escape */
+
+document.addEventListener('keydown', (event) => {
+
+if (event.key === 'Escape' && !weatherPopup.hidden) {
+    hideWeather();
+}
+
+});
 
 /* Notice Board: cuatro noticias */
 const notices=[
