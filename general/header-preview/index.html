@@ -12,8 +12,10 @@
 <header class="masthead"><div class="photo left"></div><div class="photo right"></div><div class="shade"></div>
 <div class="mast-copy"><small>YOU LEARN TO LIVE LIKE AN ANIMAL</small><a class="logo" href="#">HYBRID<span>.</span></a><p>in the jungle where we play</p></div>
 <div class="mast-foot"><span>COMUNIDAD<b>·</b> SEMI-PRIVADA</span><span>COZY / DARK FANTASY</span></div><label class="mast-index">SEOUL, SOUTH KOREA</label></header>
-<nav class="nav"><a class="active" href="#">⌂　HOME</a><a href="#">MIEMBROS</a><a href="#">GRUPOS</a><a href="#">PERFIL</a><a href="#">MENSAJES <sup>2</sup></a><a href="#">LOGOUT</a>
-<div class="nav-tools"><button id="themeToggle" title="Cambiar tema">☾</button><button id="searchToggle" title="Buscar">⌕</button></div></nav>
+<div class="nav-shell"><nav class="nav"><a class="active" href="#">⌂　HOME</a><a href="#">MIEMBROS</a><a href="#">GRUPOS</a><a href="#">PERFIL</a><a href="#">MENSAJES <sup>2</sup></a><a href="#">LOGOUT</a>
+<div class="nav-tools"><button id="themeToggle" title="Cambiar tema">☾</button><button id="searchToggle" title="Buscar">⌕</button><button id="weatherToggle" title="Consultar el clima" aria-expanded="false" aria-controls="weatherPopup">🌡</button></div></nav>
+<section class="weather-popup" id="weatherPopup" hidden> <div class="weather-popup-heading"> <button id="closeWeather" aria-label="Cerrar">×</button> </div>
+<div class="welcome-copy"> <span class="eyebrow">✳　KNOW WHERE YOU ARE?</span> <h2>You're in the<br><em>JUNGLE</em>, baby.</h2> </div> <div class="weather-compact"> <div class="weather-top"> <span>SEOUL, SOUTH KOREA</span> <span>37° 33′ N</span> </div> <div class="weather-main"> <div class="weather-icon">☾</div> <div> <strong>−2°</strong> <span>PARTLY CLOUDY</span> </div> </div> <div class="weather-bottom"> <span>FEELS LIKE −5°</span> <span>WINTER / 21:40 KST</span> </div> <small>UPDATE AS YOU LIKE</small> </div> <i class="decor-star">✧</i> </section>
 <section class="search-panel" id="searchPanel" hidden><div class="search-heading"><span>FIND YOUR NEXT STORY</span><button id="closeSearch">×</button></div>
 <form class="search-fields" id="searchForm"><input id="searchInput" type="search" placeholder="Busca temas, personajes, grupos o palabras clave…"><button type="submit">SEARCH ↗</button></form>
 <small class="search-note">BUSCADOR DE DEMOSTRACIÓN.</small></section>
@@ -21,10 +23,6 @@
 <div class="dashboard-bar"><div><small>PANEL GENERAL</small><span>DASHBOARD</span></div>
 <button class="collapse-toggle" id="collapseToggle" aria-expanded="true"><span>HIDE PANELS</span><b>⌃</b></button></div>
 <section class="collage">
-<article class="welcome-card panel-card collapsible-card">
-<div class="welcome-copy"><span class="eyebrow">✳　KNOW WHERE YOU ARE?</span><h2>You're in the<br><em>JUNGLE</em>, baby.</h2></div>
-<div class="weather-compact"><div class="weather-top"><span>SEOUL, SOUTH KOREA</span><span>37° 33′ N</span></div><div class="weather-main"><div class="weather-icon">☾</div><div><strong>−2°</strong><span>PARTLY CLOUDY</span></div></div><div class="weather-bottom"><span>FEELS LIKE −5°</span><span>WINTER / 21:40 KST</span></div><small>FICTIONAL WEATHER PREVIEW · UPDATE AS YOU LIKE</small></div><i class="decor-star">✧</i></article>
-
 <article class="profile-feature"><div class="profile-photo-wrap"><img id="featuredAvatar" src="assets/header-horns.jpg" alt="Personaje conectado"><span class="photo-number">01 / 02</span></div>
 <div class="profile-caption"><div class="profile-kicker"><span class="online-dot"></span> CONNECTED ACCOUNT</div><h2 id="featuredName">MINJAE <em>KIM</em></h2><div class="profile-links"><a href="#">VIEW PROFILE ↗</a><a href="#">EDIT ACCOUNT</a></div></div><span class="profile-stamp">THE<br>WILD<br>SIDE</span></article>
 
