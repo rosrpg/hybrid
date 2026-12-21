@@ -2370,3 +2370,87 @@ html:not([data-theme=light]) .shop-ad-button {
   box-shadow: 0 0 16px var(--accent-glow);
 }
 
+/* =========================================================
+   ATMÓSFERA DREAMY SOFT FANTASY (SOLO MODO CLARO)
+   ========================================================= */
+
+/* 1. Nuevas variables pastel translúcidas para Modo Claro */
+html[data-theme=light] {
+  --bg: #f3effa;
+  --panel: rgba(255, 253, 255, 0.62);
+  --panel2: rgba(238, 231, 250, 0.55);
+  --text: #383552;
+  --muted: #7d7999;
+  --line: rgba(155, 139, 189, 0.24);
+  --accent: #9b8bbd;
+  --accent-soft-pink: #df84ae;
+  --shadow: rgba(118, 102, 160, 0.12);
+}
+
+/* 2. Cielo etéreo con nubes de color pastel difusas */
+html[data-theme=light] body {
+  background-color: var(--bg);
+  background-image: 
+    radial-gradient(circle at 15% 15%, rgba(235, 165, 202, 0.28) 0%, transparent 45%),
+    radial-gradient(circle at 85% 35%, rgba(168, 198, 245, 0.28) 0%, transparent 50%),
+    radial-gradient(circle at 30% 75%, rgba(196, 175, 240, 0.26) 0%, transparent 50%),
+    radial-gradient(circle at 80% 90%, rgba(242, 186, 208, 0.24) 0%, transparent 45%);
+  background-attachment: fixed;
+}
+
+/* 3. Textura sutil tipo papel de cuento / grano vintage */
+html[data-theme=light] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.025;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://w3.org id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* 4. Tarjetas de cristal esmerilado con brillo nacarado */
+html[data-theme=light] :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-info, .forum-secondary, .profile-caption, .weather-popup) {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 
+    0 10px 28px var(--shadow),
+    inset 0 1px 1px rgba(255, 255, 255, 0.95);
+}
+
+/* 5. Fusión suave del Header con la niebla pastel */
+html[data-theme=light] .shade {
+  background: 
+    linear-gradient(90deg, rgba(45, 38, 72, 0.35), rgba(223, 132, 174, 0.15), rgba(45, 38, 72, 0.35)),
+    linear-gradient(0deg, #f3effa 0%, rgba(243, 239, 250, 0.4) 22%, transparent 55%);
+}
+
+/* 6. Destellos suaves (Glow) en cursivas y títulos */
+html[data-theme=light] :is(.dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .looking-card h2 em, .hub-section-heading h3 em, .sub-center h2 em) {
+  background: linear-gradient(120deg, #9b8bbd, #df84ae);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 10px rgba(223, 132, 174, 0.35));
+}
+
+/* 7. ("Did you know?") en modo claro */
+html[data-theme=light] .fact-card {
+  background: linear-gradient(135deg, rgba(235, 178, 208, 0.32) 0%, rgba(225, 216, 246, 0.55) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(14px);
+  box-shadow: 
+    0 10px 25px rgba(155, 139, 189, 0.15),
+    inset 0 1px 2px rgba(255, 255, 255, 0.9);
+}
+
+/* 8. Botones y accesos rápidos con degradado pastel luminoso */
+html[data-theme=light] .hub-shortcut:nth-child(odd),
+html[data-theme=light] .hub-bottom-link:first-child,
+html[data-theme=light] .profile-links a:first-child {
+  background: linear-gradient(135deg, rgba(178, 160, 214, 0.45), rgba(235, 175, 205, 0.45));
+  color: #383552;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 6px 18px rgba(155, 139, 189, 0.16);
+}
