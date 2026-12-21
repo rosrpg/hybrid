@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
-:root{--bg:#101a29;--panel:#19283a;--panel2:#22364a;--text:#e8eaf0;--muted:#a0adbd;--line:rgba(218,226,240,.17);--accent:#a99acb;--accent2:#8fb4c8;--input:#111e2d;--shadow:rgba(0,0,0,.25);--display:'Space Grotesk',sans-serif;--body:'DM Sans',sans-serif}
+:root{--bg:#0c0b16;--panel:rgba(23, 24, 48, 0.62);--panel2:rgba(36, 35, 68, 0.55);--text:#f7ece4;--muted:#9e99bd;--line:rgba(244, 114, 162, 0.22);--accent:#f472a2;--accent2:#9db4ff;--accent-glow: rgba(244, 114, 162, 0.45);--input:rgba(15, 14, 30, 0.8);--shadow:rgba(5, 4, 14, 0.55);--display:'Space Grotesk',sans-serif;--body:'DM Sans',sans-serif}
 html[data-theme=light]{--bg:#f2eff8;--panel:#fffdfd;--panel2:#e8e2f1;--text:#354158;--muted:#85849a;--line:rgba(78,76,112,.16);--accent:#9b8bbd;--accent2:#88aabd;--input:#fff;--shadow:rgba(78,66,105,.10)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);transition:.3s;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input{font:inherit}button{color:inherit}[hidden]{display:none!important}
 .topline{height:25px;padding:0 5%;display:flex;align-items:center;gap:9px;background:var(--accent);color:#171b28;font-size:8px;font-weight:700;letter-spacing:1.3px}.topline:before{content:"";width:6px;height:6px;border-radius:50%;background:#171b28;box-shadow:0 0 0 4px #171b2820}.topline span{margin-left:auto}
@@ -2091,3 +2091,126 @@ ADMINISTRATIVE ZONE
     }
 
 }
+
+/* =========================================================
+   ATMÓSFERA VINTAGE GLOW & DREAMY DARK FANTASY (SOLO DARK)
+   ========================================================= */
+
+/* 1. Fondo con luces ambientales difusas (Orbs) */
+html:not([data-theme=light]) body {
+  background-color: var(--bg);
+  background-image: 
+    radial-gradient(circle at 12% 18%, rgba(244, 114, 162, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 88% 55%, rgba(110, 118, 255, 0.14) 0%, transparent 50%),
+    radial-gradient(circle at 45% 90%, rgba(244, 114, 162, 0.09) 0%, transparent 45%);
+  background-attachment: fixed;
+}
+
+/* 2. Textura de grano fotográfico vintage en toda la pantalla */
+html:not([data-theme=light]) body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.038;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://w3.org id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* 3. Efecto cristal traslúcido y brillo lunar superior en tus paneles */
+html:not([data-theme=light]) :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-info, .forum-secondary, .profile-caption, .weather-popup) {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 
+    0 10px 30px var(--shadow),
+    inset 0 1px 1px rgba(255, 235, 245, 0.14);
+}
+
+/* 4. Fusión suave de la cabecera (Masthead) con el fondo oscuro */
+html:not([data-theme=light]) .masthead {
+  background: #121024;
+}
+html:not([data-theme=light]) .shade {
+  background: 
+    linear-gradient(90deg, rgba(12,11,22,.65), rgba(244,114,162,.12), rgba(12,11,22,.65)),
+    linear-gradient(0deg, #0c0b16 2%, transparent 48%);
+}
+html:not([data-theme=light]) .logo {
+  text-shadow: 0 0 28px rgba(247, 236, 228, 0.35), 0 4px 20px rgba(0,0,0,0.6);
+}
+html:not([data-theme=light]) .logo span,
+html:not([data-theme=light]) .mast-foot b {
+  color: var(--accent);
+  text-shadow: 0 0 16px var(--accent-glow);
+}
+
+/* 5. Resplandor onírico (Glow) en tipografías Playfair Display y cursivas */
+html:not([data-theme=light]) :is(.mast-copy p, .dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .looking-card h2 em, .shop-ad h2 em, .hub-section-heading h3 em, .category-heading h2 em, .profile-stamp) {
+  color: var(--accent);
+  text-shadow: 0 0 14px var(--accent-glow);
+}
+
+/* 6. ("Did you know?") */
+html:not([data-theme=light]) .fact-card {
+  background: linear-gradient(135deg, rgba(244, 114, 162, 0.18) 0%, rgba(30, 28, 60, 0.72) 100%);
+  color: var(--text);
+  border: 1px solid rgba(244, 114, 162, 0.35);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 0 25px rgba(244, 114, 162, 0.12), inset 0 1px 1px rgba(255, 228, 240, 0.25);
+}
+html:not([data-theme=light]) .fact-card .eyebrow {
+  color: var(--accent);
+}
+html:not([data-theme=light]) .fact-symbol {
+  color: rgba(244, 114, 162, 0.28);
+  text-shadow: 0 0 18px var(--accent-glow);
+}
+html:not([data-theme=light]) .fact-card button {
+  background: rgba(244, 114, 162, 0.22);
+  color: var(--text);
+  border: 1px solid var(--accent);
+  box-shadow: 0 0 12px rgba(244, 114, 162, 0.25);
+  transition: .25s;
+}
+html:not([data-theme=light]) .fact-card button:hover {
+  background: var(--accent);
+  color: #120f1d;
+}
+html:not([data-theme=light]) .fact-index {
+  color: var(--muted);
+}
+
+/* 7. Accesos rápidos (.hub-shortcut) y botones destacados con brillo cristalino */
+html:not([data-theme=light]) .hub-shortcut:nth-child(odd),
+html:not([data-theme=light]) .hub-bottom-link:first-child {
+  background: linear-gradient(135deg, rgba(244, 114, 162, 0.26), rgba(45, 38, 82, 0.75));
+  color: var(--text);
+  border: 1px solid rgba(244, 114, 162, 0.42);
+  box-shadow: 0 0 18px rgba(244, 114, 162, 0.14);
+}
+html:not([data-theme=light]) .hub-shortcut:nth-child(odd) .shortcut-icon,
+html:not([data-theme=light]) .hub-bottom-link:first-child .bottom-icon {
+  color: var(--accent);
+  text-shadow: 0 0 12px var(--accent-glow);
+}
+
+/* 8. Barra superior (.topline) y Shop Ad */
+html:not([data-theme=light]) .topline {
+  background: linear-gradient(90deg, #251d42, #3b234a, #251d42);
+  color: var(--text);
+  border-bottom: 1px solid var(--line);
+}
+html:not([data-theme=light]) .topline:before {
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+html:not([data-theme=light]) .shop-ad .eyebrow,
+html:not([data-theme=light]) .character-overlay small {
+  color: var(--accent);
+}
+html:not([data-theme=light]) .shop-ad-button {
+  background: var(--accent);
+  color: #141022;
+  box-shadow: 0 0 16px var(--accent-glow);
+}
+
