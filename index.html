@@ -1,29 +1,247 @@
-<!DOCTYPE html>
-<html lang="es">
-
+<!doctype html>
+<html lang="es" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>HYBRID | Forum Preview</title>
-
-    <link rel="stylesheet" href="../ros-rpg.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HYBRID — Header Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="skin.css">
 </head>
-
 <body>
+<div class="topline">stay wild, stay weird <span>✳</span></div>
+<header class="masthead"><div class="photo left"></div><div class="photo right"></div><div class="shade"></div>
+<div class="mast-copy"><small>YOU LEARN TO LIVE LIKE AN ANIMAL</small><a class="logo" href="#">HYBRID<span>.</span></a><p>in the jungle where we play</p></div>
+<div class="mast-foot"><span>COMUNIDAD<b>·</b> SEMI-PRIVADA</span><span>COZY / DARK FANTASY</span></div><label class="mast-index">SEOUL, SOUTH KOREA</label></header>
+<div class="nav-shell"><nav class="nav"> <a class="active" href="#">⌂　HOME</a> <a href="#">MIEMBROS</a> <a href="#">GRUPOS</a> <a href="#">PERFIL</a> <a href="#">MENSAJES <sup>2</sup></a> <a href="#">LOGOUT</a>
+<div class="nav-tools"> <button id="themeToggle" title="Cambiar tema">☾</button> <button id="searchToggle" title="Buscar">⌕</button> <button id="weatherToggle" title="Consultar el clima" aria-expanded="false" aria-controls="weatherPopup">🌡</button> </div></nav>
+<section class="weather-popup" id="weatherPopup" hidden> <div class="weather-popup-heading"> <button id="closeWeather" aria-label="Cerrar">×</button> </div>
+<div class="welcome-copy"> <span class="eyebrow">✳　KNOW WHERE YOU ARE?</span> <h2>You're in the<br><em>JUNGLE</em>, baby.</h2> </div> <div class="weather-compact"> <div class="weather-top"> <span>SEOUL, SOUTH KOREA</span> <span>37° 33′ N</span> </div>
+<div class="weather-main"> <div class="weather-icon">☾</div> <div> <strong>−2°</strong> <span>PARTLY CLOUDY</span> </div> </div> <div class="weather-bottom"> <span>FEELS LIKE −5°</span> <span>WINTER / 21:40 KST</span> </div> <small>UPDATE AS YOU LIKE</small> </div> <i class="decor-star">✧</i> </section></div>
+<section class="search-panel" id="searchPanel" hidden><div class="search-heading"><span>FIND YOUR NEXT STORY</span><button id="closeSearch">×</button></div>
+<form class="search-fields" id="searchForm"><input id="searchInput" type="search" placeholder="Busca temas, personajes, grupos o palabras clave…"><button type="submit">SEARCH ↗</button></form>
+<small class="search-note">BUSCADOR DE DEMOSTRACIÓN.</small></section>
+<main class="dashboard">
+<div class="dashboard-bar"><div><small>PANEL GENERAL</small><span>DASHBOARD</span></div>
+<button class="collapse-toggle" id="collapseToggle" aria-expanded="true"><span>HIDE PANELS</span><b>⌃</b></button></div>
+<section class="collage">
+<article class="profile-feature"><div class="profile-photo-wrap"><img id="featuredAvatar" src="assets/header-horns.jpg" alt="Personaje conectado"><span class="photo-number">01 / 02</span></div>
+<div class="profile-caption"><div class="profile-kicker"><span class="online-dot"></span> CONNECTED ACCOUNT</div><h2 id="featuredName">MINJAE <em>KIM</em></h2><div class="profile-links"><a href="#">VIEW PROFILE ↗</a><a href="#">EDIT ACCOUNT</a></div></div><span class="profile-stamp">THE<br>WILD<br>SIDE</span></article>
 
-    <div id="forum-header"></div>
+<aside class="switcher-card panel-card collapsible-card">
+<div class="switcher-heading"><span>YOUR CHARACTERS</span><span class="switch-count" id="switchCount">02</span></div><p>One writer, many lives.</p>
+<button class="switcher-toggle" id="switcherToggle" aria-expanded="false"><span>MANAGE CONNECTED ACCOUNTS</span><b>⌄</b></button>
+<div class="switcher-list" id="switcherList" hidden>
+<button class="switcher-row active" data-first="MINJAE" data-last="KIM" data-image="assets/header-horns.jpg"><img src="assets/header-horns.jpg" alt=""><span><b>MINJAE KIM</b><small>THERIAN · FOX</small></span><i>✓</i></button>
+<button class="switcher-row" data-first="SEO-YEON" data-last="HAN" data-image="assets/header-ravens.jpg"><img src="assets/header-ravens.jpg" alt=""><span><b>SEO-YEON HAN</b><small>HYBRID · RAVEN</small></span><i></i></button>
+<button class="connect-account" id="connectAccount">＋ ADD / CONNECT ACCOUNT</button></div>
+<div class="staff-divider"></div><div class="section-heading"><span>✧　MEET THE STAFF</span><a href="#">CONTACT ↗</a></div>
+<div class="staff-people"><a class="staff-person" href="#"><img src="assets/header-horns.jpg" alt=""><span><b>FOXY</b><small>FOUNDER / ADMIN</small></span><i></i></a>
+<a class="staff-person" href="#"><img src="assets/header-ravens.jpg" alt=""><span><b>KITTY</b><small>MODERATOR</small></span><i></i></a>
+<a class="staff-person" href="#"><span class="staff-plus">＋</span><span><b>YOU?</b><small>JOIN US</small></span></a></div></aside>
 
-    <main id="forum-index">
+<article class="topics-card panel-card collapsible-card keep-visible"><div class="section-heading"><span>↗　LATEST TOPICS</span> </div>
+<a class="topic-row" href="#"><b>01</b><span><strong>THE QUIET HOURS OF HONGDAE</strong><small>han seoyeon · 12 replies</small></span><time>08 MIN</time></a>
+<a class="topic-row" href="#"><b>02</b><span><strong>LOOKING FOR A ROOMMATE</strong><small>minjae · 04 replies</small></span><time>1 HOUR</time></a>
+<a class="topic-row" href="#"><b>03</b><span><strong>UNDER THE GANGNAM LIGHTS</strong><small>yoon jiho · 21 replies</small></span><time>3 HOURS</time></a>
+<a class="topic-row" href="#"><b>04</b><span><strong>THE STRANGE CASE OF ROOM 404</strong><small>staff · 09 replies</small></span><time>YESTERDAY</time></a></article>
 
-        <div id="index-body"></div>
+<article class="notice-card panel-card collapsible-card keep-visible"><div class="notice-topline"><span class="eyebrow">✦　NOTICE BOARD</span><span class="notice-count"><b id="noticeIndex">01</b> / 04</span></div>
+<div class="notice-slide" id="noticeSlide"><label id="noticeType">ANNOUNCEMENT</label><h2 id="noticeTitle">The community guide has been <em>updated.</em></h2><p id="noticeText">Take a look at the latest changes before creating your character.</p>
+<div class="news-meta"><span id="noticeAuthor">STAFF TEAM</span><span id="noticeDate">18.12.20XX</span></div><a id="noticeLink" href="#">READ THE UPDATE ↗</a></div>
+<div class="notice-controls"><button id="previousNotice" aria-label="Noticia anterior">←</button><button id="nextNotice" aria-label="Noticia siguiente">→</button></div>
+<div class="event-accordion"><button class="event-trigger" id="eventTrigger" aria-expanded="false"><span><small>✳　UPCOMING EVENT · 24 DEC</small><b>WINTER IN THE CITY</b></span><i>⌄</i></button>
+<div class="event-details" id="eventDetails" hidden><div class="event-image"><img src="assets/header-ravens.jpg" alt="Imagen del evento"></div><p>A night market, unexpected encounters and a little seasonal chaos.</p><a href="#">DISCOVER EVENT ↗</a></div></div></article>
 
-    </main>
+<article class="fact-card collapsible-card"><span class="fact-symbol">?</span><span class="eyebrow">DID YOU KNOW?</span><p id="factText">Some therian lineages become more sensitive to sound during the quiet hours of the night.</p><button id="nextFact">ANOTHER FACT　↻</button><span class="fact-index">LORE FILE / <b id="factIndex">01</b></span></article>
 
-    <div id="forum-footer"></div>
+<!-- COMMUNITY HUB --> 
+<section class="community-hub collapsible-card"> 
+<!-- COLUMNA IZQUIERDA --> 
+<div class="hub-left"> 
+<!-- PUBLICIDAD / SHOP --> 
+<a href="#" class="shop-ad"> <div class="shop-ad-image"></div> <div class="shop-ad-overlay"> <span class="eyebrow">✦ MARKETPLACE</span> <h2>THE<br><em>HYBRID</em> SHOP.</h2> <p>Discover HYBRID's hidden gems.</p> <span class="shop-ad-button"> VISIT THE SHOP ↗ </span> </div> <span class="shop-ad-label">Save money · Check our promo codes</span> </a>
+<!-- BUSQUEDAS DE TRAMAS --> 
+<div class="hub-playlist"> <div class="hub-section-heading"> <div> <small>✳ BUSQUEDAS DE TRAMAS</small> <h3>Open <em>calls.</em></h3> </div> <a href="#">VIEW ALL ↗</a> </div>
+    <div class="playlist-tracks"> <a href="#" class="playlist-track"> <span class="track-number">01</span> <span class="track-play">▶</span> <span class="track-info"> <b>LOOKING FOR TROUBLE</b> <small>MINJAE KIM · FRIENDSHIP / RIVALRY</small> </span> <span class="track-arrow">↗</span> </a> <a href="#" class="playlist-track"> <span class="track-number">02</span> <span class="track-play">▶</span> <span class="track-info"> <b>STRANGERS IN SEOUL</b> <small>SEO-YEON HAN · SLOW BURN</small> </span> <span class="track-arrow">↗</span> </a> <a href="#" class="playlist-track"> <span class="track-number">03</span> <span class="track-play">▶</span> <span class="track-info"> <b>AFTER MIDNIGHT</b> <small>JIHO YOON · OPEN CONNECTION</small> </span> <span class="track-arrow">↗</span> </a> <a href="#" class="playlist-track"> <span class="track-number">04</span> <span class="track-play">▶</span> <span class="track-info"> <b>AN UNFINISHED STORY</b> <small>FOXY · ANY GENRE</small> </span> <span class="track-arrow">↗</span> </a> </div>
+    <a href="#" class="playlist-footer"> REGISTRA TU BUSQUEDA AQUI + <span>↗</span> </a> </div> </div>
+<!-- COLUMNA DERECHA --> 
+<div class="hub-right">
+<!-- ACCESOS RAPIDOS --> 
+<div class="hub-shortcuts"> <a href="#" class="hub-shortcut shortcut-census"> <span class="shortcut-icon">◷</span> <b>CENSO</b> <small>DOS POSTS</small> </a> <div class="hub-shortcut shortcut-clock"> <span class="shortcut-icon">◷</span> <b id="seoulClock">00:00</b> <small>SEOUL · KST</small> </div> <a href="#" class="hub-shortcut"> <span class="shortcut-icon">⚄</span> <b>DADOS</b> <small>ROLL THE DICE</small> </a> <a href="#" class="hub-shortcut"> <span class="shortcut-icon">?</span> <b>FAQ</b> <small>NEED HELP?</small> </a> </div>
+<!-- AVISO DE CENSO --> 
+<div class="census-reminder"> <span>✳ NEXT CHARACTER REVIEW</span> <b>30 DECEMBER 2026</b> <small>Remember to keep your characters active.</small> </div>
+<!-- BUSQUEDA DE PERSONAJES --> 
+<div class="character-searches"> <div class="hub-section-heading"> <div> <small>✧ WANTED CONNECTIONS</small> <h3>Find your <em>people.</em></h3> </div> <a href="#">ALL ↗</a> </div> <div class="character-grid"> <a href="#" class="character-card"> <img src="assets/search-character-01.jpg" alt="Personaje buscado"> <span class="character-overlay"> <small>WANTED CHARACTER</small> <b>THE OTHER<br>HALF</b> <i>FAMILY / CONNECTION</i> </span> <span class="character-arrow">↗</span> </a> <a href="#" class="character-card"> <img src="assets/search-character-02.jpg" alt="Personaje buscado"> <span class="character-overlay"> <small>WANTED CHARACTER</small> <b>OLD<br>FRIENDS</b> <i>FRIENDSHIP / PAST</i> </span> <span class="character-arrow">↗</span> </a> <a href="#" class="character-card"> <img src="assets/search-character-03.jpg" alt="Personaje buscado"> <span class="character-overlay"> <small>WANTED CHARACTER</small> <b>THE<br>STRANGER</b> <i>ROMANCE / RIVALRY</i> </span> <span class="character-arrow">↗</span> </a> </div> </div>
+<!-- ACCESOS INFERIORES -->
+<div class="hub-bottom-links"> <a href="#" class="hub-bottom-link"> <span class="bottom-icon">♧</span> <span> <small>LET'S WRITE</small> <b>ROLE SEARCH</b> </span> <i>↗</i> </a> <a href="#" class="hub-bottom-link"> <span class="bottom-icon">✧</span> <span> <small>OPEN TO EVERYONE</small> <b>FREE TOPICS</b> </span> <i>↗</i> </a> </div> </div> </section>
+</section> <!-- Cierre de COLLAGE -->
+</main> <!-- Cierre de DASHBOARD -->
+
+<!-- ZONA ADMINISTRATIVA -->
+
+<section class="forum-category">
+
+    <div class="category-subheader">
+  <!-- Decoración difusa flotante -->
+  <span class="subheader-blur-orb orb-1"></span>
+  <span class="subheader-blur-orb orb-2"></span>
+
+  <div class="subheader-inner">
+    <!-- Columna Izquierda -->
+    <div class="sub-left">
+      <div class="sub-avatar-ring">
+        <span>✳</span>
+      </div>
+      <div class="sub-meta">
+        <b>INTO THE WILD</b>
+        <small>● PRIMEROS PASOS</small>
+        <div class="sub-pills">
+          <span>THE GUIDE</span>
+          <span>THE HELP</span>
+          <span>THE NEWS</span> 
+        </div>
+        <p class="sub-date">let me hear you <b>ROAR</b></p>
+      </div>
+    </div>
+
+    <!-- Columna Centro: Título -->
+    <div class="sub-center">
+      <span class="sub-kicker">Start your journey</span>
+      <h2>
+        Zona
+        <em>administrativa</em>
+      </h2>
+    </div>
+
+    <!-- Columna Derecha: Descripción -->
+    <div class="sub-right">
+      <p>Everything you need to know before stepping into the jungle. Read the rules, uncover the lore, discover the species, and don't forget to check the FAQ.</p>
+      <div class="sub-sign">— THE STAFF</div>
+      <div class="sub-line"></div>
+    </div>
+  </div>
+</div>
+
+    <div class="category-grid">
+
+        <!-- INFORMACIÓN -->
+
+        <article class="forum-info">
+
+            <div class="forum-info-image">
+                <img src="assets/forum-information.jpg" alt="">
+                <span class="forum-image-label">00 Temas / 00 Posts</span>
+            </div>
+
+            <div class="forum-info-content">
+
+                <span class="forum-kicker">✧ THE BEGINNING</span>
+
+                <h3>Información</h3>
+
+                <p>
+                    Todo lo que necesitas conocer antes de
+                    comenzar tu historia.
+                </p>
+
+                <div class="forum-info-links">
+
+                    <a href="#">Normativa <span>↗</span></a>
+                    <a href="#">Ambientación <span>↗</span></a>
+                    <a href="#">Grupos <span>↗</span></a>
+                    <a href="#">Preguntas frecuentes <span>↗</span></a>
+
+                </div>
+
+                <span class="forum-info-decoration">✧</span>
+
+            </div>
+
+        </article>
 
 
-    <script src="../js/preview.js"></script>
+        <!-- GESTIÓN -->
 
+        <article class="forum-secondary">
+
+            <div class="forum-secondary-image">
+                <img src="assets/forum-management.jpg" alt="">
+                <span class="forum-image-label">00 Temas / 00 Posts</span>
+            </div>
+
+            <div class="forum-secondary-content">
+
+                <span class="forum-kicker">✳ NEED HELP?</span>
+
+                <h3>Gestión</h3>
+
+                <p>
+                    ¿Necesitas realizar algún trámite?
+                    Este es el espacio para comunicarte con
+                    el equipo administrativo.
+                </p>
+
+                <div class="forum-last-topic">
+
+                    <div class="last-topic-copy">
+                        <small>ÚLTIMO TEMA</small>
+                        <a href="#">Actualización de registros</a>
+                        <span>por <b>HAN SEO-YEON</b></span>
+                    </div>
+
+                    <img src="assets/last-user.jpg" alt="">
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- ANUNCIOS -->
+
+        <article class="forum-secondary">
+
+            <div class="forum-secondary-image">
+                <img src="assets/forum-announcements.jpg" alt="">
+                <span class="forum-image-label">00 Temas / 00 Posts</span>
+            </div>
+
+            <div class="forum-secondary-content">
+
+                <span class="forum-kicker">✧ BULLETIN</span>
+
+                <h3>Anuncios</h3>
+
+                <p>
+                    Novedades, comunicados oficiales y
+                    acontecimientos importantes de nuestra
+                    comunidad.
+                </p>
+
+                <div class="forum-last-topic">
+
+                    <div class="last-topic-copy">
+                        <small>ÚLTIMO TEMA</small>
+                        <a href="#">Novedades de diciembre</a>
+                        <span>por <b>MINJAE KIM</b></span>
+                    </div>
+
+                    <img src="assets/last-user.jpg" alt="">
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<footer class="page-footer">
+    <span>STAY CURIOUS. STAY KIND. <b>HYBRID © 20XX</b></span>
+</footer>
+  
+<script src="header.js"></script>
 </body>
 </html>
