@@ -1,3 +1,5 @@
+/* Tipografías y Colores */
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap');
 :root {
@@ -16,7 +18,7 @@
     --body:'DM Sans',sans-serif
 }
 
-
+/* RESET Y BASE GLOBAL */
 * {
     box-sizing:border-box
 }
@@ -47,6 +49,8 @@ button {
     display:none!important
 }
 
+/* TOPLINE, HEADER Y NAVEGACIÓN */
+
 .topline {
     height:25px;
     padding:0 5%;
@@ -73,6 +77,7 @@ button {
     margin-left:auto
 }
 
+/* Cabecera principal */
 .masthead {
     height:330px;
     position:relative;
@@ -230,6 +235,7 @@ button {
     transform:rotate(10deg)
 }
 
+/* Panel de Búsqueda */
 .search-panel {
     position:relative;
     z-index:9;
@@ -1406,7 +1412,7 @@ body.dashboard-collapsed .notice-card {
     }
 }
 
-/* ========== WEATHER POPUP ======= */
+/* === WEATHER POPUP === */
 
 /* Contenedor */
 
@@ -1601,7 +1607,7 @@ body.dashboard-collapsed .notice-card {
     }
 }
 
-/* ===== HYBRID COMMUNITY HUB ===== */
+/* ==== COMMUNITY HUB ==== */
 
 .community-hub {
     display: grid;
@@ -1617,7 +1623,7 @@ body.dashboard-collapsed .notice-card {
     min-width: 0;
 }
 
-/* ====== COLUMNA IZQUIERDA ====== */
+/* ==== COLUMNA IZQUIERDA ==== */
 
 .hub-left {
     display: flex;
@@ -1705,7 +1711,7 @@ body.dashboard-collapsed .notice-card {
     letter-spacing: 1px;
 }
 
-/* ====== PLAYLIST / TRAMAS ====== */
+/* PLAYLIST / TRAMAS */
 
 .hub-playlist {
     padding: 15px 16px;
@@ -1829,7 +1835,7 @@ body.dashboard-collapsed .notice-card {
     letter-spacing: .7px;
 }
 
-/* ====== COLUMNA DERECHA ====== */
+/* ==== COLUMNA DERECHA ==== */
 
 .hub-right {
     display: flex;
@@ -1838,7 +1844,7 @@ body.dashboard-collapsed .notice-card {
     min-width: 0;
 }
 
-/* ====== ACCESOS SUPERIORES ====== */
+/* ACCESOS SUPERIORES */
 
 .hub-shortcuts {
     display: grid;
@@ -1898,7 +1904,7 @@ body.dashboard-collapsed .notice-card {
     letter-spacing: .5px;
 }
 
-/* ====== AVISO CENSO ====== */
+/* ==== AVISO CENSO ==== */
 
 .census-reminder {
     display: flex;
@@ -1928,7 +1934,7 @@ body.dashboard-collapsed .notice-card {
     font-size: 6px;
 }
 
-/* ===== PERSONAJES BUSCADOS ====== */
+/* PERSONAJES BUSCADOS */
 
 .character-searches {
     min-width: 0;
@@ -2025,7 +2031,7 @@ body.dashboard-collapsed .notice-card {
     font-size: 12px;
 }
 
-/* ====== BOTONES INFERIORES ======= */
+/* BOTONES INFERIORES */
 
 .hub-bottom-links {
     display: grid;
@@ -2090,7 +2096,7 @@ body.dashboard-collapsed .notice-card {
     font-style: normal;
 }
 
-/* ===== HUB TABLET ===== */
+/* == HUB TABLET == */
 
 @media(max-width:850px) {
     .community-hub {
@@ -2112,7 +2118,7 @@ body.dashboard-collapsed .notice-card {
     }
 }
 
-/* ====== HUB MÓVIL ===== */
+/* == HUB MÓVIL == */
 
 @media(max-width:600px) {
     .community-hub {
@@ -2201,10 +2207,8 @@ body.dashboard-collapsed .notice-card {
     }
 }
 
-/* =====================
-   FORUM CATEGORY —
-ADMINISTRATIVE ZONE
-==================== */
+/* FORUM CATEGORY —
+ADMINISTRATIVE ZONE */
 
 .forum-category {
     width: min(1120px, 92%);
@@ -2212,7 +2216,7 @@ ADMINISTRATIVE ZONE
     position: relative;
 }
 
-/* ===== CATEGORY SUBHEADER ===== */
+/* CATEGORY SUBHEADER */
 .category-subheader {
     width: 100vw;
     margin-left: calc(50% - 50vw);
@@ -2345,7 +2349,7 @@ ADMINISTRATIVE ZONE
     color: var(--accent);
 }
 
-/* --- CENTRO (TÍTULO SUPERPUESTO) --- */
+/* --- CENTRO (TÍTULO ) --- */
 .sub-center {
     text-align: center;
     position: relative;
@@ -2433,7 +2437,7 @@ ADMINISTRATIVE ZONE
     }
 }
 
-/* ===== CATEGORY GRID ===== */
+/* CATEGORY GRID  */
 
 .category-grid {
     display: grid;
@@ -2443,7 +2447,7 @@ ADMINISTRATIVE ZONE
     align-items: stretch;
 }
 
-/* ===== INFORMATION FEATURE ===== */
+/* INFORMATION FEATURE */
 
 .forum-info {
     grid-row: 1 / 3;
@@ -2583,7 +2587,7 @@ ADMINISTRATIVE ZONE
     pointer-events: none;
 }
 
-/* ===== SECONDARY FORUMS ===== */
+/* SECONDARY FORUMS */
 
 .forum-secondary {
     display: grid;
@@ -2723,7 +2727,7 @@ ADMINISTRATIVE ZONE
     background: var(--panel);
 }
 
-/* ===== TABLET ===== */
+/* == TABLET == */
 
 @media(max-width:850px) {
     .forum-category {
@@ -2747,7 +2751,7 @@ ADMINISTRATIVE ZONE
     }
 }
 
-/* ===== MOBILE ===== */
+/* == MOBILE == */
 
 @media(max-width:600px) {
     .forum-category {
@@ -2834,9 +2838,9 @@ ADMINISTRATIVE ZONE
     }
 }
 
-/* =========================================================
-   ATMÓSFERA VINTAGE GLOW & DREAMY DARK FANTASY (SOLO DARK)
-   ========================================================= */
+/* ================
+   DREAMY DARK FANTASY
+   ================= */
 
 /* 1. Fondo con luces ambientales difusas (Orbs) */
 html:not([data-theme=light]) body {
@@ -2968,9 +2972,9 @@ html:not([data-theme=light]) .shop-ad-button {
     box-shadow: 0 0 16px var(--accent-glow);
 }
 
-/* =========================================================
-   ATMÓSFERA MUTED PASTEL & CELESTIAL DREAM (MODO CLARO)
-   ========================================================= */
+/* =================================
+    MUTED PASTEL & CELESTIAL DREAM 
+   ================================ */
 
 /* 1. Paleta empolvada */
 html[data-theme=light] {
