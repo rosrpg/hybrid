@@ -3134,14 +3134,17 @@ left: 16px;
 transform: rotate(-12deg);
 }
 
-.conero {
-  width: 135px;        /* ancho */
+.hf-doodle .conero {
+  width: 112px !important;
+  max-width: 112px !important;
+  height: auto !important;
   top: 45%;
-  left: 43%;
+  left: 44%;
   color: var(--accent2);
-  opacity: 0.55;      
+  opacity: 0.65;
+  transform: rotate(-4deg);
 }
-
+  
 .d-tail {
 width: 115px;
 bottom: 12px;
