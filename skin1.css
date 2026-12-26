@@ -3134,7 +3134,22 @@ left: 16px;
 transform: rotate(-12deg);
 }
 
-.hf-doodle .conero {
+/* Pajarito volando */
+.hf-doodle.hf-bird {
+  position: absolute;
+  top: 155px;                     
+  left: 38%;                      
+  width: 68px !important;
+  max-width: 68px !important;
+  height: auto !important;
+  color: var(--accent2);         
+  opacity: 0.85;
+  transform: rotate(-8deg);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.hf-doodle.conero {
   width: 45px !important;
   max-width: 45px !important;
   height: auto !important;
