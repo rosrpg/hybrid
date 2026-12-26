@@ -3149,10 +3149,8 @@ transform: rotate(-12deg);
   z-index: 3;
 }
 
-.hf-doodle.d-bird {
-  width: 95px !important;
-  max-width: 95px !important;
-  height: auto !important;
+.d-bird {
+  width: 105px !important;
   top: 45%;
   left: 44%;
   color: var(--accent2);
