@@ -2631,14 +2631,22 @@ ADMINISTRATIVE ZONE */
   color: var(--bg);
 }
 
-.forum-info-decoration {
+.forum-deco {
   position: absolute;
-  right: -13px;
-  bottom: -30px;
+  right: -10px;
+  bottom: -12px;
+  width: 118px;
+  height: 118px;
   color: var(--accent);
-  opacity: 0.07;
-  font-size: 115px;
+  opacity: 0.16;                /* Sutil como marca de agua*/
   pointer-events: none;
+  transform: rotate(-6deg);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.forum-info:hover .forum-deco {
+  opacity: 0.28;                /* Brilla un poco más al pasar el cursor */
+  transform: rotate(-2deg) scale(1.04);
 }
 
 /* SECONDARY FORUMS */
