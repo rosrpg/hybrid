@@ -2970,128 +2970,6 @@ html:not([data-theme=light]) .shop-ad-button {
     box-shadow: 0 0 16px var(--accent-glow);
 }
 
-/* =================================
-    MUTED PASTEL & CELESTIAL DREAM 
-   ================================ */
-
-/* 1. Paleta empolvada */
-html[data-theme=light] {
-    --bg: #cbb7d4;
-    /* Lavanda malva ahumado */
-    --panel: rgba(235, 222, 236, 0.58);
-    /* Cristal lila-crema empolvado */
-    --panel2: rgba(214, 194, 222, 0.52);
-    /* Malva suave para contenedores internos */
-    --text: #3a2f45;
-    /* Ciruela oscuro apagado */
-    --muted: #675875;
-    /* Malva grisáceo medio */
-    --line: rgba(250, 240, 245, 0.42);
-    /* Líneas finas marfil translúcido */
-    --accent: #9b6b8e;
-    /* Rosa antiguo / ciruela dulce */
-    --accent2: #758eb0;
-    /* Azul bruma de montaña */
-    --accent-cream: #f6ece6;
-    /* Crema tibio para brillos y destellos */
-  --input: rgba(242, 232, 242, 0.65);
-    --shadow: rgba(68, 48, 82, 0.14);
-}
-
-/* 2. Fondo degradado cielo de ensueño (Malva -> Rosa nube -> Azul bruma) */
-html[data-theme=light] body {
-    background-color: var(--bg);
-    background-image:
-        radial-gradient(circle at 15% 15%, rgba(232, 182, 198, 0.65) 0%, transparent 50%),
-        radial-gradient(circle at 85% 25%, rgba(154, 182, 214, 0.60) 0%, transparent 55%),
-        radial-gradient(circle at 50% 60%, rgba(196, 174, 212, 0.55) 0%, transparent 60%),
-        radial-gradient(circle at 20% 90%, rgba(224, 178, 188, 0.55) 0%, transparent 50%),
-        linear-gradient(160deg, #bfa6cc 0%, #d8b9c9 48%, #a6b9cf 100%);
-    background-attachment: fixed;
-}
-
-/* 3. Textura de grano vintage  */
-html[data-theme=light] body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 9999;
-    opacity: 0.045;
-    mix-blend-mode: overlay;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-}
-
-/* 4. Tarjetas de cristal ahumado con bordes finos */
-html[data-theme=light] :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-info, .forum-secondary, .profile-caption, .weather-popup) {
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border: 1px solid rgba(246, 236, 230, 0.45);
-    box-shadow:
-    0 10px 28px var(--shadow),
-    inset 0 1px 0 rgba(246, 236, 230, 0.55);
-}
-
-/* 5. Barra superior (.topline) en rosa antiguo suave */
-html[data-theme=light] .topline {
-    background: linear-gradient(90deg, #b895b5, #cfa1b5, #9eb2cc);
-    color: #2f2538;
-    border-bottom: 1px solid rgba(246, 236, 230, 0.4);
-}
-
-/* 6. Fusión atmosférica del Header con el fondo malva */
-html[data-theme=light] .shade {
-    background:
-    linear-gradient(90deg, rgba(65, 48, 78, 0.35), rgba(216, 165, 188, 0.18), rgba(65, 48, 78, 0.35)),
-    linear-gradient(0deg, #cbb7d4 0%, rgba(203, 183, 212, 0.45) 25%, transparent 60%);
-}
-
-/* 7. Títulos y cursivas con brillo crema/marfil */
-html[data-theme=light] :is(.dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .looking-card h2 em, .hub-section-heading h3 em, .sub-center h2 em) {
-    color: #87557a;
-    text-shadow: 0 1px 12px rgba(246, 236, 230, 0.85);
-}
-
-/* 8. Subheader de Categoría con aire celestial y líneas finas */
-html[data-theme=light] .category-subheader {
-    background: linear-gradient(180deg, rgba(188, 162, 204, 0.45) 0%, rgba(218, 192, 214, 0.45) 100%);
-    border-top: 1px solid rgba(246, 236, 230, 0.5);
-    border-bottom: 1px solid rgba(246, 236, 230, 0.5);
-    box-shadow: 0 8px 25px rgba(78, 66, 105, 0.08);
-}
-
-html[data-theme=light] .sub-center h2 {
-    color: var(--accent-cream);
-    text-shadow: 0 2px 18px rgba(82, 56, 94, 0.35);
-}
-
-html[data-theme=light] .sub-center h2 em {
-    color: #7d4e72;
-    text-shadow: 0 0 14px rgba(246, 236, 230, 0.9);
-}
-
-/* 9. Tarjeta "Did you know?" en azul bruma / rosa viejo */
-html[data-theme=light] .fact-card {
-    background: linear-gradient(135deg, rgba(164, 186, 214, 0.48) 0%, rgba(219, 178, 196, 0.48) 100%);
-    color: #3a2f45;
-    border: 1px solid rgba(246, 236, 230, 0.55);
-}
-
-html[data-theme=light] .fact-card button {
-    background: rgba(246, 236, 230, 0.55);
-    color: #3a2f45;
-    border: 1px solid rgba(246, 236, 230, 0.7);
-}
-
-/* 10. Botones y accesos rápidos con contraste suave */
-html[data-theme=light] .hub-shortcut:nth-child(odd),
-html[data-theme=light] .hub-bottom-link:first-child,
-html[data-theme=light] .profile-links a:first-child {
-    background: linear-gradient(135deg, rgba(186, 146, 178, 0.55), rgba(154, 178, 208, 0.55));
-    color: #2f2538;
-    border: 1px solid rgba(246, 236, 230, 0.6);
-}
-
 /* FOOTER ESTADÍSTICAS */
 
 .hybrid-footer {
@@ -3859,3 +3737,124 @@ text-align: center;
 }
 }
 
+/* =================================
+    MUTED PASTEL & CELESTIAL DREAM 
+   ================================ */
+
+/* 1. Paleta empolvada */
+html[data-theme=light] {
+    --bg: #cbb7d4;
+    /* Lavanda malva ahumado */
+    --panel: rgba(235, 222, 236, 0.58);
+    /* Cristal lila-crema empolvado */
+    --panel2: rgba(214, 194, 222, 0.52);
+    /* Malva suave para contenedores internos */
+    --text: #3a2f45;
+    /* Ciruela oscuro apagado */
+    --muted: #675875;
+    /* Malva grisáceo medio */
+    --line: rgba(250, 240, 245, 0.42);
+    /* Líneas finas marfil translúcido */
+    --accent: #9b6b8e;
+    /* Rosa antiguo / ciruela dulce */
+    --accent2: #758eb0;
+    /* Azul bruma de montaña */
+    --accent-cream: #f6ece6;
+    /* Crema tibio para brillos y destellos */
+  --input: rgba(242, 232, 242, 0.65);
+    --shadow: rgba(68, 48, 82, 0.14);
+}
+
+/* 2. Fondo degradado cielo de ensueño (Malva -> Rosa nube -> Azul bruma) */
+html[data-theme=light] body {
+    background-color: var(--bg);
+    background-image:
+        radial-gradient(circle at 15% 15%, rgba(232, 182, 198, 0.65) 0%, transparent 50%),
+        radial-gradient(circle at 85% 25%, rgba(154, 182, 214, 0.60) 0%, transparent 55%),
+        radial-gradient(circle at 50% 60%, rgba(196, 174, 212, 0.55) 0%, transparent 60%),
+        radial-gradient(circle at 20% 90%, rgba(224, 178, 188, 0.55) 0%, transparent 50%),
+        linear-gradient(160deg, #bfa6cc 0%, #d8b9c9 48%, #a6b9cf 100%);
+    background-attachment: fixed;
+}
+
+/* 3. Textura de grano vintage  */
+html[data-theme=light] body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.045;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* 4. Tarjetas de cristal ahumado con bordes finos */
+html[data-theme=light] :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-info, .forum-secondary, .profile-caption, .weather-popup) {
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(246, 236, 230, 0.45);
+    box-shadow:
+    0 10px 28px var(--shadow),
+    inset 0 1px 0 rgba(246, 236, 230, 0.55);
+}
+
+/* 5. Barra superior (.topline) en rosa antiguo suave */
+html[data-theme=light] .topline {
+    background: linear-gradient(90deg, #b895b5, #cfa1b5, #9eb2cc);
+    color: #2f2538;
+    border-bottom: 1px solid rgba(246, 236, 230, 0.4);
+}
+
+/* 6. Fusión atmosférica del Header con el fondo malva */
+html[data-theme=light] .shade {
+    background:
+    linear-gradient(90deg, rgba(65, 48, 78, 0.35), rgba(216, 165, 188, 0.18), rgba(65, 48, 78, 0.35)),
+    linear-gradient(0deg, #cbb7d4 0%, rgba(203, 183, 212, 0.45) 25%, transparent 60%);
+}
+
+/* 7. Títulos y cursivas con brillo crema/marfil */
+html[data-theme=light] :is(.dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .looking-card h2 em, .hub-section-heading h3 em, .sub-center h2 em) {
+    color: #87557a;
+    text-shadow: 0 1px 12px rgba(246, 236, 230, 0.85);
+}
+
+/* 8. Subheader de Categoría con aire celestial y líneas finas */
+html[data-theme=light] .category-subheader {
+    background: linear-gradient(180deg, rgba(188, 162, 204, 0.45) 0%, rgba(218, 192, 214, 0.45) 100%);
+    border-top: 1px solid rgba(246, 236, 230, 0.5);
+    border-bottom: 1px solid rgba(246, 236, 230, 0.5);
+    box-shadow: 0 8px 25px rgba(78, 66, 105, 0.08);
+}
+
+html[data-theme=light] .sub-center h2 {
+    color: var(--accent-cream);
+    text-shadow: 0 2px 18px rgba(82, 56, 94, 0.35);
+}
+
+html[data-theme=light] .sub-center h2 em {
+    color: #7d4e72;
+    text-shadow: 0 0 14px rgba(246, 236, 230, 0.9);
+}
+
+/* 9. Tarjeta "Did you know?" en azul bruma / rosa viejo */
+html[data-theme=light] .fact-card {
+    background: linear-gradient(135deg, rgba(164, 186, 214, 0.48) 0%, rgba(219, 178, 196, 0.48) 100%);
+    color: #3a2f45;
+    border: 1px solid rgba(246, 236, 230, 0.55);
+}
+
+html[data-theme=light] .fact-card button {
+    background: rgba(246, 236, 230, 0.55);
+    color: #3a2f45;
+    border: 1px solid rgba(246, 236, 230, 0.7);
+}
+
+/* 10. Botones y accesos rápidos con contraste suave */
+html[data-theme=light] .hub-shortcut:nth-child(odd),
+html[data-theme=light] .hub-bottom-link:first-child,
+html[data-theme=light] .profile-links a:first-child {
+    background: linear-gradient(135deg, rgba(186, 146, 178, 0.55), rgba(154, 178, 208, 0.55));
+    color: #2f2538;
+    border: 1px solid rgba(246, 236, 230, 0.6);
+}
