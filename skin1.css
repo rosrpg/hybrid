@@ -1,4 +1,7 @@
-/* Tipografías y Colores */
+/* =========================================
+   1. TIPOGRAFÍAS Y VARIABLES GLOBALES
+========================================= */
+
 @import url('https://fonts.googleapis.com/css2?family=Comforter+Brush&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300..700&display=swap');
 @import url('https://solrainha.github.io/honeybee/honeybee.css');
 @import url('https://solrainha.github.io/saturnicons/saturnicons.css');
@@ -19,7 +22,10 @@
     --body:'DM Sans',sans-serif
 }
 
-/* RESET Y BASE GLOBAL */
+/* ===============================
+   2. RESET Y ESTILOS BASE
+=============================== */
+
 * {
     box-sizing:border-box
 }
@@ -50,7 +56,9 @@ button {
     display:none!important
 }
 
-/* TOPLINE, HEADER Y NAVEGACIÓN */
+/* ================================
+   3. HEADER Y NAVEGACIÓN
+=============================== */
 
 .topline {
     height:25px;
@@ -309,6 +317,10 @@ button {
     letter-spacing:1px
 }
 
+/* ======================
+   4. DASHBOARD
+====================== */
+
 .dashboard {
     width:min(1120px,92%);
     margin:auto;
@@ -367,6 +379,7 @@ body.dashboard-collapsed .collapse-toggle b {
     transform:rotate(180deg)
 }
 
+/* Collage de Paneles */
 .collage {
     display:grid;
     grid-template-columns:minmax(0,1fr) minmax(0,1.08fr) minmax(0,1fr);
@@ -1413,7 +1426,9 @@ body.dashboard-collapsed .notice-card {
     }
 }
 
-/* === WEATHER POPUP === */
+/* ======================
+   5. WEATHER
+====================== */
 
 /* Contenedor */
 
@@ -1608,7 +1623,9 @@ body.dashboard-collapsed .notice-card {
     }
 }
 
-/* ==== COMMUNITY HUB ==== */
+/* ==========================
+   6. COMMUNITY HUB
+========================== */
 
 .community-hub {
     display: grid;
@@ -1624,7 +1641,7 @@ body.dashboard-collapsed .notice-card {
     min-width: 0;
 }
 
-/* ==== COLUMNA IZQUIERDA ==== */
+/* COLUMNA IZQUIERDA */
 
 .hub-left {
     display: flex;
@@ -1836,7 +1853,7 @@ body.dashboard-collapsed .notice-card {
     letter-spacing: .7px;
 }
 
-/* ==== COLUMNA DERECHA ==== */
+/* COLUMNA DERECHA */
 
 .hub-right {
     display: flex;
@@ -1905,7 +1922,7 @@ body.dashboard-collapsed .notice-card {
     letter-spacing: .5px;
 }
 
-/* ==== AVISO CENSO ==== */
+/* AVISO CENSO */
 
 .census-reminder {
     display: flex;
@@ -2097,7 +2114,7 @@ body.dashboard-collapsed .notice-card {
     font-style: normal;
 }
 
-/* == HUB TABLET == */
+/* HUB TABLET */
 
 @media(max-width:850px) {
     .community-hub {
@@ -2119,7 +2136,7 @@ body.dashboard-collapsed .notice-card {
     }
 }
 
-/* == HUB MÓVIL == */
+/* HUB MÓVIL */
 
 @media(max-width:600px) {
     .community-hub {
@@ -2208,8 +2225,9 @@ body.dashboard-collapsed .notice-card {
     }
 }
 
-/* FORUM CATEGORY —
-ADMINISTRATIVE ZONE */
+/* =======================
+   7. FORUM CATEGORY
+======================= */
 
 .forum-category {
   width: min(1140px, 94%);
@@ -2223,7 +2241,7 @@ ADMINISTRATIVE ZONE */
   align-items: start;
 }
 
-/* 1. FRANJA SUPERIOR */
+/* FRANJA SUPERIOR */
 .category-subheader {
   grid-column: 1 / -1;
   position: relative;
@@ -2276,7 +2294,7 @@ ADMINISTRATIVE ZONE */
   z-index: 2;
 }
 
-/* --- IZQUIERDA SUBHEADER --- */
+/* IZQUIERDA SUBHEADER */
 .sub-left {
   display: flex;
   align-items: center;
@@ -2353,7 +2371,7 @@ ADMINISTRATIVE ZONE */
   color: var(--accent);
 }
 
-/* --- TÍTULO --- */
+/* - TÍTULO - */
 .cat-titu {
   margin-left: auto !important;
   margin-right: 4% !important;
@@ -2399,7 +2417,7 @@ ADMINISTRATIVE ZONE */
   pointer-events: none;
 }
 
-/* 2. BARRA VERTICAL IZQUIERDA */
+/* BARRA VERTICAL IZQUIERDA */
 .category-sidebar {
   grid-column: 1 / 2;
   position: relative;
@@ -2490,7 +2508,7 @@ ADMINISTRATIVE ZONE */
   color: var(--muted);
 }
 
-/* 3. CATEGORY GRID */
+/* CATEGORY GRID */
 .category-grid {
   grid-column: 2 / 3;
   position: relative;
@@ -2836,7 +2854,9 @@ grid-row: auto;
 }
 }
 
-/* FOOTER ESTADÍSTICAS */
+/* ===============================
+   8. FOOTER ESTADÍSTICAS
+=============================== */
 
 .hybrid-footer {
 width: min(1140px, 94%);
@@ -2846,7 +2866,7 @@ font-family: 'DM Sans', sans-serif;
 color: var(--text);
 }
 
-/* 1. CONTENEDOR */
+/* CONTENEDOR */
 .hf-board {
 position: relative;
 background: var(--panel);
@@ -2922,7 +2942,7 @@ right: 18px;
 color: var(--accent);
 }
 
-/* ------ FILA SUPERIOR ----- */
+/* FILA SUPERIOR */
 .hf-board-top {
 position: relative;
 z-index: 2;
@@ -2996,6 +3016,7 @@ color: var(--bg);
 }
 
 /* Último registro + STATS  */
+
 .hf-member {
 display: flex;
 align-items: center;
@@ -3424,7 +3445,7 @@ background: var(--accent);
 color: var(--bg);
 }
 
-/* ---------------- BLOQUE INFERIOR: CHATBOX SVG + CRÉDITOS ---------------- */
+/* BLOQUE INFERIOR: CHATBOX SVG + CRÉDITOS */
 .hf-bottom {
 display: grid;
 grid-template-columns: 220px 1fr;
@@ -3510,7 +3531,7 @@ color: var(--muted);
 color: var(--text);
 }
 
-/* -----  COPYRIGHT ----- */
+/* COPYRIGHT */
 .hf-copyright {
 display: flex;
 align-items: center;
@@ -3549,7 +3570,7 @@ opacity: 0.5;
 background: linear-gradient(90deg, var(--accent), transparent);
 }
 
-/* -------- RESPONSIVE ------- */
+/* -- RESPONSIVE -- */
 @media (max-width: 960px) {
 .hf-board-top,
 .hf-board-bottom {
@@ -3584,7 +3605,9 @@ text-align: center;
 }
 
 
-/* ==== DREAMY DARK FANTASY === */
+/* ===============================
+   9. DREAMY DARK FANTASY
+============================= */
 
 /* 1. Fondo con luces ambientales  */
 html:not([data-theme=light]) body {
@@ -4003,8 +4026,9 @@ html:not([data-theme=light]) .hf-visit-link:hover {
 
 }
     
-/* ===== MUTED PASTEL & CELESTIAL DREAM 
-   ================================ */
+/* ========================================
+   10. MUTED PASTEL & CELESTIAL DREAM
+========================================= */
 
 /* 1. Paleta empolvada */
 html[data-theme=light] {
