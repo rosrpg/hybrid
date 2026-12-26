@@ -3534,6 +3534,8 @@ color: var(--accent);
 }
 
 .hf-record {
+position: relative;
+overflow: visible !important;
 display: flex;
 align-items: center;
 gap: 8px;
@@ -3548,6 +3550,25 @@ margin-bottom: 14px;
 
 .hf-record i {
 color: var(--accent);
+}
+
+/* Animalito asomándose */
+.hf-pet {
+  position: absolute;
+  right: 18px;                    
+  bottom: calc(100% - 6px);       
+  width: 66px !important;
+  max-width: 66px !important;
+  height: auto !important;
+  color: var(--accent);          
+  pointer-events: none;
+  z-index: 3;
+  transition: transform 0.3s ease;
+}
+
+/* Saludo al pasar el cursor */
+.hf-record:hover .hf-pet {
+  transform: translateY(-3px);
 }
 
 .hf-names {
