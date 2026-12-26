@@ -2370,7 +2370,7 @@ ADMINISTRATIVE ZONE */
 /* Doodle */
 .cat-z {
   position: absolute;
-  top: -24px;                     /* Altura */
+  top: -18px;                     /* Altura */
   left: -10px;                    /* Alineado */
   width: 54px;                    /* Tamaño */
   height: auto;
