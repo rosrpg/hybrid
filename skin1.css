@@ -3341,20 +3341,6 @@ color: var(--accent);
   transform: translateY(-3px);
 }
 
-.hf-names {
-margin-top: 8px;
-max-height: 54px;
-overflow-y: auto;
-font-size: 8.5px;
-line-height: 1.65;
-color: var(--muted);
-}
-
-.hf-names a {
-text-decoration: none;
-font-weight: 600;
-}
-
 /* Foro Destacado */
 .hf-featured {
 display: flex;
