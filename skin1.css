@@ -3858,3 +3858,169 @@ html[data-theme=light] .profile-links a:first-child {
     color: #2f2538;
     border: 1px solid rgba(246, 236, 230, 0.6);
 }
+
+/* 11. FOOTER  */
+html[data-theme=light] .hybrid-footer {
+
+    color: var(--text);
+}
+
+html[data-theme=light] .hf-board {
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(235, 218, 235, 0.78),
+        rgba(207, 195, 224, 0.68),
+        rgba(219, 207, 221, 0.78)
+    );
+
+    border: 1px solid rgba(246, 236, 230, 0.65);
+
+    box-shadow:
+    0 18px 45px rgba(68, 48, 82, 0.12),
+    inset 0 1px 0 rgba(255,255,255,0.65);
+}
+
+html[data-theme=light] .hf-doodle {
+
+    opacity: 0.32;
+}
+
+html[data-theme=light] .hf-bird,
+html[data-theme=light] .d-bird {
+
+    color: #758eb0;
+    opacity: 0.55;
+}
+
+html[data-theme=light] .d-squirrel,
+html[data-theme=light] .d-ears,
+html[data-theme=light] .d-tail {
+
+    color: #9b6b8e;
+}
+
+html[data-theme=light] .hf-browser {
+
+    background: rgba(231, 217, 234, 0.72);
+
+    border: 1px solid rgba(246, 236, 230, 0.65);
+
+    box-shadow:
+    0 10px 26px rgba(68, 48, 82, 0.10),
+    inset 0 1px 0 rgba(255,255,255,0.45);
+}
+
+html[data-theme=light] .hf-window-header {
+
+    background: rgba(197, 174, 205, 0.55);
+
+    border-bottom: 1px solid rgba(246, 236, 230, 0.55);
+}
+
+html[data-theme=light] .hf-win-url {
+
+    background: rgba(246, 236, 240, 0.65);
+
+    border-color: rgba(255,255,255,0.55);
+
+}
+
+html[data-theme=light] .hf-card {
+
+    background: rgba(226, 211, 231, 0.68);
+
+    border: 1px solid rgba(246, 236, 230, 0.65);
+
+    box-shadow:
+    0 12px 30px rgba(68, 48, 82, 0.09),
+    inset 0 1px 0 rgba(255,255,255,0.45);
+}
+
+html[data-theme=light] .hf-card:hover {
+
+    border-color: var(--accent2);
+}
+
+html[data-theme=light] .hf-polaroid {
+
+    background: rgba(246, 236, 230, 0.82);
+
+    border-color: rgba(255,255,255,0.75);
+
+    box-shadow: 0 8px 20px rgba(68, 48, 82, 0.12);
+}
+
+html[data-theme=light] .hf-badge {
+
+    background: #ad789b;
+
+    color: #fff7f2;
+
+    box-shadow: 0 6px 16px rgba(155, 107, 142, 0.20);
+}
+
+html[data-theme=light] .hf-badge.alt {
+
+    background: #829bb9;
+
+    color: #fffaf5;
+
+    box-shadow: 0 6px 16px rgba(117, 142, 176, 0.20);
+}
+
+html[data-theme=light] .hf-acceso a {
+
+    background: rgba(246, 236, 240, 0.60);
+
+    border-color: rgba(255,255,255,0.55);
+}
+
+html[data-theme=light] .hf-acceso a:hover {
+
+    background: linear-gradient(
+        135deg,
+        #b98cae,
+        #94a9c4
+    );
+
+    color: #fffaf5;
+}
+
+html[data-theme=light] .hf-acceso a:hover i {
+
+    color: #fffaf5;
+}
+
+html[data-theme=light] .hf-copyright {
+
+    background: rgba(222, 204, 226, 0.72);
+
+    border-color: rgba(246, 236, 230, 0.65);
+
+    box-shadow: 0 6px 18px rgba(68, 48, 82, 0.07);
+}
+
+html[data-theme=light] .hf-icon-stamp {
+
+    background: #ad789b;
+    color: #fffaf5;
+}
+
+html[data-theme=light] .hf-featured-sticker {
+
+    background: #829bb9;
+    color: #fffaf5;
+}
+
+html[data-theme=light] .hf-visit-link:hover {
+
+    background: linear-gradient(
+        135deg,
+        #ad789b,
+        #829bb9
+    );
+
+    color: white;
+}
