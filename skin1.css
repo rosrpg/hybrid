@@ -3134,7 +3134,6 @@ left: 16px;
 transform: rotate(-12deg);
 }
 
-/* Pajarito volando */
 .hf-doodle.hf-bird {
   position: absolute;
   top: 155px;                     
@@ -3157,7 +3156,21 @@ transform: rotate(-12deg);
   opacity: 0.65;
   transform: rotate(-4deg);
 }
-  
+
+.d-squirrel {
+  position: absolute;
+  bottom: 92px;                   
+  right: 44px;                    
+  width: 78px !important;
+  max-width: 78px !important;
+  height: auto !important;
+  color: var(--accent);          
+  opacity: 0.85;
+  transform: rotate(4deg);
+  pointer-events: none;
+  z-index: 3;
+}
+
 .d-tail {
 width: 115px;
 bottom: 12px;
