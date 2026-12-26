@@ -3134,11 +3134,12 @@ left: 16px;
 transform: rotate(-12deg);
 }
 
-.d-spark {
-width: 68px;
-top: 46%;
-left: 47%;
-color: var(--accent2);
+.conero {
+  width: 135px;        /* ancho */
+  top: 45%;
+  left: 43%;
+  color: var(--accent2);
+  opacity: 0.55;      
 }
 
 .d-tail {
@@ -3148,7 +3149,7 @@ right: 18px;
 color: var(--accent);
 }
 
-/* ---------------- FILA SUPERIOR ---------------- */
+/* ------ FILA SUPERIOR ----- */
 .hf-board-top {
 position: relative;
 z-index: 2;
