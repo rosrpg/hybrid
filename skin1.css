@@ -3735,7 +3735,82 @@ html:not([data-theme=light]) .shop-ad-button {
     color: #141022;
     box-shadow: 0 0 16px var(--accent-glow);
 
-/* 9. FOOTER */
+/* 9. Foros y Categorías */
+
+html:not([data-theme="light"]) :is(
+    .category-subheader,
+    .category-sidebar,
+    .forum-info,
+    .forum-sec
+) {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow:
+        0 12px 30px var(--shadow),
+        inset 0 1px 1px rgba(255, 235, 245, 0.13);
+}
+
+html:not([data-theme="light"]) .category-subheader {
+    background: linear-gradient(
+        135deg,
+        rgba(30, 25, 48, 0.94),
+        rgba(48, 30, 55, 0.88),
+        rgba(25, 29, 55, 0.92)
+    );
+    border-color: rgba(244, 114, 162, 0.22);
+}
+
+html:not([data-theme="light"]) .category-sidebar {
+    background: rgba(24, 22, 38, 0.94);
+    border-color: rgba(244, 114, 162, 0.2);
+    border-top: 1px dashed rgba(244, 114, 162, 0.25);
+}
+
+html:not([data-theme="light"]) .forum-info {
+    background: rgba(25, 23, 39, 0.92);
+    border-color: rgba(244, 114, 162, 0.22);
+}
+
+html:not([data-theme="light"]) .forum-sec {
+    background: rgba(24, 22, 38, 0.94);
+    border-color: rgba(244, 114, 162, 0.2);
+}
+
+html:not([data-theme="light"]) .forum-sec-borde {
+    background: linear-gradient(
+        180deg,
+        #d66b9b 0%,
+        #896aaf 52%,
+        #536a9b 100%
+    );
+}
+
+html:not([data-theme="light"]) .forum-sec-borde::after {
+    background: linear-gradient(
+        180deg,
+        rgba(12, 11, 22, 0.12),
+        rgba(12, 11, 22, 0.38)
+    );
+}
+
+html:not([data-theme="light"]) .forum-sec-borde .forum-label {
+    color: #fff4f5;
+    text-shadow: 0 0 10px rgba(244, 114, 162, 0.35);
+}
+
+html:not([data-theme="light"]) .forum-info-image::after {
+    background: linear-gradient(
+        transparent,
+        rgba(12, 11, 22, 0.72)
+    );
+}
+
+html:not([data-theme="light"]) .forum-deco {
+    color: var(--accent);
+    filter: drop-shadow(0 0 10px var(--accent-glow));
+}
+    
+/* 10. FOOTER */
 
 html:not([data-theme=light]) .hf-board {
 
@@ -3974,7 +4049,7 @@ html[data-theme=light] {
     --shadow: rgba(68, 48, 82, 0.14);
 }
 
-/* 2. Fondo degradado cielo de ensueño (Malva -> Rosa nube -> Azul bruma) */
+/* 2. Fondo degradado (Malva -> Rosa nube -> Azul bruma) */
 html[data-theme=light] body {
     background-color: var(--bg);
     background-image:
@@ -4008,7 +4083,7 @@ html[data-theme=light] :is(.nav, .panel-card, .switcher-card, .notice-card, .loo
     inset 0 1px 0 rgba(246, 236, 230, 0.55);
 }
 
-/* 5. Barra superior (.topline) en rosa antiguo suave */
+/* 5. Barra superior (.topline) en rosa suave */
 html[data-theme=light] .topline {
     background: linear-gradient(90deg, #b895b5, #cfa1b5, #9eb2cc);
     color: #2f2538;
@@ -4028,25 +4103,7 @@ html[data-theme=light] :is(.dashboard-bar em, .profile-caption h2 em, .notice-sl
     text-shadow: 0 1px 12px rgba(246, 236, 230, 0.85);
 }
 
-/* 8. Subheader de Categoría con aire celestial y líneas finas */
-html[data-theme=light] .category-subheader {
-    background: linear-gradient(180deg, rgba(188, 162, 204, 0.45) 0%, rgba(218, 192, 214, 0.45) 100%);
-    border-top: 1px solid rgba(246, 236, 230, 0.5);
-    border-bottom: 1px solid rgba(246, 236, 230, 0.5);
-    box-shadow: 0 8px 25px rgba(78, 66, 105, 0.08);
-}
-
-html[data-theme=light] .sub-center h2 {
-    color: var(--accent-cream);
-    text-shadow: 0 2px 18px rgba(82, 56, 94, 0.35);
-}
-
-html[data-theme=light] .sub-center h2 em {
-    color: #7d4e72;
-    text-shadow: 0 0 14px rgba(246, 236, 230, 0.9);
-}
-
-/* 9. Tarjeta "Did you know?" en azul bruma / rosa viejo */
+/* 8. Tarjeta "Did you know?" */
 html[data-theme=light] .fact-card {
     background: linear-gradient(135deg, rgba(164, 186, 214, 0.48) 0%, rgba(219, 178, 196, 0.48) 100%);
     color: #3a2f45;
@@ -4059,7 +4116,7 @@ html[data-theme=light] .fact-card button {
     border: 1px solid rgba(246, 236, 230, 0.7);
 }
 
-/* 10. Botones y accesos rápidos con contraste suave */
+/* 9. Botones y accesos rápidos */
 html[data-theme=light] .hub-shortcut:nth-child(odd),
 html[data-theme=light] .hub-bottom-link:first-child,
 html[data-theme=light] .profile-links a:first-child {
@@ -4068,6 +4125,75 @@ html[data-theme=light] .profile-links a:first-child {
     border: 1px solid rgba(246, 236, 230, 0.6);
 }
 
+/* 10. Foros y Categorías */
+
+html[data-theme="light"] :is(
+    .category-subheader,
+    .category-sidebar,
+    .forum-info,
+    .forum-sec
+) {
+    background: rgba(235, 222, 236, 0.58);
+    border: 1px solid rgba(246, 236, 230, 0.55);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow:
+        0 10px 28px var(--shadow),
+        inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+html[data-theme="light"] .category-subheader {
+    background: linear-gradient(
+        135deg,
+        rgba(188, 162, 204, 0.55),
+        rgba(218, 192, 214, 0.65),
+        rgba(164, 186, 214, 0.45)
+    );
+    border-bottom: 1px dashed rgba(246, 236, 230, 0.65);
+}
+
+html[data-theme="light"] .category-sidebar {
+    border-top: 1px dashed rgba(155, 107, 142, 0.25);
+}
+
+html[data-theme="light"] .forum-sec {
+    background: rgba(235, 222, 236, 0.68);
+}
+
+html[data-theme="light"] .forum-sec-borde {
+    background: linear-gradient(
+        180deg,
+        #b58aa9 0%,
+        #9b82ad 48%,
+        #91a9c5 100%
+    );
+}
+
+html[data-theme="light"] .forum-sec-borde::after {
+    background: linear-gradient(
+        180deg,
+        rgba(58, 47, 69, 0.05),
+        rgba(58, 47, 69, 0.22)
+    );
+}
+
+html[data-theme="light"] .forum-sec-borde .forum-label {
+    color: #fff8f4;
+    text-shadow: 0 1px 5px rgba(58, 47, 69, 0.3);
+}
+
+html[data-theme="light"] .forum-info-image::after {
+    background: linear-gradient(
+        transparent,
+        rgba(58, 47, 69, 0.55)
+    );
+}
+
+html[data-theme="light"] .forum-deco {
+    color: #9b6b8e;
+    opacity: 0.13;
+}
+    
 /* 11. FOOTER  */
 html[data-theme=light] .hybrid-footer {
 
