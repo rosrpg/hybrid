@@ -2836,140 +2836,6 @@ grid-row: auto;
 }
 }
 
-/* ================
-   DREAMY DARK FANTASY
-   ================= */
-
-/* 1. Fondo con luces ambientales difusas (Orbs) */
-html:not([data-theme=light]) body {
-    background-color: var(--bg);
-    background-image:
-    radial-gradient(circle at 12% 18%, rgba(244, 114, 162, 0.14) 0%, transparent 45%),
-    radial-gradient(circle at 88% 55%, rgba(110, 118, 255, 0.14) 0%, transparent 50%),
-    radial-gradient(circle at 45% 90%, rgba(244, 114, 162, 0.09) 0%, transparent 45%);
-    background-attachment: fixed;
-}
-
-/* 2. Textura de grano fotográfico vintage en toda la pantalla */
-html:not([data-theme=light]) body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 9999;
-    opacity: 0.038;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-}
-
-/* 3. Efecto cristal traslúcido y brillo lunar superior en tus paneles */
-html:not([data-theme=light]) :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-info, .forum-secondary, .profile-caption, .weather-popup) {
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    box-shadow:
-    0 10px 30px var(--shadow),
-    inset 0 1px 1px rgba(255, 235, 245, 0.14);
-}
-
-/* 4. Fusión suave de la cabecera (Masthead) con el fondo oscuro */
-html:not([data-theme=light]) .masthead {
-    background: #121024;
-}
-
-html:not([data-theme=light]) .shade {
-    background:
-    linear-gradient(90deg, rgba(12,11,22,.65), rgba(244,114,162,.12), rgba(12,11,22,.65)),
-    linear-gradient(0deg, #0c0b16 2%, transparent 48%);
-}
-
-html:not([data-theme=light]) .logo {
-    text-shadow: 0 0 28px rgba(247, 236, 228, 0.35), 0 4px 20px rgba(0,0,0,0.6);
-}
-
-html:not([data-theme=light]) .logo span,
-html:not([data-theme=light]) .mast-foot b {
-    color: var(--accent);
-    text-shadow: 0 0 16px var(--accent-glow);
-}
-
-/* 5. Resplandor onírico (Glow) en tipografías Playfair Display y cursivas */
-html:not([data-theme=light]) :is(.mast-copy p, .dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .looking-card h2 em, .shop-ad h2 em, .hub-section-heading h3 em, .category-heading h2 em, .profile-stamp) {
-    color: var(--accent);
-    text-shadow: 0 0 14px var(--accent-glow);
-}
-
-/* 6. ("Did you know?") */
-html:not([data-theme=light]) .fact-card {
-    background: linear-gradient(135deg, rgba(244, 114, 162, 0.18) 0%, rgba(30, 28, 60, 0.72) 100%);
-    color: var(--text);
-    border: 1px solid rgba(244, 114, 162, 0.35);
-    backdrop-filter: blur(14px);
-    box-shadow: 0 0 25px rgba(244, 114, 162, 0.12), inset 0 1px 1px rgba(255, 228, 240, 0.25);
-}
-
-html:not([data-theme=light]) .fact-card .eyebrow {
-    color: var(--accent);
-}
-
-html:not([data-theme=light]) .fact-symbol {
-    color: rgba(244, 114, 162, 0.28);
-    text-shadow: 0 0 18px var(--accent-glow);
-}
-
-html:not([data-theme=light]) .fact-card button {
-    background: rgba(244, 114, 162, 0.22);
-    color: var(--text);
-    border: 1px solid var(--accent);
-    box-shadow: 0 0 12px rgba(244, 114, 162, 0.25);
-    transition: .25s;
-}
-
-html:not([data-theme=light]) .fact-card button:hover {
-    background: var(--accent);
-    color: #120f1d;
-}
-
-html:not([data-theme=light]) .fact-index {
-    color: var(--muted);
-}
-
-/* 7. Accesos rápidos (.hub-shortcut) y botones destacados con brillo cristalino */
-html:not([data-theme=light]) .hub-shortcut:nth-child(odd),
-html:not([data-theme=light]) .hub-bottom-link:first-child {
-    background: linear-gradient(135deg, rgba(244, 114, 162, 0.26), rgba(45, 38, 82, 0.75));
-    color: var(--text);
-    border: 1px solid rgba(244, 114, 162, 0.42);
-    box-shadow: 0 0 18px rgba(244, 114, 162, 0.14);
-}
-
-html:not([data-theme=light]) .hub-shortcut:nth-child(odd) .shortcut-icon,
-html:not([data-theme=light]) .hub-bottom-link:first-child .bottom-icon {
-    color: var(--accent);
-    text-shadow: 0 0 12px var(--accent-glow);
-}
-
-/* 8. Barra superior (.topline) y Shop Ad */
-html:not([data-theme=light]) .topline {
-    background: linear-gradient(90deg, #251d42, #3b234a, #251d42);
-    color: var(--text);
-    border-bottom: 1px solid var(--line);
-}
-
-html:not([data-theme=light]) .topline:before {
-    background: var(--accent);
-    box-shadow: 0 0 8px var(--accent);
-}
-
-html:not([data-theme=light]) .shop-ad .eyebrow,
-html:not([data-theme=light]) .character-overlay small {
-    color: var(--accent);
-}
-
-html:not([data-theme=light]) .shop-ad-button {
-    background: var(--accent);
-    color: #141022;
-    box-shadow: 0 0 16px var(--accent-glow);
-}
-
 /* FOOTER ESTADÍSTICAS */
 
 .hybrid-footer {
@@ -3737,8 +3603,351 @@ text-align: center;
 }
 }
 
-/* =================================
-    MUTED PASTEL & CELESTIAL DREAM 
+
+/* ==== DREAMY DARK FANTASY === */
+
+/* 1. Fondo con luces ambientales  */
+html:not([data-theme=light]) body {
+    background-color: var(--bg);
+    background-image:
+    radial-gradient(circle at 12% 18%, rgba(244, 114, 162, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 88% 55%, rgba(110, 118, 255, 0.14) 0%, transparent 50%),
+    radial-gradient(circle at 45% 90%, rgba(244, 114, 162, 0.09) 0%, transparent 45%);
+    background-attachment: fixed;
+}
+
+/* 2. Textura de grano fotográfico vintage */
+html:not([data-theme=light]) body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.038;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* 3. Efecto cristal traslúcido y brillo en paneles */
+html:not([data-theme=light]) :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-info, .forum-secondary, .profile-caption, .weather-popup, .hf-board, .hf-browser, .hf-card) {
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow:
+    0 10px 30px var(--shadow),
+    inset 0 1px 1px rgba(255, 235, 245, 0.14);
+}
+
+/* 4. Fusión suave de la cabecera con el fondo oscuro */
+html:not([data-theme=light]) .masthead {
+    background: #121024;
+}
+
+html:not([data-theme=light]) .shade {
+    background:
+    linear-gradient(90deg, rgba(12,11,22,.65), rgba(244,114,162,.12), rgba(12,11,22,.65)),
+    linear-gradient(0deg, #0c0b16 2%, transparent 48%);
+}
+
+html:not([data-theme=light]) .logo {
+    text-shadow: 0 0 28px rgba(247, 236, 228, 0.35), 0 4px 20px rgba(0,0,0,0.6);
+}
+
+html:not([data-theme=light]) .logo span,
+html:not([data-theme=light]) .mast-foot b {
+    color: var(--accent);
+    text-shadow: 0 0 16px var(--accent-glow);
+}
+
+/* 5. Resplandor en tipografías Playfair Display y cursivas */
+html:not([data-theme=light]) :is(.mast-copy p, .dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .looking-card h2 em, .shop-ad h2 em, .hub-section-heading h3 em, .category-heading h2 em, .profile-stamp) {
+    color: var(--accent);
+    text-shadow: 0 0 14px var(--accent-glow);
+}
+
+/* 6. Did you know? */
+html:not([data-theme=light]) .fact-card {
+    background: linear-gradient(135deg, rgba(244, 114, 162, 0.18) 0%, rgba(30, 28, 60, 0.72) 100%);
+    color: var(--text);
+    border: 1px solid rgba(244, 114, 162, 0.35);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 0 25px rgba(244, 114, 162, 0.12), inset 0 1px 1px rgba(255, 228, 240, 0.25);
+}
+
+html:not([data-theme=light]) .fact-card .eyebrow {
+    color: var(--accent);
+}
+
+html:not([data-theme=light]) .fact-symbol {
+    color: rgba(244, 114, 162, 0.28);
+    text-shadow: 0 0 18px var(--accent-glow);
+}
+
+html:not([data-theme=light]) .fact-card button {
+    background: rgba(244, 114, 162, 0.22);
+    color: var(--text);
+    border: 1px solid var(--accent);
+    box-shadow: 0 0 12px rgba(244, 114, 162, 0.25);
+    transition: .25s;
+}
+
+html:not([data-theme=light]) .fact-card button:hover {
+    background: var(--accent);
+    color: #120f1d;
+}
+
+html:not([data-theme=light]) .fact-index {
+    color: var(--muted);
+}
+
+/* 7. Accesos rápidos (.hub-shortcut)  */
+html:not([data-theme=light]) .hub-shortcut:nth-child(odd),
+html:not([data-theme=light]) .hub-bottom-link:first-child {
+    background: linear-gradient(135deg, rgba(244, 114, 162, 0.26), rgba(45, 38, 82, 0.75));
+    color: var(--text);
+    border: 1px solid rgba(244, 114, 162, 0.42);
+    box-shadow: 0 0 18px rgba(244, 114, 162, 0.14);
+}
+
+html:not([data-theme=light]) .hub-shortcut:nth-child(odd) .shortcut-icon,
+html:not([data-theme=light]) .hub-bottom-link:first-child .bottom-icon {
+    color: var(--accent);
+    text-shadow: 0 0 12px var(--accent-glow);
+}
+
+/* 8. Barra superior (.topline) y Shop Ad */
+html:not([data-theme=light]) .topline {
+    background: linear-gradient(90deg, #251d42, #3b234a, #251d42);
+    color: var(--text);
+    border-bottom: 1px solid var(--line);
+}
+
+html:not([data-theme=light]) .topline:before {
+    background: var(--accent);
+    box-shadow: 0 0 8px var(--accent);
+}
+
+html:not([data-theme=light]) .shop-ad .eyebrow,
+html:not([data-theme=light]) .character-overlay small {
+    color: var(--accent);
+}
+
+html:not([data-theme=light]) .shop-ad-button {
+    background: var(--accent);
+    color: #141022;
+    box-shadow: 0 0 16px var(--accent-glow);
+
+/* 9. FOOTER */
+
+html:not([data-theme=light]) .hf-board {
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(29, 25, 48, 0.94),
+        rgba(23, 21, 42, 0.92),
+        rgba(34, 25, 52, 0.94)
+    );
+
+    border: 1px solid rgba(244, 114, 162, 0.20);
+
+    box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.35),
+    inset 0 1px 1px rgba(255, 235, 245, 0.10);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+}
+
+html:not([data-theme=light]) .hf-doodle {
+
+    opacity: 0.38;
+
+    filter: drop-shadow(
+        0 0 8px rgba(244, 114, 162, 0.18)
+    );
+
+}
+
+html:not([data-theme=light]) .hf-bird,
+html:not([data-theme=light]) .d-bird {
+
+    color: #9290d5;
+    opacity: 0.58;
+
+}
+
+html:not([data-theme=light]) .d-squirrel,
+html:not([data-theme=light]) .d-ears,
+html:not([data-theme=light]) .d-tail {
+
+    color: #f08aaf;
+
+}
+
+html:not([data-theme=light]) .hf-browser {
+
+    background: rgba(27, 24, 45, 0.88);
+
+    border: 1px solid rgba(244, 114, 162, 0.20);
+
+    box-shadow:
+    0 10px 26px rgba(0, 0, 0, 0.30),
+    inset 0 1px 1px rgba(255, 235, 245, 0.08);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+}
+
+html:not([data-theme=light]) .hf-window-header {
+
+    background: rgba(45, 34, 65, 0.85);
+
+    border-bottom: 1px solid rgba(244, 114, 162, 0.18);
+
+}
+
+html:not([data-theme=light]) .hf-win-url {
+
+    background: rgba(17, 15, 31, 0.75);
+
+    border-color: rgba(244, 114, 162, 0.15);
+
+}
+
+html:not([data-theme=light]) .hf-card {
+
+    background: rgba(35, 29, 55, 0.88);
+
+    border: 1px solid rgba(244, 114, 162, 0.18);
+
+    box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.25),
+    inset 0 1px 1px rgba(255, 235, 245, 0.07);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+}
+
+html:not([data-theme=light]) .hf-card:hover {
+
+    border-color: rgba(244, 114, 162, 0.55);
+
+    box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.30),
+    0 0 16px rgba(244, 114, 162, 0.08);
+
+}
+
+html:not([data-theme=light]) .hf-polaroid {
+
+    background: rgba(43, 36, 60, 0.95);
+
+    border-color: rgba(244, 114, 162, 0.22);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.30);
+
+}
+
+html:not([data-theme=light]) .hf-badge {
+
+    background: linear-gradient(
+        145deg,
+        #e987b0,
+        #ad638f
+    );
+
+    color: #1c1425;
+
+    box-shadow:
+    0 6px 18px rgba(244, 114, 162, 0.20);
+
+}
+
+html:not([data-theme=light]) .hf-badge.alt {
+
+    background: linear-gradient(
+        145deg,
+        #9996d9,
+        #686caa
+    );
+
+    color: #151426;
+
+    box-shadow:
+    0 6px 18px rgba(110, 118, 255, 0.20);
+
+}
+
+html:not([data-theme=light]) .hf-acceso a {
+
+    background: rgba(34, 29, 52, 0.90);
+
+    border-color: rgba(244, 114, 162, 0.17);
+
+}
+
+html:not([data-theme=light]) .hf-acceso a:hover {
+
+    background: linear-gradient(
+        135deg,
+        #d97da6,
+        #8885c5
+    );
+
+    color: #171323;
+
+    box-shadow:
+    0 0 18px rgba(244, 114, 162, 0.20);
+
+}
+
+html:not([data-theme=light]) .hf-acceso a:hover i {
+
+    color: #171323;
+
+}
+
+html:not([data-theme=light]) .hf-copyright {
+
+    background: rgba(31, 26, 49, 0.92);
+
+    border-color: rgba(244, 114, 162, 0.20);
+
+    box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.20),
+    inset 0 1px 0 rgba(255, 235, 245, 0.06);
+
+}
+
+html:not([data-theme=light]) .hf-icon-stamp {
+
+    background: #d97da6;
+    color: #171323;
+
+}
+
+html:not([data-theme=light]) .hf-featured-sticker {
+
+    background: #8885c5;
+    color: #171323;
+
+}
+
+html:not([data-theme=light]) .hf-visit-link:hover {
+
+    background: linear-gradient(
+        135deg,
+        #d97da6,
+        #8885c5
+    );
+
+    color: #171323;
+
+}
+    
+/* ===== MUTED PASTEL & CELESTIAL DREAM 
    ================================ */
 
 /* 1. Paleta empolvada */
@@ -3790,7 +3999,7 @@ html[data-theme=light] body::before {
 }
 
 /* 4. Tarjetas de cristal ahumado con bordes finos */
-html[data-theme=light] :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-info, .forum-secondary, .profile-caption, .weather-popup) {
+html[data-theme=light] :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-info, .forum-secondary, .profile-caption, .weather-popup, .hf-board, .hf-browser, .hf-card, .hf-copyright, .hf-polaroid) {
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border: 1px solid rgba(246, 236, 230, 0.45);
