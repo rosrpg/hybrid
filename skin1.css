@@ -2354,23 +2354,33 @@ ADMINISTRATIVE ZONE */
 }
 
 /* --- TÍTULO --- */
-.sub-center {
+.cat-titu {
   margin-left: auto !important;
   margin-right: 4% !important;
   text-align: center;
   position: relative;
-  padding: 0;
+  padding: 18px 0 0;
 }
 
-.sub-kicker {
-  display: block;
-  font: 400 23px/1 "Comforter Brush", cursive;
-  color: var(--muted);
-  margin-bottom: -4px;
-  letter-spacing: 0.5px;
+.cat-doodle {
+  position: relative;
+  display: inline-block;
 }
 
-.sub-center h2 {
+/* Doodle */
+.cat-z {
+  position: absolute;
+  top: -24px;                     /* Altura */
+  left: -10px;                    /* Alineado */
+  width: 54px;                    /* Tamaño */
+  height: auto;
+  color: var(--accent);           
+  transform: rotate(-10deg);      /* Inclinación */
+  filter: drop-shadow(0 0 10px var(--accent-glow));
+  pointer-events: none;
+}
+
+.cat-titu h2 {
   margin: 0;
   position: relative;
   font: 600 clamp(46px, 5.8vw, 72px)/0.95 "Playfair Display", serif;
@@ -2379,7 +2389,7 @@ ADMINISTRATIVE ZONE */
   text-shadow: 0 4px 22px var(--shadow);
 }
 
-.sub-center h2 em {
+.cat-titu h2 em {
   display: block;
   margin-top: -20px;
   font: 400 clamp(42px, 5vw, 62px)/0.9 "Comforter Brush", cursive;
