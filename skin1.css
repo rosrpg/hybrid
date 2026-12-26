@@ -3297,12 +3297,6 @@ font: 700 22px/1 'Space Grotesk', sans-serif;
 color: var(--text);
 }
 
-.hf-sub {
-display: block;
-font: 400 22px/0.9 'Pinyon Script', cursive;
-color: var(--accent);
-}
-
 .hf-record {
 position: relative;
 overflow: visible !important;
