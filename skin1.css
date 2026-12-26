@@ -1,6 +1,7 @@
 /* Tipografías y Colores */
 @import url('https://fonts.googleapis.com/css2?family=Comforter+Brush&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300..700&display=swap');
 @import url('https://solrainha.github.io/honeybee/honeybee.css');
+@import url('https://solrainha.github.io/saturnicons/saturnicons.css');
 
 :root {
     --bg:#0c0b16;
