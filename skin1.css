@@ -1007,6 +1007,24 @@ body.dashboard-collapsed .collapse-toggle b {
     letter-spacing:.8px
 }
 
+.fact-buho {
+  position: absolute;
+  right: 16px;
+  bottom: 20px;
+  width: 68px !important;
+  max-width: 68px !important;
+  height: auto !important;
+  color: var(--accent);
+  opacity: 0.65;
+  pointer-events: none;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.fact-card:hover .fact-buho {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
 .looking-card {
     grid-area:looking;
     display:grid;
