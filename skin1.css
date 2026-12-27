@@ -2884,18 +2884,18 @@ gap: 28px;
 
 /* Dibujos SVG flotantes  */
 .hf-doodle {
-position: absolute;
-pointer-events: none;
-z-index: 1;
-color: var(--accent);
-opacity: 0.42;
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+  color: var(--accent);
+  opacity: 0.42;
 }
 
 .d-ears {
-width: 95px;
-top: 10px;
-left: 16px;
-transform: rotate(-12deg);
+  width: 95px;
+  top: 10px;
+  left: 16px;
+  transform: rotate(-12deg);
 }
 
 .hf-doodle.hf-bird {
@@ -2908,6 +2908,19 @@ transform: rotate(-12deg);
   color: var(--accent2);         
   opacity: 0.85;
   transform: rotate(-8deg);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.hf-doodle.hf-tree {
+  position: absolute;
+  top: 238px;
+  left: 38.5%;
+  width: 84px !important;
+  max-width: 84px !important;
+  height: auto !important;
+  color: var(--accent2);
+  opacity: 0.85;
   pointer-events: none;
   z-index: 3;
 }
@@ -2936,10 +2949,10 @@ transform: rotate(-12deg);
 }
 
 .d-tail {
-width: 115px;
-bottom: 12px;
-right: 18px;
-color: var(--accent);
+  width: 115px;
+  bottom: 12px;
+  right: 18px;
+  color: var(--accent);
 }
 
 /* FILA SUPERIOR */
