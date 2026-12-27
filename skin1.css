@@ -2844,11 +2844,13 @@ gap: 14px;
 padding: 28px 22px 32px;
 border-radius: 22px;
 }
-.cat-inner {
+.cat-inner,
+.cat-inner2 {
 flex-direction: column !important;
 text-align: center;
 }
-.cat-left {
+.cat-left,
+.cat-right {
 justify-content: center;
 }
 .cat-sidebar {
