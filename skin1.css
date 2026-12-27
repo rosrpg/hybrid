@@ -2932,8 +2932,8 @@ gap: 28px;
 
 .hf-doodle.hf-tree {
   position: absolute;
-  top: 225px;
-  left: 38.5%;
+  top: 200px;
+  left: 42%;
   width: 74px !important;
   max-width: 74px !important;
   height: auto !important;
@@ -2941,15 +2941,6 @@ gap: 28px;
   opacity: 0.85;
   pointer-events: none;
   z-index: 3;
-}
-
-.d-bird {
-  width: 105px !important;
-  top: 45%;
-  left: 44%;
-  color: var(--accent2);
-  opacity: 0.65;
-  transform: rotate(-4deg);
 }
 
 .d-squirrel {
