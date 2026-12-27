@@ -3052,7 +3052,7 @@ letter-spacing: 1.2px;
 color: var(--accent);
 }
 
-.hf-stats {
+/*.hf-stats {
 font: 700 22px/1 'Space Grotesk', sans-serif;
 letter-spacing: 1px;
 color: var(--accent);
@@ -3063,7 +3063,7 @@ margin-bottom: 10px;
 font: 400 26px/0.8 'Pinyon Script', cursive;
 color: var(--text);
 font-style: normal;
-}
+}*/
 
 .hf-stats-circles {
 display: flex;
