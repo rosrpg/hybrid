@@ -3745,8 +3745,8 @@ html:not([data-theme=light]) .shop-ad-button {
 /* 9. Foros y Categorías */
 
 html:not([data-theme="light"]) :is(
-    .category-subheader,
-    .category-sidebar,
+    .category,
+    .cat-sidebar,
     .forum-info,
     .forum-sec
 ) {
@@ -3757,7 +3757,7 @@ html:not([data-theme="light"]) :is(
         inset 0 1px 1px rgba(255, 235, 245, 0.13);
 }
 
-html:not([data-theme="light"]) .category-subheader {
+html:not([data-theme="light"]) .category {
     background: linear-gradient(
         135deg,
         rgba(30, 25, 48, 0.94),
@@ -3767,7 +3767,7 @@ html:not([data-theme="light"]) .category-subheader {
     border-color: rgba(244, 114, 162, 0.22);
 }
 
-html:not([data-theme="light"]) .category-sidebar {
+html:not([data-theme="light"]) .cat-sidebar {
     background: rgba(24, 22, 38, 0.94);
     border-color: rgba(244, 114, 162, 0.2);
     border-top: 1px dashed rgba(244, 114, 162, 0.25);
@@ -4082,7 +4082,7 @@ html[data-theme=light] body::before {
 }
 
 /* 4. Tarjetas de cristal ahumado con bordes finos */
-html[data-theme=light] :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-info, .forum-sec, .category-subheader, .category-sidebar, .profile-caption, .weather-popup, .hf-board, .hf-browser, .hf-card, .hf-copyright, .hf-polaroid) {
+html[data-theme=light] :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-info, .forum-sec, .category, .cat-sidebar, .profile-caption, .weather-popup, .hf-board, .hf-browser, .hf-card, .hf-copyright, .hf-polaroid) {
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border: 1px solid rgba(246, 236, 230, 0.45);
@@ -4136,8 +4136,8 @@ html[data-theme=light] .profile-links a:first-child {
 /* 10. Foros y Categorías */
 
 html[data-theme="light"] :is(
-    .category-subheader,
-    .category-sidebar,
+    .category,
+    .cat-sidebar,
     .forum-info,
     .forum-sec
 ) {
@@ -4150,7 +4150,7 @@ html[data-theme="light"] :is(
         inset 0 1px 0 rgba(255, 255, 255, 0.45);
 }
 
-html[data-theme="light"] .category-subheader {
+html[data-theme="light"] .category {
     background: linear-gradient(
         135deg,
         rgba(188, 162, 204, 0.55),
@@ -4160,7 +4160,7 @@ html[data-theme="light"] .category-subheader {
     border-bottom: 1px dashed rgba(246, 236, 230, 0.65);
 }
 
-html[data-theme="light"] .category-sidebar {
+html[data-theme="light"] .cat-sidebar {
     border-top: 1px dashed rgba(155, 107, 142, 0.25);
 }
 
