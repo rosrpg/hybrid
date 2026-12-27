@@ -2471,7 +2471,8 @@ display: inline-block;
 }
 
 /* Doodle */
-.cat-z {
+.cat-z,
+.cat-c {
 position: absolute;
 top: -18px; 
 left: -10px; 
