@@ -2257,8 +2257,8 @@ overflow: hidden;
 padding: 36px 34px 92px;
 border-radius: 24px 24px 24px 0;
 background: var(--panel);
-border-bottom: none;
 border: 1px solid var(--line);
+border-bottom: none;
 backdrop-filter: blur(14px);
 -webkit-backdrop-filter: blur(14px);
 box-shadow: 0 12px 35px var(--shadow);
@@ -2267,7 +2267,8 @@ z-index: 1;
 
 /* Destellos */
 
-.category-blur {
+.category-blur,
+.cat-blur {
 position: absolute;
 border-radius: 50%;
 pointer-events: none;
@@ -2290,15 +2291,6 @@ height: 30px;
 bottom: 24px;
 left: 24%;
 transform: rotate(24deg);
-}
-
-.cat-blur {
-position: absolute;
-border-radius: 50%;
-pointer-events: none;
-filter: blur(22px);
-background: var(--accent);
-opacity: 0.22;
 }
 
 .cat-blur.orb-1 {
@@ -2351,6 +2343,7 @@ gap: 14px;
 }
 
 /* Info Derecha */
+
 .cat-right {
 display: flex;
 flex-direction: row-reverse;
@@ -2405,17 +2398,6 @@ gap: 5px;
 margin-top: 7px;
 }
 
-.data1 span {
-padding: 2px 9px;
-border: 1px solid var(--line);
-border-radius: 6px;
-font-size: 9px;
-font-weight: 700;
-letter-spacing: 0.9px;
-color: var(--muted);
-background: var(--panel2);
-}
-
 .data1b {
 display: flex;
 flex-wrap: wrap;
@@ -2424,6 +2406,7 @@ margin-top: 7px;
 justify-content: flex-end;
 }
 
+.data1 span,
 .data1b span {
 padding: 2px 9px;
 border: 1px solid var(--line);
@@ -2458,8 +2441,8 @@ padding: 18px 0 0;
 }
 
 .cat-tituu {
-margin-left: 2% !important;
-margin-right: auto !important;
+margin-left: 4% !important;
+margin-right: 0 !important;
 text-align: center;
 position: relative;
 padding: 18px 0 0;
