@@ -2821,15 +2821,15 @@ color: var(--bg);
 grid-template-columns: 1fr;
 gap: 14px;
 }
-.category-subheader {
+.category {
 padding: 28px 22px 32px;
 border-radius: 22px;
 }
-.subheader-inner {
+.cat-inner {
 flex-direction: column !important;
 text-align: center;
 }
-.sub-left {
+.cat-left {
 justify-content: center;
 }
 .sub-center {
@@ -2837,7 +2837,7 @@ justify-content: center;
     margin-right: auto !important;
     text-align: center;
   }
-.category-sidebar {
+.cat-sidebar {
 margin-top: 0;
 border-radius: 20px;
 border-top: 1px solid var(--line);
