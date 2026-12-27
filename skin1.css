@@ -3851,7 +3851,7 @@ html:not([data-theme=light]) .hf-doodle {
 }
 
 html:not([data-theme=light]) .hf-bird,
-html:not([data-theme=light]) .d-bird {
+html:not([data-theme=light]) .hf-tree {
 
     color: #9290d5;
     opacity: 0.58;
@@ -4231,7 +4231,7 @@ html[data-theme=light] .hf-doodle {
 }
 
 html[data-theme=light] .hf-bird,
-html[data-theme=light] .d-bird {
+html[data-theme=light] .hf-tree {
 
     color: #758eb0;
     opacity: 0.55;
