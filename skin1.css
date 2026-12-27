@@ -2932,10 +2932,10 @@ gap: 28px;
 
 .hf-doodle.hf-tree {
   position: absolute;
-  top: 238px;
+  top: 225px;
   left: 38.5%;
-  width: 84px !important;
-  max-width: 84px !important;
+  width: 74px !important;
+  max-width: 74px !important;
   height: auto !important;
   color: var(--accent2);
   opacity: 0.85;
