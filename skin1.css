@@ -2292,6 +2292,31 @@ left: 24%;
 transform: rotate(24deg);
 }
 
+.cat-blur {
+position: absolute;
+border-radius: 50%;
+pointer-events: none;
+filter: blur(22px);
+background: var(--accent);
+opacity: 0.22;
+}
+
+.cat-blur.orb-1 {
+width: 110px;
+height: 38px;
+top: 16px;
+left: 12%;
+transform: rotate(32deg);
+}
+
+.cat-blur.orb-2 {
+width: 90px;
+height: 30px;
+bottom: 24px;
+right: 24%;
+transform: rotate(-24deg);
+}
+
 /* Categoría Info */
 
 .cat-inner {
@@ -2305,11 +2330,32 @@ position: relative;
 z-index: 2;
 }
 
+.cat-inner2 {
+width: 100% !important;
+max-width: none !important;
+display: flex !important;
+flex-direction: row-reverse;
+justify-content: space-between;
+align-items: center;
+gap: 24px;
+position: relative;
+z-index: 2;
+}
+
 /* Info Izquierda */
 
 .cat-left {
 display: flex;
 align-items: center;
+gap: 14px;
+}
+
+/* Info Derecha */
+.cat-right {
+display: flex;
+flex-direction: row-reverse;
+align-items: center;
+text-align: right;
 gap: 14px;
 }
 
@@ -2370,6 +2416,25 @@ color: var(--muted);
 background: var(--panel2);
 }
 
+.data1b {
+display: flex;
+flex-wrap: wrap;
+gap: 5px;
+margin-top: 7px;
+justify-content: flex-end;
+}
+
+.data1b span {
+padding: 2px 9px;
+border: 1px solid var(--line);
+border-radius: 6px;
+font-size: 9px;
+font-weight: 700;
+letter-spacing: 0.9px;
+color: var(--muted);
+background: var(--panel2);
+}
+
 .data2 {
 margin: 7px 0 0;
 font-size: 7px;
@@ -2387,6 +2452,14 @@ color: var(--accent);
 .cat-titu {
 margin-left: auto !important;
 margin-right: 4% !important;
+text-align: center;
+position: relative;
+padding: 18px 0 0;
+}
+
+.cat-tituu {
+margin-left: 2% !important;
+margin-right: auto !important;
 text-align: center;
 position: relative;
 padding: 18px 0 0;
