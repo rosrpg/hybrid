@@ -1606,17 +1606,6 @@ body.dashboard-collapsed .notice-card {
     letter-spacing: .7px;
 }
 
-/* Elemento decorativo */
-
-.weather-popup .decor-star {
-    position: absolute;
-    right: 18px;
-    top: 45px;
-    color: var(--accent2);
-    font-size: 20px;
-    pointer-events: none;
-}
-
 /* Animación */
 
 @keyframes weatherAppear {
