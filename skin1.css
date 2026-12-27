@@ -2591,14 +2591,14 @@ letter-spacing: 1.3px;
 }
 
 .forum-uno-data h3,
-.forum-secondary-content h3 {
+.forum-dos-data h3 {
 margin: 6px 0;
 font: 600 24px 'Playfair Display', serif;
 color: var(--text);
 }
 
 .forum-uno-data p,
-.forum-secondary-content p {
+.forum-dos-data p {
 color: var(--muted);
 font-size: 8.5px;
 line-height: 1.7;
@@ -2627,154 +2627,153 @@ opacity: 0.28;
 transform: rotate(-2deg) scale(1.04);
 }
 
-/* SECONDARY FORUMS */
-.forum-sec {
-  display: grid;
-  grid-template-columns: 54px minmax(0, 1fr);
-  min-width: 0;
-  overflow: hidden;
-  border-radius: 19px;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  box-shadow: 0 12px 28px var(--shadow);
-  transition: 0.25s;
+/* FORO DOS */
+.forum-dos {
+display: grid;
+grid-template-columns: 54px minmax(0, 1fr);
+min-width: 0;
+overflow: hidden;
+border-radius: 19px;
+background: var(--panel);
+border: 1px solid var(--line);
+backdrop-filter: blur(16px);
+-webkit-backdrop-filter: blur(16px);
+box-shadow: 0 12px 28px var(--shadow);
+transition: 0.25s;
 }
 
-.forum-sec:hover {
-  border-color: var(--accent);
-  transform: translateY(-2px);
+.forum-dos:hover {
+border-color: var(--accent);
+transform: translateY(-2px);
 }
 
-/* SECONDARY BORDE */
-.forum-sec-borde {
-  position: relative;
-  min-height: 100%;
-  overflow: hidden;
-  border-right: 1px solid var(--line);
-  background: linear-gradient(
-    180deg,
-    var(--accent) 0%,
-    var(--accent2) 55%,
-    var(--panel2) 100%
-  );
-  opacity: 0.88;
-  transition: opacity 0.3s ease;
+.forum-dos-borde {
+position: relative;
+min-height: 100%;
+overflow: hidden;
+border-right: 1px solid var(--line);
+background: linear-gradient(
+180deg,
+var(--accent) 0%,
+var(--accent2) 55%,
+var(--panel2) 100%
+);
+opacity: 0.88;
+transition: opacity 0.3s ease;
 }
 
-.forum-sec:hover .forum-sec-borde {
-  opacity: 1;
+.forum-dos:hover .forum-dos-borde {
+opacity: 1;
 }
 
-.forum-sec-borde::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(12, 11, 22, 0.15) 0%,
-    rgba(12, 11, 22, 0.45) 100%
-  );
+.forum-dos-borde::after {
+content: "";
+position: absolute;
+inset: 0;
+background: linear-gradient(
+180deg,
+rgba(12, 11, 22, 0.15) 0%,
+rgba(12, 11, 22, 0.45) 100%
+);
 }
 
-.forum-sec-borde .forum-label {
-  position: absolute;
-  z-index: 2;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 12px 0;
-  white-space: nowrap;
-  color: var(--bg);
-  font-size: 8px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
-  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+.forum-dos-borde .forum-label {
+position: absolute;
+z-index: 2;
+inset: 0;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 12px 0;
+white-space: nowrap;
+color: var(--bg);
+font-size: 8px;
+font-weight: 700;
+letter-spacing: 1.5px;
+text-transform: uppercase;
+writing-mode: vertical-rl;
+transform: rotate(180deg);
+text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
 }
 
-/* SECONDARY CONTENT */
-.forum-sec-content {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  min-width: 0;
-  padding: 15px 17px;
+.forum-dos-data {
+display: flex;
+flex-direction: column;
+justify-content: center;
+min-width: 0;
+padding: 15px 17px;
 }
 
-.forum-sec-content h3 {
-  margin: 4px 0;
-  font-size: 21px;
+.forum-dos-data h3 {
+margin: 4px 0;
+font-size: 21px;
 }
 
-.forum-sec-content p {
-  margin: 4px 0 12px;
-  font-size: 8px;
-  line-height: 1.6;
+.forum-dos-data p {
+margin: 4px 0 12px;
+font-size: 8px;
+line-height: 1.6;
 }
 
 /* LAST TOPIC */
 .forum-last-topic {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  margin-top: auto;
-  padding-top: 10px;
-  border-top: 1px solid var(--line);
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+margin-top: auto;
+padding-top: 10px;
+border-top: 1px solid var(--line);
 }
 
-.last-topic-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  min-width: 0;
+.last-topic {
+display: flex;
+flex-direction: column;
+gap: 3px;
+min-width: 0;
 }
 
-.last-topic-copy small {
-  color: var(--accent);
-  font-size: 5.5px;
-  font-weight: 700;
-  letter-spacing: 1px;
+.last-topic small {
+color: var(--accent);
+font-size: 5.5px;
+font-weight: 700;
+letter-spacing: 1px;
 }
 
-.last-topic-copy a {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  color: var(--text);
-  font-size: 8px;
-  font-weight: 700;
-  text-decoration: none;
+.last-topic a {
+overflow: hidden;
+text-overflow: ellipsis;
+white-space: nowrap;
+color: var(--text);
+font-size: 8px;
+font-weight: 700;
+text-decoration: none;
 }
 
-.last-topic-copy a:hover {
-  color: var(--accent);
+.last-topic a:hover {
+color: var(--accent);
 }
 
-.last-topic-copy span {
-  color: var(--muted);
-  font-size: 6px;
+.last-topic span {
+color: var(--muted);
+font-size: 6px;
 }
 
-.last-topic-copy span b {
-  color: var(--accent);
+.last-topic span b {
+color: var(--accent);
 }
 
 .forum-last-topic > img {
-  flex: none;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid var(--accent);
-  padding: 2px;
-  background: var(--panel);
+flex: none;
+width: 32px;
+height: 32px;
+border-radius: 50%;
+object-fit: cover;
+border: 2px solid var(--accent);
+padding: 2px;
+background: var(--panel);
 }
+
 
 /* RESPONSIVE (Móvil / Tablet) */
 @media (max-width: 960px) {
@@ -4049,7 +4048,7 @@ html[data-theme=light] .shade {
 }
 
 /* 7. Títulos y cursivas con brillo crema/marfil */
-html[data-theme=light] :is(.dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .looking-card h2 em, .hub-section-heading h3 em, .sub-center h2 em) {
+html[data-theme=light] :is(.dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .looking-card h2 em, .hub-section-heading h3 em) {
     color: #87557a;
     text-shadow: 0 1px 12px rgba(246, 236, 230, 0.85);
 }
