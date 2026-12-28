@@ -137,3 +137,36 @@ function updateSeoulClock() {
 updateSeoulClock();
 
 setInterval(updateSeoulClock, 1000);
+
+/* NAVEGACIÓN SEOUL */
+
+document.querySelectorAll('.seoul-nav').forEach(nav => {
+
+    const mainButton = nav.querySelector('.seoul-trigger');
+
+    mainButton.addEventListener('click', () => {
+        nav.classList.toggle('open');
+    });
+
+    nav.querySelectorAll('.zone-trigger').forEach(button => {
+
+        button.addEventListener('click', () => {
+
+            const zone = button.closest('.seoul-zone');
+            const wasActive = zone.classList.contains('active');
+
+            nav.querySelectorAll('.seoul-zone').forEach(item => {
+                item.classList.remove('active');
+                item.querySelector('.zone-trigger').classList.remove('active');
+            });
+
+            if (!wasActive) {
+                zone.classList.add('active');
+                button.classList.add('active');
+            }
+
+        });
+
+    });
+
+});
