@@ -2461,10 +2461,16 @@ top: -18px;
 left: -10px; 
 width: 54px; 
 height: auto;
-color: var(--accent);
-transform: rotate(-10deg); 
+color: var(--accent); 
 filter: drop-shadow(0 0 10px var(--accent-glow));
 pointer-events: none;
+}
+
+.cat-z {
+transform: rotate(-10deg);
+}
+.cat-c { 
+transform: rotate(10deg);
 }
 
 .cat-titu h2,
@@ -2656,14 +2662,10 @@ font: 600 24px 'Playfair Display', serif;
 color: var(--text);
 }
 
-.forum-uno-data p,
-.forum-dos-data p {
+.forum-uno-data p {
 color: var(--muted);
 font-size: 8.5px;
 line-height: 1.7;
-}
-
-.forum-uno-data p {
 max-width: 340px;
 margin-bottom: 16px;
 }
@@ -2769,6 +2771,7 @@ font-size: 21px;
 }
 
 .forum-dos-data p {
+color: var(--muted);
 margin: 4px 0 12px;
 font-size: 8px;
 line-height: 1.6;
