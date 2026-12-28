@@ -2948,6 +2948,7 @@ grid-column: 1 / 2;
 /* NAVEGACIÓN SEOUL */
 
 .seoul-nav {
+    z-index: 20;
     position: relative;
     display: flex;
     justify-content: flex-end;
@@ -2976,6 +2977,7 @@ grid-column: 1 / 2;
 .seoul-menu {
     display: none;
     position: absolute;
+    z-index: 21;
     top: 100%;
     right: 0;
     width: 125px;
@@ -2995,6 +2997,7 @@ grid-column: 1 / 2;
 
 .seoul-zone {
     position: relative;
+    z-index: 22;
 }
 
 .zone-trigger {
@@ -3028,6 +3031,7 @@ grid-column: 1 / 2;
 .seoul-submenu {
     display: none;
     position: absolute;
+    z-index: 23;
     top: 0;
     right: 100%;
     width: 125px;
