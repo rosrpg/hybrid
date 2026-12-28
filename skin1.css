@@ -3887,6 +3887,16 @@ html:not([data-theme=light]) :is(.nav, .panel-card, .switcher-card, .notice-card
     inset 0 1px 1px rgba(255, 235, 245, 0.14);
 }
 
+html:not([data-theme=light]) .nav-tools button {
+    background: rgba(244, 114, 162, 0.04);
+    border-color: var(--line);
+}
+
+html:not([data-theme=light]) .nav-tools button:hover {
+    background: rgba(244, 114, 162, 0.12);
+    box-shadow: 0 0 12px var(--accent-glow);
+}
+
 /* 4. Fusión suave de la cabecera con el fondo oscuro */
 html:not([data-theme=light]) .masthead {
     background: #121024;
@@ -4314,7 +4324,7 @@ html[data-theme=light] body {
     background-attachment: fixed;
 }
 
-/* 3. Textura de grano vintage  */
+/* 3. Textura de grano vintage */
 html[data-theme=light] body::before {
     content: "";
     position: fixed;
@@ -4326,8 +4336,94 @@ html[data-theme=light] body::before {
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
 }
 
-/* 4. Tarjetas de cristal ahumado con bordes finos */
-html[data-theme=light] :is(.nav, .panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-uno, .forum-dos, .category, .cat-sidebar, .profile-caption, .weather-popup, .hf-board, .hf-browser, .hf-card, .hf-copyright, .hf-polaroid) {
+/* 4. Cabecera */
+html[data-theme=light] .masthead {
+    background: #b8a4c5;
+}
+
+html[data-theme=light] .shade {
+    background:
+    linear-gradient(
+        90deg,
+        rgba(45, 35, 60, 0.48),
+        rgba(110, 75, 105, 0.15),
+        rgba(45, 35, 60, 0.48)
+    ),
+    linear-gradient(
+        0deg,
+        rgba(80, 55, 85, 0.55),
+        transparent 65%
+    );
+}
+
+html[data-theme=light] .logo {
+    text-shadow:
+        0 2px 18px rgba(55, 35, 65, 0.45),
+        0 0 25px rgba(246, 236, 230, 0.25);
+}
+
+html[data-theme=light] .logo span {
+    color: #e8c6dc;
+    text-shadow: 0 0 14px rgba(246, 236, 230, 0.45);
+}
+
+html[data-theme=light] .mast-copy p {
+    color: #fff4f5;
+    text-shadow: 0 1px 10px rgba(55, 35, 65, 0.45);
+}
+
+html[data-theme=light] .mast-foot {
+    color: #fff4f5;
+}
+
+html[data-theme=light] .mast-foot b {
+    color: #edc5dc;
+}
+
+html[data-theme=light] .mast-index {
+    color: #fff4f5;
+    text-shadow: 0 1px 8px rgba(55, 35, 65, 0.4);
+}
+
+/* 5. Navegación  */
+html[data-theme=light] .nav {
+    background: rgba(235, 222, 236, 0.76);
+    border-bottom: 1px solid rgba(155, 107, 142, 0.25);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 6px 18px rgba(68, 48, 82, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+html[data-theme=light] .nav>a {
+    color: var(--muted);
+}
+
+html[data-theme=light] .nav>a:hover,
+html[data-theme=light] .nav>a.active {
+    color: var(--text);
+    border-color: var(--accent);
+}
+
+html[data-theme=light] .nav sup {
+    background: var(--accent);
+    color: #fffaf5;
+}
+
+html[data-theme=light] .nav-tools button {
+    background: rgba(246, 236, 240, 0.45);
+    color: var(--text);
+    border-color: rgba(155, 107, 142, 0.28);
+}
+
+html[data-theme=light] .nav-tools button:hover {
+    background: rgba(155, 107, 142, 0.12);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* 6. Tarjetas de cristal ahumado con bordes finos */
+html[data-theme=light] :is(.panel-card, .switcher-card, .notice-card, .looking-card, .community-hub, .forum-uno, .forum-dos, .category, .cat-sidebar, .profile-caption, .weather-popup, .hf-board, .hf-browser, .hf-card, .hf-copyright, .hf-polaroid) {
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border: 1px solid rgba(246, 236, 230, 0.45);
@@ -4336,27 +4432,20 @@ html[data-theme=light] :is(.nav, .panel-card, .switcher-card, .notice-card, .loo
     inset 0 1px 0 rgba(246, 236, 230, 0.55);
 }
 
-/* 5. Barra superior (.topline) en rosa suave */
+/* 7. Barra superior (.topline) en rosa suave */
 html[data-theme=light] .topline {
     background: linear-gradient(90deg, #b895b5, #cfa1b5, #9eb2cc);
     color: #2f2538;
     border-bottom: 1px solid rgba(246, 236, 230, 0.4);
 }
 
-/* 6. Fusión atmosférica del Header con el fondo malva */
-html[data-theme=light] .shade {
-    background:
-    linear-gradient(90deg, rgba(65, 48, 78, 0.35), rgba(216, 165, 188, 0.18), rgba(65, 48, 78, 0.35)),
-    linear-gradient(0deg, #cbb7d4 0%, rgba(203, 183, 212, 0.45) 25%, transparent 60%);
-}
-
-/* 7. Títulos y cursivas con brillo crema/marfil */
+/* 8. Títulos y cursivas con brillo crema/marfil */
 html[data-theme=light] :is(.dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .looking-card h2 em, .hub-section-heading h3 em) {
     color: #87557a;
     text-shadow: 0 1px 12px rgba(246, 236, 230, 0.85);
 }
 
-/* 8. Tarjeta "Did you know?" */
+/* 9. Tarjeta "Did you know?" */
 html[data-theme=light] .fact-card {
     background: linear-gradient(135deg, rgba(164, 186, 214, 0.48) 0%, rgba(219, 178, 196, 0.48) 100%);
     color: #3a2f45;
@@ -4369,7 +4458,7 @@ html[data-theme=light] .fact-card button {
     border: 1px solid rgba(246, 236, 230, 0.7);
 }
 
-/* 9. Botones y accesos rápidos */
+/* 10. Botones y accesos rápidos */
 html[data-theme=light] .hub-shortcut:nth-child(odd),
 html[data-theme=light] .hub-bottom-link:first-child,
 html[data-theme=light] .profile-links a:first-child {
@@ -4378,7 +4467,7 @@ html[data-theme=light] .profile-links a:first-child {
     border: 1px solid rgba(246, 236, 230, 0.6);
 }
 
-/* 10. Foros y Categorías */
+/* 11. Foros y Categorías */
 
 html[data-theme="light"] :is(
     .category,
@@ -4447,7 +4536,7 @@ html[data-theme="light"] .forum-deco {
     opacity: 0.13;
 }
     
-/* 11. FOOTER  */
+/* 12. FOOTER  */
 html[data-theme=light] .hybrid-footer {
 
     color: var(--text);
