@@ -4591,7 +4591,7 @@ html:not([data-theme=light]) .mast-foot b {
 }
 
 /* 5. Resplandor en tipografías y stamp de perfil */
-html:not([data-theme=light]) :is(.mast-copy p, .dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .shop-ad h2 em, .hub-section-heading h3 em, .category-heading h2 em, .profile-stamp) {
+html:not([data-theme=light]) :is(.mast-copy p, .dashboard-bar em, .profile-caption h2 em, .notice-slide h2 em, .shop-ad h2 em, .hub-section-heading h3 em, .profile-stamp) {
     color: var(--accent);
     text-shadow: 0 0 14px var(--accent-glow);
 }
