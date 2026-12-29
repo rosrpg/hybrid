@@ -1,4 +1,4 @@
-/* HYBRID — Memberlist. Se carga después de skin1.css */
+/* HYBRID — Memberlist */
 .memberlist-page{width:min(1120px,92%);margin:0 auto;padding:34px 0 24px;color:var(--text)}
 .ml-intro{position:relative;display:flex;align-items:center;gap:20px;padding:25px 30px;margin-bottom:18px;overflow:hidden;border:1px solid var(--line);border-radius:26px;background:linear-gradient(115deg,var(--panel2),var(--panel));box-shadow:0 12px 28px var(--shadow)}
 .ml-intro:after{content:"HYBRID";position:absolute;right:18px;bottom:-23px;font:700 clamp(55px,10vw,110px)/1 var(--display);letter-spacing:-7px;color:var(--accent);opacity:.055;pointer-events:none}
@@ -83,6 +83,218 @@ html[data-theme="light"] .ml-select-wrap option{background:#fff;color:#342b3b}
 #pageNumbers button.active,.ml-pagination>button:hover,#pageNumbers button:hover{border-color:var(--accent);background:var(--accent);color:#171b28}
 .ml-pagination button:disabled{opacity:.3;cursor:not-allowed}
 .page-footer{width:min(1120px,92%);margin:10px auto 0}
-@media(max-width:900px){.member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ml-controls{flex-wrap:wrap}.ml-search{flex-basis:100%}.ml-select-wrap{flex:1}}
-@media(max-width:560px){.memberlist-page{padding-top:22px}.ml-intro{gap:12px;padding:19px 16px}.ml-intro-symbol{width:42px;height:42px;flex-basis:42px;font-size:21px}.ml-intro p{font-size:9px}.ml-total{gap:5px;padding-left:10px}.ml-total b{font-size:25px}.ml-total span{font-size:5px}.member-grid{grid-template-columns:1fr;gap:12px}.member-card{min-height:0}.member-card.species .member-photo{height:260px}.member-card.staff .member-photo,.member-card.community .member-photo{height:205px}.ml-select-wrap{min-width:calc(50% - 6px)}.ml-results-line{font-size:6px}.ml-results-line span:last-child{display:none}}
-@media(prefers-reduced-motion:reduce){.member-card,.member-photo img,.member-card-links a{transition:none!important}}
+
+/* ======================
+RESPONSIVE — TABLET
+====================== */
+
+@media screen and (max-width: 900px) {
+
+.memberlist-page {
+    width: 94%;
+}
+
+.member-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.ml-controls {
+    flex-wrap: wrap;
+}
+
+.ml-search {
+    flex: 1 1 100%;
+}
+
+.ml-select-wrap {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+}
+
+/* =====================
+RESPONSIVE — MÓVIL
+===================== */
+
+@media screen and (max-width: 560px) {
+
+.memberlist-page {
+    width: 94%;
+    padding: 22px 0 18px;
+}
+
+/* INTRO */
+
+.ml-intro {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px 16px;
+    border-radius: 20px;
+}
+
+.ml-intro-symbol {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    font-size: 21px;
+}
+
+.ml-intro > div:not(.ml-total) {
+    flex: 1;
+    min-width: 0;
+}
+
+.ml-intro h1 {
+    font-size: clamp(25px, 8vw, 36px);
+    letter-spacing: -1.5px;
+}
+
+.ml-intro p {
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+.ml-intro:after {
+    right: 8px;
+    bottom: -12px;
+    font-size: 65px;
+    letter-spacing: -4px;
+}
+
+.ml-total {
+    flex: 0 0 100%;
+    justify-content: flex-end;
+    margin: 5px 0 0;
+    padding: 9px 0 0;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+}
+
+.ml-total b {
+    font-size: 25px;
+}
+
+.ml-total span {
+    font-size: 6px;
+}
+
+
+/* CONTROLES */
+
+.ml-controls {
+    gap: 8px;
+    padding: 10px;
+    border-radius: 16px;
+}
+
+.ml-search {
+    flex: 1 1 100%;
+    min-width: 0;
+}
+
+.ml-select-wrap {
+    flex: 1 1 calc(50% - 4px);
+    min-width: 0;
+    padding: 6px 8px;
+}
+
+.ml-select-wrap select {
+    font-size: 9px;
+}
+
+
+/* RESULTADOS */
+
+.ml-results-line {
+    gap: 8px;
+    font-size: 6px;
+    letter-spacing: .7px;
+}
+
+.ml-results-line span:last-child {
+    display: none;
+}
+
+
+/* TARJETAS */
+
+.member-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+}
+
+.member-card {
+    min-height: 0;
+}
+
+.member-card.species .member-photo {
+    height: 250px;
+}
+
+.member-card.staff .member-photo,
+.member-card.community .member-photo {
+    height: 195px;
+}
+
+.member-photo-name {
+    font-size: 22px;
+}
+
+.member-emblem {
+    width: 58px;
+    height: 58px;
+    font-size: 21px;
+}
+
+.member-card.staff .member-emblem,
+.member-card.community .member-emblem {
+    top: 145px;
+}
+
+.member-content {
+    padding: 13px 14px;
+}
+
+.member-meta {
+    gap: 10px;
+}
+
+.member-card-links {
+    gap: 6px;
+}
+
+
+/* PAGINACIÓN */
+
+.ml-pagination {
+    gap: 7px;
+}
+
+.ml-pagination > button,
+#pageNumbers button {
+    min-width: 30px;
+    height: 30px;
+    font-size: 10px;
+}
+
+}
+
+/* ======================
+MOVIMIENTO REDUCIDO
+====================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+.member-card,
+.member-photo img,
+.member-card-links a {
+    transition: none !important;
+}
+
+.member-card:hover {
+    transform: none;
+}
+
+}
