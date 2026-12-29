@@ -3134,54 +3134,293 @@ grid-column: 1 / 2;
     z-index: 103;
 }
 
-/* RESPONSIVE (Móvil / Tablet) */
-@media (max-width: 960px) {
-.forum-category {
-grid-template-columns: 1fr;
-gap: 14px;
+/* ==========================
+   RESPONSIVE — TABLET 768px
+========================== */
+
+@media screen and (max-width: 768px) {
+
+    /* ESTRUCTURA GENERAL */
+
+    .forum-category,
+    .forum-category.cat-invert {
+        width: 94%;
+        grid-template-columns: 175px minmax(0, 1fr);
+        column-gap: 10px;
+        margin: 25px auto 30px;
+    }
+
+    .forum-category.cat-invert {
+        grid-template-columns: minmax(0, 1fr) 175px;
+    }
+
+    /* FRANJA SUPERIOR */
+
+    .category {
+        padding: 28px 20px 85px;
+    }
+
+    .cat-inner,
+    .cat-inner2 {
+        gap: 12px;
+    }
+
+    .cat-avatar-ring {
+        width: 48px;
+        height: 48px;
+    }
+
+    .cat-titu h2,
+    .cat-tituu h2 {
+        font-size: clamp(38px, 5.5vw, 55px);
+    }
+
+    .cat-titu h2 em,
+    .cat-tituu h2 em {
+        font-size: clamp(35px, 4.8vw, 50px);
+    }
+
+    /* SIDEBAR */
+
+    .cat-sidebar {
+        padding: 16px 12px 20px;
+    }
+
+    .sidebar-links a {
+        padding: 8px;
+    }
+
+    /* SUBFOROS NORMALES */
+
+    .subforos-grid {
+        grid-template-columns: 0.7fr 1fr;
+        gap: 10px;
+    }
+
+    .forum-category.cat-invert .subforos-grid {
+        grid-template-columns: 1fr 0.7fr;
+    }
+
+    .forum-uno-image {
+        height: 170px;
+    }
+
+    .forum-uno-data {
+        padding: 15px;
+    }
+
+    .forum-dos {
+        grid-template-columns: 38px minmax(0, 1fr);
+    }
+
+    .forum-dos-data {
+        padding: 12px;
+    }
+
+    /* ONROL */
+
+    .forum-category.cat-triple .subforos-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        padding: 0 12px;
+        gap: 10px;
+    }
+
+    .forum-tres-image {
+        height: 120px;
+    }
+
+    .forum-tres-data {
+        padding: 14px 12px;
+    }
+
+    .forum-tres-data h3 {
+        font-size: 19px;
+    }
+
+    .forum-tres-data p {
+        font-size: 8px;
+    }
+
+    /* NAVEGACIÓN */
+
+    .seoul-menu {
+        width: 135px;
+    }
+
+    .seoul-submenu {
+        width: 125px;
+    }
 }
-.category {
-padding: 28px 22px 32px;
-border-radius: 22px;
+
+/* =============================
+   RESPONSIVE — MOBILE 480px
+============================= */
+
+@media screen and (max-width: 480px) {
+
+    /* ESTRUCTURA GENERAL */
+
+    .forum-category,
+    .forum-category.cat-invert {
+        width: 94%;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+        gap: 12px;
+        margin: 20px auto 30px;
+    }
+
+    /* FRANJA SUPERIOR */
+
+    .category,
+    .forum-category.cat-invert .category {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        padding: 24px 15px 28px;
+        border-radius: 18px;
+    }
+
+    .cat-inner,
+    .cat-inner2 {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .cat-left,
+    .cat-right {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .cat-titu,
+    .cat-tituu {
+        width: 100%;
+        margin: 10px 0 0 !important;
+        padding: 10px 0 0;
+        text-align: center;
+    }
+
+    .cat-titu h2,
+    .cat-tituu h2 {
+        font-size: clamp(38px, 10vw, 48px);
+    }
+
+    .cat-titu h2 em,
+    .cat-tituu h2 em {
+        font-size: clamp(35px, 9vw, 44px);
+        margin-top: -13px;
+    }
+
+    .cat-z,
+    .cat-c {
+        width: 42px;
+        top: -15px;
+    }
+
+    /* SIDEBAR */
+
+    .cat-sidebar,
+    .forum-category.cat-invert .cat-sidebar {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        margin: 0;
+        border-radius: 18px;
+        padding: 16px;
+    }
+
+    .sidebar-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    /* SUBFOROS NORMALES */
+
+    .subforos-grid,
+    .forum-category.cat-invert .subforos-grid {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+        margin-top: 0;
+        gap: 12px;
+    }
+
+    .forum-uno,
+    .forum-category.cat-invert .forum-uno {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .forum-dos,
+    .forum-category.cat-invert .forum-dos {
+        grid-column: 1;
+        min-height: 145px;
+    }
+
+    .forum-uno-image {
+        height: 180px;
+    }
+
+    .forum-uno-data {
+        padding: 17px;
+    }
+
+    .forum-dos {
+        grid-template-columns: 42px minmax(0, 1fr);
+    }
+
+    /* ONROL */
+
+    .forum-category.cat-triple .subforos-grid {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+        margin-top: 0;
+        padding: 0;
+        gap: 12px;
+    }
+
+    .forum-tres-image {
+        height: 175px;
+    }
+
+    .forum-tres-data {
+        padding: 17px;
+    }
+
+    .forum-tres-data h3 {
+        font-size: 21px;
+    }
+
+    .forum-tres-data p {
+        font-size: 9px;
+    }
+
+    /* NAVEGACIÓN SEOUL */
+
+    .seoul-nav {
+        justify-content: center;
+    }
+
+    .seoul-menu {
+        width: 140px;
+        right: 50%;
+        transform: translateX(50%);
+    }
+
+    /* SUBMENÚ EN MÓVILES */
+
+    .seoul-submenu {
+        top: 0;
+        right: auto;
+        left: 100%;
+        width: 130px;
+        margin: 0 0 0 5px;
+    }
 }
-.cat-inner,
-.cat-inner2 {
-flex-direction: column !important;
-text-align: center;
-}
-.cat-left,
-.cat-right {
-justify-content: center;
-}
-.cat-sidebar {
-margin-top: 0;
-border-radius: 20px;
-border-top: 1px solid var(--line);
-}
-.subforos-grid {
-grid-column: 1 / -1;
-margin-top: 0;
-grid-template-columns: 1fr;
-grid-template-rows: auto;
-}
-.forum-uno {
-grid-row: auto;
-}
-.forum-category.cat-invert {
-grid-template-columns: 1fr;
-}
-.forum-category.cat-invert .cat-sidebar,
-.forum-category.cat-invert .subforos-grid,
-.forum-category.cat-invert .forum-uno,
-.forum-category.cat-invert .forum-dos {
-grid-column: 1 / -1;
-grid-row: auto;
-}
-.forum-category.cat-triple .subforos-grid {
-    grid-template-columns: 1fr;
-    padding: 0;
-}
-}
+
 
 /* ===============================
    8. FOOTER ESTADÍSTICAS
