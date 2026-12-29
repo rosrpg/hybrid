@@ -4793,7 +4793,239 @@ html:not([data-theme=light]) .shop-ad-button {
     box-shadow: 0 0 16px var(--accent-glow);
 }
 
-/* 10. Foros y Categorías */
+/* ========================
+10. CATEGORÍAS Y SUBFOROS
+======================== */
+
+/* FRANJA DE CATEGORÍA */
+
+html:not([data-theme=light]) .category {
+background: linear-gradient(
+135deg,
+rgba(30, 25, 48, 0.94),
+rgba(48, 30, 55, 0.88),
+rgba(25, 29, 55, 0.92)
+);
+border-color: rgba(244, 114, 162, 0.22);
+box-shadow:
+0 12px 35px rgba(0, 0, 0, 0.28),
+inset 0 1px 1px rgba(255, 235, 245, 0.12);
+}
+
+/* DESTELLOS */
+
+html:not([data-theme=light]) .category-blur,
+html:not([data-theme=light]) .cat-blur {
+background: var(--accent);
+opacity: 0.20;
+}
+
+/* AVATAR DE CATEGORÍA */
+
+html:not([data-theme=light]) .cat-avatar-ring {
+border-color: rgba(244, 114, 162, 0.75);
+box-shadow: 0 0 18px rgba(244, 114, 162, 0.20);
+}
+
+html:not([data-theme=light]) .cat-avatar-ring span {
+background: rgba(45, 34, 65, 0.92);
+color: #f08aaf;
+}
+
+/* INFORMACIÓN Y ETIQUETAS */
+
+html:not([data-theme=light]) .data1 span,
+html:not([data-theme=light]) .data1b span {
+background: rgba(38, 31, 57, 0.85);
+border-color: rgba(244, 114, 162, 0.18);
+color: #c4b5ce;
+}
+
+/* TÍTULOS Y DOODLES */
+
+html:not([data-theme=light]) .cat-titu h2,
+html:not([data-theme=light]) .cat-tituu h2 {
+color: #f0e6f2;
+}
+
+html:not([data-theme=light]) .cat-z,
+html:not([data-theme=light]) .cat-c {
+color: #f08aaf;
+filter: drop-shadow(0 0 10px rgba(244, 114, 162, 0.30));
+}
+
+/* BARRA LATERAL */
+
+html:not([data-theme=light]) .cat-sidebar {
+background: rgba(24, 22, 38, 0.96);
+border-color: rgba(244, 114, 162, 0.20);
+border-top: 1px dashed rgba(244, 114, 162, 0.28);
+box-shadow:
+0 12px 28px rgba(0, 0, 0, 0.25),
+inset 0 1px 1px rgba(255, 235, 245, 0.06);
+}
+
+/* ENLACES LATERALES */
+
+html:not([data-theme=light]) .sidebar-links a {
+background: rgba(39, 33, 57, 0.90);
+border-color: rgba(244, 114, 162, 0.16);
+color: #e9ddea;
+}
+
+html:not([data-theme=light]) .sidebar-links a:hover {
+background: #d97da6;
+color: #171323;
+border-color: #d97da6;
+}
+
+/* SUBFORO PRINCIPAL */
+
+html:not([data-theme=light]) .forum-uno {
+background: rgba(25, 23, 39, 0.96);
+border-color: rgba(244, 114, 162, 0.22);
+box-shadow:
+0 12px 30px rgba(0, 0, 0, 0.30),
+inset 0 1px 1px rgba(255, 235, 245, 0.06);
+}
+
+html:not([data-theme=light]) .forum-uno-image {
+background: #211b35;
+}
+
+html:not([data-theme=light]) .forum-uno-image::after {
+background: linear-gradient(
+transparent,
+rgba(12, 11, 22, 0.82)
+);
+}
+
+html:not([data-theme=light]) .forum-uno-data h3,
+html:not([data-theme=light]) .forum-dos-data h3,
+html:not([data-theme=light]) .forum-tres-data h3 {
+color: #f0e6f2;
+}
+
+/* SUBFOROS SECUNDARIOS */
+
+html:not([data-theme=light]) .forum-dos {
+background: rgba(24, 22, 38, 0.96);
+border-color: rgba(244, 114, 162, 0.20);
+box-shadow:
+0 12px 28px rgba(0, 0, 0, 0.28),
+inset 0 1px 1px rgba(255, 235, 245, 0.05);
+}
+
+html:not([data-theme=light]) .forum-dos-borde {
+background: linear-gradient(
+180deg,
+#d66b9b 0%,
+#896aaf 52%,
+#536a9b 100%
+);
+}
+
+html:not([data-theme=light]) .forum-dos-borde::after {
+background: linear-gradient(
+180deg,
+rgba(12, 11, 22, 0.12),
+rgba(12, 11, 22, 0.38)
+);
+}
+
+html:not([data-theme=light]) .forum-dos-borde .forum-label {
+color: #fff4f5;
+}
+
+/* SUBFOROS ONROL */
+
+html:not([data-theme=light]) .forum-tres {
+background: rgba(25, 23, 39, 0.96);
+border-color: rgba(244, 114, 162, 0.22);
+box-shadow:
+0 12px 28px rgba(0, 0, 0, 0.30),
+inset 0 1px 1px rgba(255, 235, 245, 0.06);
+}
+
+html:not([data-theme=light]) .forum-tres-image {
+background: #211b35;
+}
+
+html:not([data-theme=light]) .forum-tres-image::after {
+background: linear-gradient(
+transparent,
+rgba(12, 11, 22, 0.78)
+);
+}
+
+/* DECORACIONES */
+
+html:not([data-theme=light]) .forum-deco {
+color: #f08aaf;
+filter: drop-shadow(0 0 10px rgba(244, 114, 162, 0.14));
+}
+
+html:not([data-theme=light]) .forum-uno:hover,
+html:not([data-theme=light]) .forum-dos:hover,
+html:not([data-theme=light]) .forum-tres:hover {
+border-color: rgba(244, 114, 162, 0.65);
+}
+
+/* ÚLTIMO TEMA */
+
+html:not([data-theme=light]) .forum-last-topic {
+border-color: rgba(244, 114, 162, 0.18);
+}
+
+html:not([data-theme=light]) .last-topic a {
+color: #eadfea;
+}
+
+html:not([data-theme=light]) .forum-last-topic > img {
+background: #241e38;
+border-color: #d97da6;
+}
+
+/* NAVEGACIÓN SEOUL */
+
+html:not([data-theme=light]) .seoul-trigger {
+background: rgba(43, 34, 63, 0.92);
+border-color: rgba(244, 114, 162, 0.25);
+color: #f08aaf;
+}
+
+html:not([data-theme=light]) .seoul-trigger:hover {
+background: rgba(244, 114, 162, 0.14);
+border-color: #f08aaf;
+}
+
+html:not([data-theme=light]) .seoul-menu,
+html:not([data-theme=light]) .seoul-submenu {
+background: rgba(27, 23, 43, 0.98);
+border-color: rgba(244, 114, 162, 0.25);
+box-shadow: 0 10px 28px rgba(0, 0, 0, 0.40);
+}
+
+html:not([data-theme=light]) .zone-trigger {
+color: #d4c6dc;
+}
+
+html:not([data-theme=light]) .zone-trigger:hover,
+html:not([data-theme=light]) .zone-trigger.active {
+background: rgba(244, 114, 162, 0.13);
+color: #f08aaf;
+}
+
+html:not([data-theme=light]) .seoul-submenu a {
+color: #d4c6dc;
+}
+
+html:not([data-theme=light]) .seoul-submenu a:hover {
+background: rgba(244, 114, 162, 0.13);
+color: #f08aaf;
+}
+
+/* 10. Foros y Categorías 
 
 html:not([data-theme="light"]) :is(
     .category,
@@ -5374,7 +5606,234 @@ html[data-theme=light] .connect-account {
     color: #87557a;
 }
 
-/* 14. Foros y Categorías */
+/* ===========================
+14. CATEGORÍAS Y SUBFOROS
+============================ */
+
+/* FRANJA DE CATEGORÍA */
+
+html[data-theme=light] .category {
+background: linear-gradient(
+135deg,
+rgba(188, 162, 204, 0.68),
+rgba(218, 192, 214, 0.76),
+rgba(164, 186, 214, 0.62)
+);
+border-color: rgba(246, 236, 230, 0.65);
+box-shadow:
+0 12px 35px rgba(68, 48, 82, 0.12),
+inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+/* DESTELLOS */
+
+html[data-theme=light] .category-blur,
+html[data-theme=light] .cat-blur {
+background: #e8b6c6;
+opacity: 0.32;
+}
+
+/* AVATAR DE CATEGORÍA */
+
+html[data-theme=light] .cat-avatar-ring {
+border-color: #ad789b;
+box-shadow: 0 0 16px rgba(155, 107, 142, 0.22);
+}
+
+html[data-theme=light] .cat-avatar-ring span {
+background: rgba(246, 236, 240, 0.85);
+color: #9b6b8e;
+}
+
+/* INFORMACIÓN Y ETIQUETAS */
+
+html[data-theme=light] .data1 span,
+html[data-theme=light] .data1b span {
+background: rgba(246, 236, 240, 0.68);
+border-color: rgba(155, 107, 142, 0.20);
+color: #675875;
+}
+
+/* TÍTULOS Y DOODLES */
+
+html[data-theme=light] .cat-titu h2,
+html[data-theme=light] .cat-tituu h2 {
+color: #3a2f45;
+}
+
+html[data-theme=light] .cat-z,
+html[data-theme=light] .cat-c {
+color: #ad789b;
+filter: drop-shadow(0 0 9px rgba(155, 107, 142, 0.20));
+}
+
+/* BARRA LATERAL */
+
+html[data-theme=light] .cat-sidebar {
+background: rgba(235, 222, 236, 0.82);
+border-color: rgba(246, 236, 230, 0.65);
+border-top: 1px dashed rgba(155, 107, 142, 0.28);
+box-shadow:
+0 12px 28px rgba(68, 48, 82, 0.11),
+inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+/* ENLACES LATERALES */
+
+html[data-theme=light] .sidebar-links a {
+background: rgba(246, 236, 240, 0.72);
+border-color: rgba(155, 107, 142, 0.20);
+color: #3a2f45;
+}
+
+html[data-theme=light] .sidebar-links a:hover {
+background: #ad789b;
+color: #fffaf5;
+border-color: #ad789b;
+}
+
+/* SUBFORO PRINCIPAL */
+
+html[data-theme=light] .forum-uno {
+background: rgba(246, 236, 242, 0.82);
+border-color: rgba(246, 236, 230, 0.72);
+box-shadow:
+0 12px 30px rgba(68, 48, 82, 0.12),
+inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+html[data-theme=light] .forum-uno-image {
+background: #d8c5dc;
+}
+
+html[data-theme=light] .forum-uno-image::after {
+background: linear-gradient(
+transparent,
+rgba(58, 47, 69, 0.58)
+);
+}
+
+/* SUBFOROS SECUNDARIOS */
+
+html[data-theme=light] .forum-dos {
+background: rgba(246, 236, 242, 0.82);
+border-color: rgba(246, 236, 230, 0.72);
+box-shadow:
+0 12px 28px rgba(68, 48, 82, 0.10),
+inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+html[data-theme=light] .forum-dos-borde {
+background: linear-gradient(
+180deg,
+#b58aa9 0%,
+#9b82ad 48%,
+#91a9c5 100%
+);
+}
+
+html[data-theme=light] .forum-dos-borde::after {
+background: linear-gradient(
+180deg,
+rgba(58, 47, 69, 0.05),
+rgba(58, 47, 69, 0.22)
+);
+}
+
+html[data-theme=light] .forum-dos-borde .forum-label {
+color: #fff8f4;
+}
+
+/* SUBFOROS ONROL */
+
+html[data-theme=light] .forum-tres {
+background: rgba(246, 236, 242, 0.84);
+border-color: rgba(246, 236, 230, 0.72);
+box-shadow:
+0 12px 28px rgba(68, 48, 82, 0.11),
+inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+html[data-theme=light] .forum-tres-image {
+background: #d8c5dc;
+}
+
+html[data-theme=light] .forum-tres-image::after {
+background: linear-gradient(
+transparent,
+rgba(58, 47, 69, 0.55)
+);
+}
+
+/* DECORACIONES */
+
+html[data-theme=light] .forum-deco {
+color: #9b6b8e;
+opacity: 0.15;
+filter: drop-shadow(0 0 8px rgba(155, 107, 142, 0.12));
+}
+
+html[data-theme=light] .forum-uno:hover,
+html[data-theme=light] .forum-dos:hover,
+html[data-theme=light] .forum-tres:hover {
+border-color: rgba(155, 107, 142, 0.55);
+}
+
+/* ÚLTIMO TEMA */
+
+html[data-theme=light] .forum-last-topic {
+border-color: rgba(155, 107, 142, 0.22);
+}
+
+html[data-theme=light] .last-topic a {
+color: #3a2f45;
+}
+
+html[data-theme=light] .forum-last-topic > img {
+background: #f6ecf0;
+border-color: #ad789b;
+}
+
+/* NAVEGACIÓN SEOUL */
+
+html[data-theme=light] .seoul-trigger {
+background: rgba(246, 236, 240, 0.78);
+border-color: rgba(155, 107, 142, 0.28);
+color: #87557a;
+}
+
+html[data-theme=light] .seoul-trigger:hover {
+background: rgba(155, 107, 142, 0.14);
+border-color: #ad789b;
+}
+
+html[data-theme=light] .seoul-menu,
+html[data-theme=light] .seoul-submenu {
+background: rgba(246, 236, 242, 0.98);
+border-color: rgba(155, 107, 142, 0.25);
+box-shadow: 0 10px 25px rgba(68, 48, 82, 0.15);
+}
+
+html[data-theme=light] .zone-trigger {
+color: #675875;
+}
+
+html[data-theme=light] .zone-trigger:hover,
+html[data-theme=light] .zone-trigger.active {
+background: rgba(155, 107, 142, 0.12);
+color: #87557a;
+}
+
+html[data-theme=light] .seoul-submenu a {
+color: #675875;
+}
+
+html[data-theme=light] .seoul-submenu a:hover {
+background: rgba(155, 107, 142, 0.12);
+color: #87557a;
+}
+
+/* 14. Foros y Categorías 
 
 html[data-theme="light"] :is(
     .category,
