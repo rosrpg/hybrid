@@ -4129,38 +4129,492 @@ opacity: 0.5;
 background: linear-gradient(90deg, var(--accent), transparent);
 }
 
-/* -- RESPONSIVE -- */
-@media (max-width: 960px) {
-.hf-board-top,
-.hf-board-bottom {
-grid-template-columns: 1fr;
+/* ============================
+    RESPONSIVE — TABLET 768px
+============================= */
+
+@media screen and (max-width: 768px) {
+
+    .hybrid-footer {
+        width: 94%;
+        margin: 40px auto 25px;
+    }
+
+    /* CONTENEDOR */
+
+    .hf-board {
+        padding: 25px 22px;
+        gap: 23px;
+        border-radius: 25px;
+    }
+
+    /* DIBUJOS DECORATIVOS */
+
+    .d-ears {
+        width: 75px;
+    }
+
+    .hf-doodle.hf-bird {
+        width: 55px !important;
+        max-width: 55px !important;
+        left: 37%;
+    }
+
+    .hf-doodle.hf-tree {
+        width: 60px !important;
+        max-width: 60px !important;
+        left: 41%;
+    }
+
+    .d-squirrel {
+        width: 62px !important;
+        max-width: 62px !important;
+        right: 25px;
+    }
+
+    .d-tail {
+        width: 90px;
+    }
+
+    /* FILAS PRINCIPALES */
+
+    .hf-board-top,
+    .hf-board-bottom {
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+    }
+
+    .hf-board-bottom {
+        padding-top: 20px;
+    }
+
+    /* ACCESOS */
+
+    .hf-acceso {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 7px;
+        margin-bottom: 17px;
+    }
+
+    .hf-acceso a {
+        padding: 10px 5px;
+    }
+
+    .hf-acceso a span {
+        font-size: 6.5px;
+    }
+
+    /* ÚLTIMO REGISTRO */
+
+    .hf-member {
+        gap: 12px;
+    }
+
+    .hf-last-avatar,
+    .hf-last-avatar img {
+        width: 68px;
+        height: 68px;
+    }
+
+    .hf-stats-circles {
+        gap: 7px;
+    }
+
+    .hf-badge {
+        width: 57px;
+        height: 57px;
+    }
+
+    .hf-badge strong {
+        font-size: 13px;
+    }
+
+    .hf-newest {
+        font-size: 8px;
+    }
+
+    /* VENTANA ONLINE */
+
+    .hf-window-body {
+        padding: 15px 13px;
+    }
+
+    .hf-window-headline h3 {
+        font-size: 23px;
+    }
+
+    .hf-live-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hf-live-item {
+        padding: 8px 4px;
+    }
+
+    .hf-avatars {
+        max-height: 70px;
+    }
+
+    /* ESTADÍSTICAS INFERIORES */
+
+    .hf-header h4 {
+        font-size: 19px;
+    }
+
+    .hf-record {
+        padding: 9px 10px;
+        font-size: 8px;
+    }
+
+    .hf-pet {
+        width: 55px !important;
+        max-width: 55px !important;
+    }
+
+    /* FORO DESTACADO */
+
+    .hf-featured {
+        gap: 12px;
+    }
+
+    .hf-featured-frame {
+        width: 125px;
+        height: 115px;
+    }
+
+    .hf-featured-caption h5 {
+        font-size: 16px;
+    }
+
+    .hf-featured-caption p {
+        font-size: 8px;
+    }
+
+    /* CHATBOX Y CRÉDITOS */
+
+    .hf-bottom {
+        grid-template-columns: 170px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .hf-chatbox {
+        padding: 14px 8px;
+    }
+
+    .hf-chat-svg {
+        width: 54px;
+    }
+
+    .hf-credits {
+        padding: 15px 17px;
+    }
+
+    /* COPYRIGHT */
+
+    .hf-copyright {
+        gap: 10px;
+        padding: 11px 14px;
+    }
+
+    .hf-copyright p {
+        font-size: 7px;
+        letter-spacing: 1.3px;
+    }
 }
 
-.hf-acceso {
-grid-template-columns: repeat(3, 1fr);
-}
-}
+/* ============================
+   RESPONSIVE — MOBILE 480px
+============================= */
 
-@media (max-width: 600px) {
-.hf-board {
-padding: 22px 18px;
-}
+@media screen and (max-width: 480px) {
 
-.hf-member,
-.hf-featured,
-.hf-window-hero {
-flex-direction: column;
-align-items: flex-start;
-}
+    .hybrid-footer {
+        width: 94%;
+        margin: 30px auto 20px;
+    }
 
-.hf-bottom {
-grid-template-columns: 1fr;
-}
+    /* CONTENEDOR */
 
-.hf-copyright p {
-white-space: normal;
-text-align: center;
-}
+    .hf-board {
+        padding: 22px 15px;
+        gap: 22px;
+        border-radius: 21px;
+    }
+
+    /* DIBUJOS DECORATIVOS */
+
+    .d-ears {
+        width: 55px;
+        top: 8px;
+        left: 8px;
+    }
+
+    .hf-doodle.hf-bird {
+        width: 43px !important;
+        max-width: 43px !important;
+        top: 150px;
+        left: auto;
+        right: 18%;
+        opacity: 0.65;
+    }
+
+    .hf-doodle.hf-tree {
+        width: 48px !important;
+        max-width: 48px !important;
+        top: 250px;
+        left: 5%;
+        opacity: 0.65;
+    }
+
+    .d-squirrel {
+        width: 48px !important;
+        max-width: 48px !important;
+        right: 12px;
+        bottom: 65px;
+        opacity: 0.65;
+    }
+
+    .d-tail {
+        width: 65px;
+        right: 8px;
+        bottom: 8px;
+    }
+
+    /* FILAS PRINCIPALES */
+
+    .hf-board-top,
+    .hf-board-bottom {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .hf-board-bottom {
+        padding-top: 20px;
+    }
+
+    /* ACCESOS RÁPIDOS */
+
+    .hf-acceso {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
+        margin-bottom: 18px;
+    }
+
+    .hf-acceso a {
+        padding: 11px 4px;
+        border-radius: 12px;
+    }
+
+    .hf-acceso a i {
+        font-size: 15px;
+    }
+
+    .hf-acceso a span {
+        font-size: 6.5px;
+    }
+
+    /* ÚLTIMO REGISTRO */
+
+    .hf-member {
+        gap: 14px;
+        justify-content: center;
+    }
+
+    .hf-polaroid {
+        padding: 6px 6px 8px;
+    }
+
+    .hf-last-avatar,
+    .hf-last-avatar img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .hf-polaroid-tag {
+        font-size: 6px;
+    }
+
+    .hf-stats-circles {
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hf-badge {
+        width: 60px;
+        height: 60px;
+    }
+
+    .hf-badge strong {
+        font-size: 14px;
+    }
+
+    .hf-newest {
+        font-size: 8px;
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    /* VENTANA ONLINE */
+
+    .hf-browser {
+        border-radius: 18px;
+    }
+
+    .hf-window-header {
+        padding: 9px 10px;
+        gap: 7px;
+    }
+
+    .hf-win-url {
+        font-size: 7px;
+        padding: 3px 7px;
+    }
+
+    .hf-window-body {
+        padding: 15px 12px;
+        gap: 12px;
+    }
+
+    .hf-window-hero {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .hf-window-headline {
+        text-align: center;
+    }
+
+    .hf-window-headline h3 {
+        font-size: 27px;
+    }
+
+    .hf-live-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    .hf-live-item {
+        padding: 10px 5px;
+    }
+
+    .hf-live-item b {
+        font-size: 16px;
+    }
+
+    .hf-live-item span {
+        font-size: 6px;
+    }
+
+    .hf-raw-online {
+        font-size: 8px;
+        line-height: 1.6;
+    }
+
+    .hf-avatars {
+        max-height: 85px;
+        gap: 5px;
+        padding: 7px;
+    }
+
+    /* ESTADÍSTICAS INFERIORES */
+
+    .hf-header h4 {
+        font-size: 21px;
+    }
+
+    .hf-record {
+        padding: 10px 12px;
+        font-size: 8px;
+    }
+
+    .hf-pet {
+        width: 52px !important;
+        max-width: 52px !important;
+        right: 10px;
+    }
+
+    /* FORO DESTACADO */
+
+    .hf-featured {
+        align-items: flex-start;
+        gap: 13px;
+    }
+
+    .hf-featured-frame {
+        width: 115px;
+        height: 125px;
+    }
+
+    .hf-photo-doodle {
+        width: 48px;
+        top: -12px;
+    }
+
+    .hf-featured-caption {
+        min-width: 0;
+    }
+
+    .hf-featured-caption h5 {
+        font-size: 17px;
+    }
+
+    .hf-featured-caption p {
+        font-size: 8px;
+        line-height: 1.6;
+    }
+
+    .hf-visit-link {
+        font-size: 7px;
+    }
+
+    /* CHATBOX Y CRÉDITOS */
+
+    .hf-bottom {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        margin-top: 12px;
+    }
+
+    .hf-chatbox {
+        padding: 15px;
+        border-radius: 18px;
+    }
+
+    .hf-chat-svg {
+        width: 55px;
+    }
+
+    .hf-credits {
+        padding: 18px;
+        border-radius: 18px;
+    }
+
+    .hf-credits p {
+        font-size: 8.5px;
+    }
+
+    /* COPYRIGHT */
+
+    .hf-copyright {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+        padding: 12px 10px;
+        border-radius: 16px;
+    }
+
+    .hf-copyright p {
+        font-size: 6.5px;
+        letter-spacing: 1px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .hf-line-deco {
+        min-width: 15px;
+    }
 }
 
 
