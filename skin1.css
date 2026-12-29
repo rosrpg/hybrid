@@ -4893,7 +4893,7 @@ html:not([data-theme=light]) .hf-board {
 
 html:not([data-theme=light]) .hf-doodle {
 
-    opacity: 0.38;
+    opacity: 0.32;
 
     filter: drop-shadow(
         0 0 8px rgba(244, 114, 162, 0.18)
@@ -4905,7 +4905,7 @@ html:not([data-theme=light]) .hf-bird,
 html:not([data-theme=light]) .hf-tree {
 
     color: #9290d5;
-    opacity: 0.58;
+    opacity: 0.48;
 
 }
 
@@ -5468,14 +5468,14 @@ html[data-theme=light] .hf-board {
 
 html[data-theme=light] .hf-doodle {
 
-    opacity: 0.32;
+    opacity: 0.30;
 }
 
 html[data-theme=light] .hf-bird,
 html[data-theme=light] .hf-tree {
 
     color: #758eb0;
-    opacity: 0.55;
+    opacity: 0.45;
 }
 
 html[data-theme=light] .d-squirrel,
@@ -5513,13 +5513,12 @@ html[data-theme=light] .hf-win-url {
 
 html[data-theme=light] .hf-card {
 
-    background: rgba(226, 211, 231, 0.68);
-
-    border: 1px solid rgba(246, 236, 230, 0.65);
-
+    background: rgba(246, 236, 242, 0.76);
+    border: 1px solid rgba(255, 255, 255, 0.68);
+   
     box-shadow:
-    0 12px 30px rgba(68, 48, 82, 0.09),
-    inset 0 1px 0 rgba(255,255,255,0.45);
+    0 12px 30px rgba(68, 48, 82, 0.11),
+    inset 0 1px 0 rgba(255,255,255,0.65);
 }
 
 html[data-theme=light] .hf-card:hover {
@@ -5579,11 +5578,11 @@ html[data-theme=light] .hf-acceso a:hover i {
 
 html[data-theme=light] .hf-copyright {
 
-    background: rgba(222, 204, 226, 0.72);
-
-    border-color: rgba(246, 236, 230, 0.65);
-
-    box-shadow: 0 6px 18px rgba(68, 48, 82, 0.07);
+    background: rgba(213, 202, 225, 0.78);
+    border-color: rgba(246, 236, 230, 0.70);
+    box-shadow:
+        0 6px 18px rgba(68, 48, 82, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.45);
 }
 
 html[data-theme=light] .hf-icon-stamp {
