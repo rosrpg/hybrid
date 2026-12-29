@@ -298,3 +298,487 @@ MOVIMIENTO REDUCIDO
 }
 
 }
+
+/* ==============================
+  MEMBERLIST – DARK FANTASY
+=============================== */
+
+html:not([data-theme="light"]) .memberlist-page {
+color: var(--text);
+}
+
+/* INTRO */
+
+html:not([data-theme="light"]) .ml-intro {
+background:
+linear-gradient(115deg,
+rgba(44, 35, 65, .88),
+rgba(20, 19, 36, .92));
+border-color: rgba(244, 114, 162, .22);
+box-shadow:
+0 12px 28px rgba(0, 0, 0, .25),
+inset 0 1px rgba(255,255,255,.035);
+}
+
+html:not([data-theme="light"]) .ml-intro:after {
+color: var(--accent);
+opacity: .07;
+}
+
+html:not([data-theme="light"]) .ml-intro-symbol {
+background: rgba(244, 114, 162, .08);
+border-color: rgba(244, 114, 162, .45);
+color: #f49abd;
+box-shadow: 0 0 25px rgba(244, 114, 162, .13);
+}
+
+html:not([data-theme="light"]) .ml-eyebrow {
+color: #f49abd;
+}
+
+html:not([data-theme="light"]) .ml-intro h1 em {
+color: #f49abd;
+}
+
+/* TOTAL DE MIEMBROS */
+
+html:not([data-theme="light"]) .ml-total {
+border-color: rgba(244, 114, 162, .2);
+}
+
+html:not([data-theme="light"]) .ml-total b {
+color: #f49abd;
+}
+
+/* CONTROLES */
+
+html:not([data-theme="light"]) .ml-controls {
+background: rgba(24, 22, 39, .88);
+border-color: rgba(157, 180, 255, .13);
+box-shadow: 0 7px 20px rgba(0, 0, 0, .2);
+}
+
+html:not([data-theme="light"]) .ml-search {
+background: rgba(12, 11, 25, .65);
+border-color: rgba(157, 180, 255, .16);
+}
+
+html:not([data-theme="light"]) .ml-search:focus-within {
+border-color: rgba(244, 114, 162, .55);
+box-shadow: 0 0 15px rgba(244, 114, 162, .09);
+}
+
+html:not([data-theme="light"]) .ml-search > span {
+color: #f49abd;
+}
+
+html:not([data-theme="light"]) .ml-search input {
+color: #f2eaf5;
+}
+
+html:not([data-theme="light"]) .ml-search input::placeholder {
+color: #89829f;
+}
+
+html:not([data-theme="light"]) .ml-select-wrap {
+background: rgba(38, 34, 58, .75);
+border-color: rgba(157, 180, 255, .16);
+}
+
+html:not([data-theme="light"]) .ml-select-wrap span {
+color: #f49abd;
+}
+
+html:not([data-theme="light"]) .ml-select-wrap select {
+color: #eee7f5;
+}
+
+html:not([data-theme="light"]) .ml-select-wrap option {
+background: #171426;
+color: #eee7f5;
+}
+
+/* LÍNEA DE RESULTADOS */
+
+html:not([data-theme="light"]) .ml-results-line {
+color: #aaa1bc;
+}
+
+html:not([data-theme="light"]) .ml-results-line span:first-child {
+color: #f49abd;
+}
+
+/* TARJETAS */
+
+html:not([data-theme="light"]) .member-card {
+background:
+linear-gradient(155deg,
+color-mix(in srgb, var(--member-accent) 13%, #211d35),
+rgba(20, 18, 33, .96));
+border-color: color-mix(in srgb, var(--member-accent) 38%, transparent);
+box-shadow: 0 10px 25px rgba(0, 0, 0, .24);
+}
+
+html:not([data-theme="light"]) .member-card:hover {
+border-color: var(--member-accent);
+box-shadow:
+0 15px 32px rgba(0, 0, 0, .3),
+0 0 20px var(--member-soft);
+}
+
+html:not([data-theme="light"]) .member-card:before {
+opacity: .9;
+}
+
+/* FOTOGRAFÍAS */
+
+html:not([data-theme="light"]) .member-photo {
+background: #171426;
+}
+
+html:not([data-theme="light"]) .member-photo:after {
+background: linear-gradient(
+transparent,
+rgba(5, 5, 14, .82)
+);
+}
+
+html:not([data-theme="light"]) .member-group-tag {
+background: rgba(10, 9, 20, .76);
+border-color: color-mix(in srgb, var(--member-accent) 65%, transparent);
+color: #fff;
+}
+
+html:not([data-theme="light"]) .member-photo-name {
+color: #fff;
+text-shadow: 0 2px 14px #000;
+}
+
+html:not([data-theme="light"]) .member-photo-name em {
+color: var(--member-accent);
+}
+
+/* INFORMACIÓN */
+
+html:not([data-theme="light"]) .member-subtitle {
+color: var(--member-accent);
+}
+
+html:not([data-theme="light"]) .member-meta {
+border-color: color-mix(in srgb, var(--member-accent) 25%, transparent);
+}
+
+html:not([data-theme="light"]) .member-meta span {
+color: #a69bb8;
+}
+
+html:not([data-theme="light"]) .member-meta b {
+color: #eee7f5;
+}
+
+/* BOTONES */
+
+html:not([data-theme="light"]) .member-card-links a {
+background: color-mix(in srgb, var(--member-accent) 12%, #211d35);
+border-color: color-mix(in srgb, var(--member-accent) 38%, transparent);
+color: #eee7f5;
+}
+
+html:not([data-theme="light"]) .member-card-links a:hover {
+background: var(--member-accent);
+color: var(--member-ink);
+}
+
+/* EMBLEMAS */
+
+html:not([data-theme="light"]) .member-emblem {
+background: #100e1b;
+border-color: var(--member-accent);
+color: var(--member-accent);
+box-shadow:
+0 4px 12px #0008,
+0 0 18px var(--member-soft);
+}
+
+/* ESTADOS */
+
+html:not([data-theme="light"]) .member-card.absent .member-photo:before,
+html:not([data-theme="light"]) .member-card.hiatus .member-photo:before {
+background: rgba(17, 13, 27, .82);
+border-color: rgba(255,255,255,.65);
+color: #fff;
+}
+
+/* SIN RESULTADOS */
+
+html:not([data-theme="light"]) .ml-empty {
+background: rgba(25, 22, 40, .55);
+border-color: rgba(244, 114, 162, .25);
+color: #b9acc9;
+}
+
+/* PAGINACIÓN */
+
+html:not([data-theme="light"]) .ml-pagination > button,
+html:not([data-theme="light"]) #pageNumbers button {
+background: rgba(27, 24, 43, .9);
+border-color: rgba(157, 180, 255, .2);
+color: #e8e0f1;
+}
+
+html:not([data-theme="light"]) #pageNumbers button.active,
+html:not([data-theme="light"]) .ml-pagination > button:hover,
+html:not([data-theme="light"]) #pageNumbers button:hover {
+background: #f08caf;
+border-color: #f08caf;
+color: #211725;
+}
+
+html:not([data-theme="light"]) .ml-pagination button:disabled {
+opacity: .25;
+}
+
+/* ===============================
+  MEMBERLIST – PASTEL DREAM
+=============================== */
+
+html[data-theme="light"] .memberlist-page {
+color: #3a2f45;
+}
+
+/* INTRO */
+
+html[data-theme="light"] .ml-intro {
+background:
+linear-gradient(115deg,
+rgba(248, 237, 244, .88),
+rgba(225, 215, 237, .78));
+border-color: rgba(255, 255, 255, .65);
+box-shadow:
+0 12px 28px rgba(68, 48, 82, .12),
+inset 0 1px rgba(255,255,255,.65);
+}
+
+html[data-theme="light"] .ml-intro:after {
+color: #9b6b8e;
+opacity: .07;
+}
+
+html[data-theme="light"] .ml-intro-symbol {
+background: rgba(155, 107, 142, .08);
+border-color: rgba(155, 107, 142, .42);
+color: #956783;
+box-shadow: 0 0 22px rgba(155, 107, 142, .12);
+}
+
+html[data-theme="light"] .ml-eyebrow {
+color: #956783;
+}
+
+html[data-theme="light"] .ml-intro h1 {
+color: #3a2f45;
+}
+
+html[data-theme="light"] .ml-intro h1 em {
+color: #956783;
+text-shadow: 0 0 12px rgba(155, 107, 142, .13);
+}
+
+/* TOTAL DE MIEMBROS */
+
+html[data-theme="light"] .ml-total {
+border-color: rgba(155, 107, 142, .2);
+}
+
+html[data-theme="light"] .ml-total b {
+color: #956783;
+}
+
+/* CONTROLES */
+
+html[data-theme="light"] .ml-controls {
+background: rgba(246, 237, 245, .78);
+border-color: rgba(255, 255, 255, .7);
+box-shadow: 0 7px 18px rgba(68, 48, 82, .1);
+}
+
+html[data-theme="light"] .ml-search {
+background: rgba(255, 255, 255, .65);
+border-color: rgba(155, 107, 142, .2);
+}
+
+html[data-theme="light"] .ml-search:focus-within {
+border-color: rgba(155, 107, 142, .6);
+box-shadow: 0 0 14px rgba(155, 107, 142, .1);
+}
+
+html[data-theme="light"] .ml-search > span {
+color: #956783;
+}
+
+html[data-theme="light"] .ml-search input {
+color: #3a2f45;
+}
+
+html[data-theme="light"] .ml-search input::placeholder {
+color: #95859c;
+}
+
+html[data-theme="light"] .ml-select-wrap {
+background: rgba(235, 222, 236, .68);
+border-color: rgba(155, 107, 142, .18);
+}
+
+html[data-theme="light"] .ml-select-wrap span {
+color: #956783;
+}
+
+html[data-theme="light"] .ml-select-wrap select {
+color: #3a2f45;
+}
+
+html[data-theme="light"] .ml-select-wrap option {
+background: #f8f1f7;
+color: #3a2f45;
+}
+
+/* LÍNEA DE RESULTADOS */
+
+html[data-theme="light"] .ml-results-line {
+color: #786b83;
+}
+
+html[data-theme="light"] .ml-results-line span:first-child {
+color: #956783;
+}
+
+/* TARJETAS */
+
+html[data-theme="light"] .member-card {
+background:
+linear-gradient(155deg,
+color-mix(in srgb, var(--member-tint) 72%, #fff),
+rgba(255, 255, 255, .84));
+border-color: color-mix(in srgb, var(--member-accent) 42%, #fff);
+box-shadow: 0 10px 25px rgba(68, 48, 82, .11);
+}
+
+html[data-theme="light"] .member-card:hover {
+border-color: var(--member-accent);
+box-shadow:
+0 15px 30px rgba(68, 48, 82, .14),
+0 0 17px var(--member-soft);
+}
+
+html[data-theme="light"] .member-card:before {
+opacity: .85;
+}
+
+/* FOTOGRAFÍAS */
+
+html[data-theme="light"] .member-photo {
+background: #e5dce9;
+}
+
+html[data-theme="light"] .member-photo:after {
+background: linear-gradient(
+transparent,
+rgba(31, 23, 40, .68)
+);
+}
+
+html[data-theme="light"] .member-group-tag {
+background: rgba(47, 37, 54, .72);
+border-color: color-mix(in srgb, var(--member-accent) 72%, white);
+color: #fff;
+}
+
+html[data-theme="light"] .member-photo-name {
+color: #fff;
+text-shadow: 0 2px 12px rgba(0, 0, 0, .8);
+}
+
+html[data-theme="light"] .member-photo-name em {
+color: var(--member-accent);
+}
+
+/* INFORMACIÓN */
+
+html[data-theme="light"] .member-subtitle {
+color: color-mix(in srgb, var(--member-accent) 75%, #49364e);
+}
+
+html[data-theme="light"] .member-meta {
+border-color: color-mix(in srgb, var(--member-accent) 30%, transparent);
+}
+
+html[data-theme="light"] .member-meta span {
+color: #807286;
+}
+
+html[data-theme="light"] .member-meta b {
+color: #342b3b;
+}
+
+/* BOTONES */
+
+html[data-theme="light"] .member-card-links a {
+background: color-mix(in srgb, var(--member-accent) 17%, white);
+border-color: color-mix(in srgb, var(--member-accent) 45%, white);
+color: #342b3b;
+}
+
+html[data-theme="light"] .member-card-links a:hover {
+background: var(--member-accent);
+border-color: var(--member-accent);
+color: var(--member-ink);
+}
+
+/* EMBLEMAS */
+
+html[data-theme="light"] .member-emblem {
+background: #292230;
+border-color: var(--member-accent);
+color: var(--member-accent);
+box-shadow:
+0 4px 12px rgba(45, 33, 51, .25),
+0 0 17px var(--member-soft);
+}
+
+/* ESTADOS */
+
+html[data-theme="light"] .member-card.absent .member-photo:before,
+html[data-theme="light"] .member-card.hiatus .member-photo:before {
+background: rgba(47, 37, 54, .78);
+border-color: rgba(255,255,255,.8);
+color: #fff;
+}
+
+/* SIN RESULTADOS */
+
+html[data-theme="light"] .ml-empty {
+background: rgba(255, 255, 255, .48);
+border-color: rgba(155, 107, 142, .3);
+color: #786b83;
+}
+
+/* PAGINACIÓN */
+
+html[data-theme="light"] .ml-pagination > button,
+html[data-theme="light"] #pageNumbers button {
+background: rgba(250, 244, 249, .85);
+border-color: rgba(155, 107, 142, .22);
+color: #493b53;
+}
+
+html[data-theme="light"] #pageNumbers button.active,
+html[data-theme="light"] .ml-pagination > button:hover,
+html[data-theme="light"] #pageNumbers button:hover {
+background: #a47b9a;
+border-color: #a47b9a;
+color: #fff;
+}
+
+html[data-theme="light"] .ml-pagination button:disabled {
+opacity: .3;
+}
