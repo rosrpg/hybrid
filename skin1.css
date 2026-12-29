@@ -1025,75 +1025,6 @@ body.dashboard-collapsed .collapse-toggle b {
   transform: translateY(-2px);
 }
 
-.looking-card {
-    grid-area:looking;
-    display:grid;
-    grid-template-columns:.85fr 1fr 1fr;
-    gap:8px 12px;
-    align-items:center;
-    padding:17px 19px;
-    background:var(--panel);
-    border:1px solid var(--line);
-    border-radius:19px;
-    position:relative;
-    overflow:hidden
-}
-
-.looking-card>.eyebrow {
-    grid-column:1
-}
-
-.looking-card h2 {
-    grid-column:1;
-    margin:0;
-    font:600 24px/.98 'Playfair Display',serif
-}
-
-.looking-card h2 em {
-    color:var(--accent)
-}
-
-.looking-card>a {
-    display:flex;
-    flex-direction:column;
-    gap:6px;
-    padding:11px 12px;
-    border-radius:14px;
-    background:var(--panel2);
-    position:relative;
-    z-index:1
-}
-
-.looking-card>a span {
-    color:var(--accent);
-    font-size:5.5px;
-    font-weight:700;
-    letter-spacing:.8px
-}
-
-.looking-card>a b {
-    font-size:7px
-}
-
-.looking-card>a i {
-    position:absolute;
-    right:10px;
-    top:10px;
-    color:var(--accent);
-    font-style:normal
-}
-
-.looking-decoration {
-    position:absolute;
-    right:5px;
-    bottom:-13px;
-    color:var(--accent);
-    opacity:.07;
-    font:700 43px/.8 var(--display);
-    text-align:right;
-    transform:rotate(-8deg)
-}
-
 .page-footer {
     width: min(1120px, 92%);
     margin: 28px auto 20px;
@@ -1173,18 +1104,6 @@ body.dashboard-collapsed .collapse-toggle b {
 
     .profile-photo-wrap {
         height:280px
-    }
-
-    .looking-card {
-        grid-template-columns:1fr 1fr
-    }
-
-    .looking-card>.eyebrow,.looking-card h2 {
-        grid-column:1/-1
-    }
-
-    .looking-card h2 {
-        margin-bottom:3px
     }
 }
 
@@ -1289,10 +1208,6 @@ body.dashboard-collapsed .collapse-toggle b {
         order:6
     }
 
-    .looking-card {
-        order:7
-    }
-
     .profile-photo-wrap {
         height:300px
     }
@@ -1303,14 +1218,6 @@ body.dashboard-collapsed .collapse-toggle b {
 
     .welcome-card {
         grid-template-columns:1fr 1fr
-    }
-
-    .looking-card {
-        grid-template-columns:1fr 1fr
-    }
-
-    .looking-card>.eyebrow,.looking-card h2 {
-        grid-column:1/-1
     }
 
     .search-fields {
@@ -1630,9 +1537,9 @@ body.dashboard-collapsed .notice-card {
     }
 }
 
-/* ==========================
+/* =====================
    6. COMMUNITY HUB
-========================== */
+======================= */
 
 .community-hub {
     display: grid;
