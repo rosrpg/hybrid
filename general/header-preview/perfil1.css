@@ -375,146 +375,52 @@
   border-color: var(--accent);
 }
 
-/* ---------------- CUERPO PRINCIPAL DE 3 COLUMNAS ---------------- */
+/* ---------------- CUERPO PRINCIPAL DE 2 COLUMNAS ---------------- */
 .hp-main-grid {
   display: grid;
-  grid-template-columns: 1.55fr 125px 265px;
-  gap: 18px;
+  grid-template-columns: 1fr 275px;
+  gap: 24px;
   padding: 22px 26px;
   align-items: stretch;
 }
 
-.hp-register-col {
+/* Barra horizontal de Contadores + 6 Botones */
+.hp-inline-stats {
   display: flex;
-  flex-direction: column;
-  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
 }
 
-.hp-register-header {
+.hp-counters-pair {
   display: flex;
-  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+}
+
+.hp-mini-stat {
+  display: flex;
   align-items: center;
   gap: 10px;
 }
 
-.hp-register-header h2 {
-  margin: 0;
-  font: 600 12px var(--display);
-  letter-spacing: 1.6px;
-  color: var(--muted);
-}
-
-.hp-register-header h2 b {
-  color: var(--accent);
-}
-
-.hp-date-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 12px;
-  border-radius: 999px;
-  background: var(--panel2);
+.hp-mini-stat i {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: var(--panel);
   border: 1px solid var(--line);
   color: var(--accent);
-  font-size: 8.5px;
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
-.hp-fields-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
+  place-items: center;
+  font-size: 16px;
 }
 
-.hp-field {
-  padding: 11px 13px;
-  border-radius: 15px;
-  background: var(--panel2);
-  border: 1px solid var(--line);
-  transition: 0.2s ease;
-}
-
-.hp-field:hover {
-  border-color: var(--accent);
-}
-
-.hp-field.span-2 {
-  grid-column: span 2;
-}
-
-.hp-field label {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin-bottom: 5px;
-  font-size: 7px;
-  font-weight: 700;
-  letter-spacing: 1.1px;
-  color: var(--accent);
-}
-
-.hp-field label i {
-  font-size: 11px;
-}
-
-.hp-field span {
-  display: block;
-  font-size: 10.5px;
-  font-weight: 500;
-  color: var(--text);
-}
-
-.hp-last-seen {
-  margin-top: auto;
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  padding: 10px 14px;
-  border-radius: 14px;
-  background: var(--panel2);
-  border: 1px dashed var(--line);
-  font-size: 9px;
-  color: var(--muted);
-}
-
-.hp-last-seen i {
-  color: var(--accent);
-  font-size: 13px;
-}
-
-.hp-last-seen b {
-  color: var(--text);
-}
-
-.hp-last-seen a {
-  color: var(--accent);
-  font-weight: 700;
-  margin-left: 4px;
-}
-
-/* Columna 2: Contadores + 6 Acciones */
-.hp-stats-col {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 14px 12px;
-  border-radius: 18px;
-  background: var(--panel2);
-  border: 1px solid var(--line);
-  text-align: center;
-}
-
-.hp-stat-counter i {
-  display: block;
-  font-size: 17px;
-  color: var(--accent);
-  margin-bottom: 3px;
-}
-
-.hp-stat-counter small {
+.hp-mini-stat small {
   display: block;
   font-size: 6.5px;
   font-weight: 700;
@@ -522,23 +428,22 @@
   color: var(--muted);
 }
 
-.hp-stat-counter strong {
+.hp-mini-stat strong {
   display: block;
-  margin-top: 2px;
-  font: 700 18px var(--display);
+  font: 700 17px/1.1 var(--display);
   color: var(--text);
 }
 
-.hp-action-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 7px;
-  margin-top: 4px;
+.hp-inline-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
-.hp-action-grid a {
-  height: 38px;
-  border-radius: 12px;
+.hp-inline-actions a {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
   background: var(--accent);
   color: var(--bg);
   display: grid;
@@ -547,53 +452,45 @@
   transition: 0.25s ease;
 }
 
-.hp-action-grid a:nth-child(even) {
+.hp-inline-actions a:nth-child(even) {
   background: var(--panel);
   color: var(--accent);
   border: 1px solid var(--line);
 }
 
-.hp-action-grid a:hover {
+.hp-inline-actions a:hover {
   transform: translateY(-2px);
   box-shadow: 0 4px 12px var(--accent-glow);
 }
 
-/* Columna 3: Retrato 250x400 */
+/* Columna 2: Retrato 250x400 + Doodles SVG decorativos */
 .hp-portrait-col {
-  display: flex;
-}
-
-.hp-portrait-frame {
   position: relative;
-  width: 100%;
-  height: 380px;
-  padding: 7px;
-  border-radius: 20px;
-  background: var(--panel2);
-  border: 1px solid var(--line);
-  box-shadow: 0 10px 24px var(--shadow);
+  display: flex;
+  align-items: center;
 }
 
-.hp-portrait-frame img {
-  width: 100%;
-  height: 100%;
-  border-radius: 14px;
-  object-fit: cover;
-  display: block;
-}
-
-.hp-portrait-tag {
+.hp-portrait-doodle {
   position: absolute;
-  bottom: 16px;
-  right: 16px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: rgba(12, 11, 22, 0.72);
-  color: #ffffff;
-  font-size: 7px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  backdrop-filter: blur(6px);
+  pointer-events: none;
+  z-index: 4;
+  opacity: 0.85;
+}
+
+.hp-portrait-doodle.d-moth {
+  width: 58px;
+  top: -16px;
+  left: -22px;
+  color: var(--accent2);
+  transform: rotate(-14deg);
+}
+
+.hp-portrait-doodle.d-branch {
+  width: 64px;
+  bottom: -14px;
+  left: -24px;
+  color: var(--accent);
+  transform: rotate(8deg);
 }
 
 /* ---------------- FICHA DE PERSONAJE (Historia + Extras) ---------------- */
