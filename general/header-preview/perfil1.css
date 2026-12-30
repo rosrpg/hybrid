@@ -777,7 +777,7 @@
 .hp-partner-ava img {
   width: 100%;
   height: 100%;
-  border-radius: 16%;
+  border-radius: 16px;
   object-fit: cover;
   border: 1.5px solid var(--accent);
   padding: 3px;
