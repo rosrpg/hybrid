@@ -596,7 +596,7 @@
   backdrop-filter: blur(6px);
 }
 
-/* ---------------- FICHA DE PERSONAJE INTEGRADA (Historia + Animal + Extras) ---------------- */
+/* ---------------- FICHA DE PERSONAJE (Historia + Extras) ---------------- */
 .hp-dossier-section {
   padding: 20px 26px 24px;
   border-top: 1px dashed var(--line);
@@ -628,7 +628,7 @@
 
 .hp-dossier-grid {
   display: grid;
-  grid-template-columns: 1.25fr 1fr 1fr;
+  grid-template-columns: 1.85fr 1fr;
   gap: 14px;
   align-items: stretch;
 }
