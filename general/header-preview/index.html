@@ -104,13 +104,13 @@
       </div>
     </section>
 
-    <!-- CUERPO PRINCIPAL DE 3 COLUMNAS -->
+    <!-- CUERPO PRINCIPAL DE 2 COLUMNAS (Datos + Retrato 250x400) -->
     <div class="hp-main-grid">
 
-      <!-- COLUMNA 1: REGISTRO DE PERSONAJE (8 Campos + Última conexión) -->
+      <!-- COLUMNA 1: REGISTRO + ACCIONES HORIZONTALES + ÚLTIMA CONEXIÓN -->
       <section class="hp-register-col">
         <div class="hp-register-header">
-          <h2>REGISTRO:</h2>
+          <h2>REGISTRO DE: <b>PERSONAJE</b></h2>
           <span class="hp-date-pill"><i class="sf sf-calendar-o"></i> 18/08/2026</span>
         </div>
 
@@ -156,38 +156,60 @@
           </div>
         </div>
 
+        <!-- BARRA HORIZONTAL: WONS + MENSAJES + 6 BOTONES -->
+        <div class="hp-inline-stats">
+          <div class="hp-counters-pair">
+            <div class="hp-mini-stat">
+              <i class="sf sf-coin-o"></i>
+              <div>
+                <small>WONS</small>
+                <strong>115</strong>
+              </div>
+            </div>
+
+            <div class="hp-mini-stat">
+              <i class="sf sf-edit-o"></i>
+              <div>
+                <small>MENSAJES</small>
+                <strong>44</strong>
+              </div>
+            </div>
+          </div>
+
+          <nav class="hp-inline-actions" aria-label="Acciones del perfil">
+            <a href="#hp-dossier" title="Ir a Ficha"><i class="sf sf-folder-o"></i></a>
+            <a href="#" title="Relaciones"><i class="sf sf-heart-o"></i></a>
+            <a href="#" title="Cronología"><i class="sf sf-book-o"></i></a>
+            <a href="#" title="Baúl"><i class="sf sf-star-o"></i></a>
+            <a href="#" title="Buscar temas"><i class="sf sf-search-o"></i></a>
+            <a href="#" title="Enviar MP"><i class="sf sf-mail-o"></i></a>
+          </nav>
+        </div>
+
         <div class="hp-last-seen">
           <i class="sf sf-clock-o"></i>
           <span>Última conexión: <b>Hoy a las 21:09</b> · <a href="#">Ver temas del personaje ↗</a></span>
         </div>
       </section>
 
-      <!-- COLUMNA 2: CONTADORES + 6 ACCIONES -->
-      <aside class="hp-stats-col">
-        <div class="hp-stat-counter">
-          <i class="sf sf-coin-o"></i>
-          <small>WONS</small>
-          <strong>115</strong>
-        </div>
-
-        <div class="hp-stat-counter">
-          <i class="sf sf-edit-o"></i>
-          <small>MENSAJES</small>
-          <strong>44</strong>
-        </div>
-
-        <nav class="hp-action-grid" aria-label="Acciones del perfil">
-          <a href="#hp-dossier" title="Ir a Ficha"><i class="sf sf-folder-o"></i></a>
-          <a href="#" title="Relaciones"><i class="sf sf-heart-o"></i></a>
-          <a href="#" title="Cronología"><i class="sf sf-book-o"></i></a>
-          <a href="#" title="Baúl"><i class="sf sf-star-o"></i></a>
-          <a href="#" title="Buscar temas"><i class="sf sf-search-o"></i></a>
-          <a href="#" title="Enviar MP"><i class="sf sf-mail-o"></i></a>
-        </nav>
-      </aside>
-
-      <!-- COLUMNA 3: RETRATO VERTICAL (250x400) -->
+      <!-- COLUMNA 2: RETRATO VERTICAL (250x400) + DOODLES SVG -->
       <aside class="hp-portrait-col">
+        <!-- Doodle 1: Mariposa lunar / polilla flotando a la izquierda del retrato -->
+        <svg class="hp-portrait-doodle d-moth" viewBox="0 0 76 64" fill="none" aria-hidden="true">
+          <path d="M38 22V48M35 20C32 14 27 11 23 12M41 20C44 14 49 11 53 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M36 27C25 18 10 20 12 31C13 38 24 40 35 36M40 27C51 18 66 20 64 31C63 38 52 40 41 36" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M35 38C25 40 18 47 23 53C27 57 34 52 37 45M41 38C51 40 58 47 53 53C49 57 42 52 39 45" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="22" cy="29" r="2" fill="currentColor"/>
+          <circle cx="54" cy="29" r="2" fill="currentColor"/>
+        </svg>
+
+        <!-- Doodle 2: Ramita con hojitas y destello en la esquina inferior izquierda del marco -->
+        <svg class="hp-portrait-doodle d-branch" viewBox="0 0 80 70" fill="none" aria-hidden="true">
+          <path d="M14 58C26 42 42 28 64 14" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+          <path d="M28 43C20 41 16 35 20 30C25 27 30 33 28 43ZM42 30C34 28 31 22 35 17C40 14 44 20 42 30ZM36 37C44 39 49 45 45 50C40 53 35 47 36 37ZM50 24C58 26 63 32 59 37C54 40 49 34 50 24Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M66 42L67.5 47L72.5 48.5L67.5 50L66 55L64.5 50L59.5 48.5L64.5 47L66 42Z" fill="currentColor"/>
+        </svg>
+
         <div class="hp-portrait-frame">
           <img src="assets/portrait-250x400.jpg" alt="Retrato 250x400">
           <span class="hp-portrait-tag">250 × 400</span>
