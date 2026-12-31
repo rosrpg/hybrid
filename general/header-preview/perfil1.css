@@ -228,6 +228,20 @@
    04. FRASE + STATS
    ================================ */
 
+.hp-compact-stats {
+  min-width: 0;
+  min-height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 18px;
+  border-radius: 16px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+}
+
 .hp-intro-strip {
   display: grid;
   grid-template-columns: minmax(0,1fr) auto;
@@ -1136,10 +1150,6 @@
 
   .hp-field.span-2 {
     grid-column: auto;
-  }
-
-  .hp-counters-pair {
-    justify-content: space-between;
   }
 
   .hp-register-header {
