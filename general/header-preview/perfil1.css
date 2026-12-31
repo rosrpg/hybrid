@@ -134,6 +134,7 @@
 
 .hp-dual-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
@@ -200,10 +201,11 @@
 /* Nombre del personaje */
 
 .hp-dual-header h1 {
-  flex: 1;
+  flex: none;
   min-width: 0;
+  width: 100%;
   margin: 0;
-  text-align: right;
+  text-align: center;
   font: italic 600 clamp(28px,3.8vw,44px)/1.1
     'Playfair Display', serif;
   color: var(--text);
@@ -213,6 +215,7 @@
 .hp-rank-badge {
   flex: none;
   display: inline-block;
+  margin: 0 auto;
   padding: 5px 15px;
   border-radius: 999px;
   background: var(--accent);
@@ -222,7 +225,6 @@
   letter-spacing: 1.4px;
   box-shadow: 0 4px 14px var(--accent-glow);
 }
-
 
 /* ==================================
    04. FRASE + STATS
