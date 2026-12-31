@@ -469,10 +469,10 @@
 
 .hp-item-slot {
   flex: none;
-  width: 44px;
-  height: 44px;
+  width: 60px;
+  height: 60px;
 
-  border-radius: 50%;
+  border-radius: 18px;
   background: var(--panel);
   border: 1px solid var(--line);
 
@@ -480,8 +480,8 @@
 
   display: grid;
   place-items: center;
-  font-size: 18px;
 
+  font-size: 24px;
   transition: .25s ease;
 }
 
@@ -490,7 +490,7 @@
 }
 
 .hp-item-slot:hover {
-  transform: translateY(-2px) scale(1.06);
+  transform: translateY(-3px) scale(1.05);
   border-color: var(--accent);
 }
 
