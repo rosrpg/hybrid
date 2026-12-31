@@ -1,0 +1,521 @@
+/* =========================================
+   TELÉFONO DE PERSONAJE (FORO)
+========================================= */
+
+.rp-phone-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 25px 10px;
+  font-family: var(--body, 'DM Sans', sans-serif);
+}
+
+.rp-phone {
+  width: 330px;
+  height: 660px;
+  border-radius: 44px;
+  padding: 12px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 45px var(--shadow), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: var(--text);
+  transition: background 0.35s ease;
+}
+
+/* Fondos intercambiables */
+.rp-phone[data-wallpaper="nebula"] {
+  background: linear-gradient(155deg, rgba(28, 22, 54, 0.92), rgba(75, 42, 88, 0.88));
+}
+.rp-phone[data-wallpaper="rose"] {
+  background: linear-gradient(155deg, rgba(64, 28, 52, 0.92), rgba(30, 26, 52, 0.92));
+}
+.rp-phone[data-wallpaper="midnight"] {
+  background: linear-gradient(155deg, #0d0c18, #1a1b32);
+}
+
+/* Adaptación automática al tema claro */
+html[data-theme=light] .rp-phone[data-wallpaper="default"] {
+  background: linear-gradient(165deg, rgba(246, 236, 240, 0.92), rgba(224, 206, 228, 0.92));
+}
+
+/* Notch y Barra Superior */
+.rp-notch {
+  width: 105px;
+  height: 22px;
+  background: #0c0b16;
+  border-radius: 20px;
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+}
+
+.rp-status {
+  height: 36px;
+  padding: 8px 18px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: var(--muted);
+  z-index: 10;
+}
+
+/* Vistas */
+.rp-view {
+  flex: 1;
+  display: none;
+  flex-direction: column;
+  padding: 14px 16px 8px;
+  overflow: hidden;
+  animation: rpFade 0.25s ease;
+}
+
+.rp-view.active {
+  display: flex;
+}
+
+@keyframes rpFade {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* 1. LOCKSCREEN */
+.rp-lock {
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding-top: 24px;
+}
+
+.rp-lock-time {
+  font: 700 56px/0.95 var(--display, 'Space Grotesk', sans-serif);
+  color: var(--accent);
+  text-shadow: 0 0 18px var(--accent-glow);
+  letter-spacing: -2px;
+}
+
+.rp-lock-date {
+  margin-top: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.rp-notif {
+  margin-top: 16px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  text-align: left;
+}
+
+.rp-notif small {
+  display: block;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+
+.rp-notif p {
+  margin: 0;
+  font-size: 10.5px;
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.rp-lock-art {
+  width: 100%;
+  height: 220px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  margin: 10px 0;
+}
+
+.rp-lock-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rp-unlock-btn {
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  border: none;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 0 15px var(--accent-glow);
+  transition: transform 0.2s;
+}
+
+.rp-unlock-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* 2. HOME (ESTILO WIDGETS DE TU IMAGEN) */
+.rp-home {
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.rp-search-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.rp-grid-top, .rp-grid-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.rp-apps-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 8px;
+}
+
+.rp-apps-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.rp-apps-1x2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.rp-app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.2s;
+}
+
+.rp-app:hover {
+  transform: translateY(-2px);
+}
+
+.rp-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--bg);
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  box-shadow: 0 4px 12px var(--shadow);
+  transition: 0.2s;
+}
+
+.rp-app:hover .rp-icon {
+  background: var(--accent2);
+  box-shadow: 0 0 14px var(--accent-glow);
+}
+
+.rp-app span {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--text);
+  text-align: center;
+}
+
+/* Widgets */
+.rp-widget-img {
+  width: 100%;
+  height: 122px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: 0 6px 16px var(--shadow);
+}
+
+.rp-widget-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rp-widget-quote {
+  padding: 12px;
+  border-radius: 18px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 92px;
+}
+
+.rp-widget-quote em {
+  font: italic 600 12px/1.3 'Playfair Display', serif;
+  color: var(--accent);
+  text-shadow: 0 0 10px var(--accent-glow);
+}
+
+/* Dock Inferior */
+.rp-dock {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 24px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+}
+
+.rp-dock-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--bg);
+  border: none;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.rp-dock-btn:hover {
+  transform: scale(1.1);
+  background: var(--accent2);
+}
+
+/* SUB-APPS */
+.rp-app-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+}
+
+.rp-back, .rp-new-chat {
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  color: var(--accent);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.rp-scroll {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-right: 4px;
+}
+
+/* Chats */
+.rp-chat-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px;
+  border-radius: 14px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+}
+
+.rp-chat-item img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--accent);
+}
+
+.rp-chat-item b {
+  display: block;
+  font-size: 11px;
+}
+
+.rp-chat-item p {
+  margin: 2px 0 0;
+  font-size: 9.5px;
+  color: var(--muted);
+}
+
+.rp-chat-item small {
+  margin-left: auto;
+  font-size: 8px;
+  color: var(--accent);
+}
+
+/* Notas */
+.rp-note-card, .rp-contact-card {
+  padding: 11px;
+  border-radius: 14px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+}
+
+.rp-note-card small, .rp-contact-card small {
+  display: block;
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.rp-note-card p, .rp-contact-card p {
+  margin: 0;
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+
+/* Galería */
+.rp-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.rp-gallery-grid img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+/* Música */
+.rp-music-player {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.rp-music-player img {
+  width: 150px;
+  height: 150px;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 2px solid var(--accent);
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
+.rp-music-player h4 {
+  margin: 6px 0 0;
+  font: 600 16px 'Playfair Display', serif;
+}
+
+.rp-music-player small {
+  color: var(--accent);
+  font-size: 10px;
+}
+
+.rp-progress {
+  width: 80%;
+  height: 4px;
+  background: var(--panel2);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 8px 0;
+}
+
+.rp-progress span {
+  display: block;
+  width: 45%;
+  height: 100%;
+  background: var(--accent);
+}
+
+.rp-music-controls {
+  font-size: 18px;
+  letter-spacing: 12px;
+  color: var(--accent);
+}
+
+/* Ajustes Fondos */
+.rp-wall-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.rp-wall-btn {
+  padding: 18px 10px;
+  border-radius: 14px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rp-wall-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Barra Home Inferior */
+.rp-home-bar {
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.rp-home-bar span {
+  width: 100px;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--muted);
+  opacity: 0.5;
+}
