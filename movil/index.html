@@ -1,4 +1,83 @@
-<div class="rp-phone-wrapper">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teléfono de Personaje - Preview</title>
+  
+  <!-- Fuentes de tu foro -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <!-- Variables de tus temas (Oscuro por defecto / Claro con data-theme="light") -->
+  <style>
+    :root {
+      --bg: #0c0b16;
+      --panel: rgba(23, 24, 48, 0.62);
+      --panel2: rgba(36, 35, 68, 0.55);
+      --text: #f7ece4;
+      --muted: #9e99bd;
+      --line: rgba(244, 114, 162, 0.22);
+      --accent: #f472a2;
+      --accent2: #9db4ff;
+      --accent-glow: rgba(244, 114, 162, 0.45);
+      --shadow: rgba(5, 4, 14, 0.55);
+      --display: 'Space Grotesk', sans-serif;
+      --body: 'DM Sans', sans-serif;
+    }
+
+    html[data-theme="light"] {
+      --bg: #cbb7d4;
+      --panel: rgba(235, 222, 236, 0.58);
+      --panel2: rgba(214, 194, 222, 0.52);
+      --text: #3a2f45;
+      --muted: #675875;
+      --line: rgba(250, 240, 245, 0.42);
+      --accent: #9b6b8e;
+      --accent2: #758eb0;
+      --shadow: rgba(68, 48, 82, 0.14);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.3s ease;
+    }
+
+    /* Botón temporal para probar modo claro/oscuro en GitHub Pages */
+    .preview-theme-btn {
+      margin-top: 15px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      color: var(--text);
+      font-family: var(--body);
+      font-size: 11px;
+      cursor: pointer;
+    }
+  </style>
+
+  <!-- Tu archivo CSS en el mismo repositorio -->
+  <link rel="stylesheet" href="skin1.css">
+  <link rel="stylesheet" href="phone.css">
+</head>
+<body>
+
+  <!-- Botón de prueba de tema (solo para tu preview en GitHub) -->
+  <button class="preview-theme-btn" onclick="document.documentElement.toggleAttribute('data-theme') ? document.documentElement.setAttribute('data-theme', 'light') : document.documentElement.removeAttribute('data-theme')">
+    🌓 Claro / Oscuro
+  </button>
+
+  <!-- AQUÍ PEGAS EL CÓDIGO HTML DEL TELÉFONO (<div class="rp-phone-wrapper">...</div>) -->
+  <div class="rp-phone-wrapper">
   <div class="rp-phone" data-wallpaper="default">
     <div class="rp-notch"></div>
     
@@ -224,3 +303,7 @@
   </div>
 </div>
 
+  <!-- Tu archivo JS en el mismo repositorio -->
+  <script src="phone.js"></script>
+</body>
+</html>
