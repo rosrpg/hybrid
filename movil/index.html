@@ -1,0 +1,226 @@
+<div class="rp-phone-wrapper">
+  <div class="rp-phone" data-wallpaper="default">
+    <div class="rp-notch"></div>
+    
+    <!-- Barra de estado -->
+    <div class="rp-status">
+      <span class="rp-clock">09:00</span>
+      <span>5G • 100%</span>
+    </div>
+
+    <!-- 1. PANTALLA DE BLOQUEO -->
+    <div class="rp-view rp-lock active" data-view="lock">
+      <div class="rp-lock-top">
+        <div class="rp-lock-time rp-clock">09:00</div>
+        <div class="rp-lock-date">Viernes, 16 de Junio • Seúl</div>
+        
+        <!-- Notificación flotante -->
+        <div class="rp-notif">
+          <small>ESTADO ACTUAL</small>
+          <p>Pensando en si salir a caminar bajo la lluvia o quedarme en casa...</p>
+        </div>
+      </div>
+
+      <!-- Imagen inferior estilo ilustración/personaje -->
+      <div class="rp-lock-art">
+        <img src="https://placeholder.com" alt="Lockscreen">
+      </div>
+
+      <button type="button" class="rp-unlock-btn" data-go="home">Tocar para desbloquear</button>
+    </div>
+
+    <!-- 2. PANTALLA DE INICIO (ESTILO WIDGETS) -->
+    <div class="rp-view rp-home" data-view="home">
+      <!-- Barra buscador -->
+      <div class="rp-search-bar">
+        <span>@usuario_pj</span>
+        <span>🔍</span>
+      </div>
+
+      <!-- Bloque 1: 4 Apps + Widget Imagen -->
+      <div class="rp-grid-top">
+        <div class="rp-apps-2x2">
+          <button type="button" class="rp-app" data-go="notes">
+            <div class="rp-icon">📝</div>
+            <span>Notas</span>
+          </button>
+          <button type="button" class="rp-app" data-go="gallery">
+            <div class="rp-icon">🖼️</div>
+            <span>Galería</span>
+          </button>
+          <button type="button" class="rp-app" data-go="music">
+            <div class="rp-icon">🎵</div>
+            <span>Música</span>
+          </button>
+          <button type="button" class="rp-app" data-go="settings">
+            <div class="rp-icon">⚙️</div>
+            <span>Tema</span>
+          </button>
+        </div>
+
+        <div class="rp-widget-img">
+          <img src="https://placeholder.com" alt="Widget">
+        </div>
+      </div>
+
+      <!-- Bloque 2: Enlaces directos al foro -->
+      <div class="rp-apps-row">
+        <a href="LINK_EXPEDIENTE" target="_blank" class="rp-app">
+          <div class="rp-icon">🪪</div>
+          <span>Perfil</span>
+        </a>
+        <a href="LINK_BAUL" target="_blank" class="rp-app">
+          <div class="rp-icon">📦</div>
+          <span>Baúl</span>
+        </a>
+        <a href="LINK_CRONOLOGIA" target="_blank" class="rp-app">
+          <div class="rp-icon">⏳</div>
+          <span>Crono</span>
+        </a>
+        <a href="LINK_RED_SOCIAL" target="_blank" class="rp-app">
+          <div class="rp-icon">🌐</div>
+          <span>Social</span>
+        </a>
+      </div>
+
+      <!-- Bloque 3: Widget Frase + 2 Apps -->
+      <div class="rp-grid-bottom">
+        <div class="rp-widget-quote">
+          <em>"Todo es parte del proceso, incluso perderse en la oscuridad."</em>
+        </div>
+
+        <div class="rp-apps-1x2">
+          <a href="LINK_ABRIR_CHAT" target="_blank" class="rp-app">
+            <div class="rp-icon">💌</div>
+            <span>MP / Chat</span>
+          </a>
+          <button type="button" class="rp-app" data-go="contacts">
+            <div class="rp-icon">👥</div>
+            <span>Contactos</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dock Inferior -->
+      <div class="rp-dock">
+        <a href="LINK_ABRIR_CHAT" target="_blank" class="rp-dock-btn" title="Iniciar chat">📞</a>
+        <button type="button" class="rp-dock-btn" data-go="contacts" title="Contactos">👤</button>
+        <button type="button" class="rp-dock-btn" data-go="messages" title="Chats guardados">💬</button>
+        <button type="button" class="rp-dock-btn" data-go="notes" title="Notas">📓</button>
+        <button type="button" class="rp-dock-btn" data-go="lock" title="Bloquear">🔒</button>
+      </div>
+    </div>
+
+    <!-- 3. APP: MENSAJES / CHATS DESTACADOS -->
+    <div class="rp-view rp-subapp" data-view="messages">
+      <div class="rp-app-head">
+        <button type="button" class="rp-back" data-go="home">‹ Inicio</button>
+        <b>Mensajes</b>
+        <a href="LINK_ABRIR_CHAT" target="_blank" class="rp-new-chat">+ Chat</a>
+      </div>
+      <div class="rp-scroll">
+        <div class="rp-chat-item">
+          <img src="https://placeholder.com" alt="Avatar">
+          <div>
+            <b>Nombre Contacto 1</b>
+            <p>¿Nos vemos esta noche en Hongdae?</p>
+          </div>
+          <small>21:40</small>
+        </div>
+        <div class="rp-chat-item">
+          <img src="https://placeholder.com" alt="Avatar">
+          <div>
+            <b>Nombre Contacto 2</b>
+            <p>No olvides lo que hablamos ayer...</p>
+          </div>
+          <small>Ayer</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. APP: NOTAS / DIARIO -->
+    <div class="rp-view rp-subapp" data-view="notes">
+      <div class="rp-app-head">
+        <button type="button" class="rp-back" data-go="home">‹ Inicio</button>
+        <b>Notas & Secretos</b>
+        <span></span>
+      </div>
+      <div class="rp-scroll rp-notes-list">
+        <div class="rp-note-card">
+          <small>01 • RECORDATORIO</small>
+          <p>Comprar comida para el gato y pasar por la farmacia antes de las 8.</p>
+        </div>
+        <div class="rp-note-card">
+          <small>02 • PENSAMIENTOS</small>
+          <p>A veces siento que ocultar lo que soy cansa más que enfrentar las consecuencias.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. APP: GALERÍA / MOODBOARD -->
+    <div class="rp-view rp-subapp" data-view="gallery">
+      <div class="rp-app-head">
+        <button type="button" class="rp-back" data-go="home">‹ Inicio</button>
+        <b>Galería</b>
+        <span></span>
+      </div>
+      <div class="rp-scroll rp-gallery-grid">
+        <img src="https://placeholder.com" alt="Foto 1">
+        <img src="https://placeholder.com" alt="Foto 2">
+        <img src="https://placeholder.com" alt="Foto 3">
+        <img src="https://placeholder.com" alt="Foto 4">
+      </div>
+    </div>
+
+    <!-- 6. APP: MÚSICA -->
+    <div class="rp-view rp-subapp" data-view="music">
+      <div class="rp-app-head">
+        <button type="button" class="rp-back" data-go="home">‹ Inicio</button>
+        <b>Playlist</b>
+        <span></span>
+      </div>
+      <div class="rp-music-player">
+        <img src="https://placeholder.com" alt="Cover">
+        <h4>Nombre de la Canción</h4>
+        <small>Artista / Banda</small>
+        <div class="rp-progress"><span></span></div>
+        <div class="rp-music-controls">⏮ ⏯ ⏭</div>
+      </div>
+    </div>
+
+    <!-- 7. APP: CONTACTOS -->
+    <div class="rp-view rp-subapp" data-view="contacts">
+      <div class="rp-app-head">
+        <button type="button" class="rp-back" data-go="home">‹ Inicio</button>
+        <b>Contactos</b>
+        <span></span>
+      </div>
+      <div class="rp-scroll">
+        <div class="rp-contact-card">
+          <b>Nombre del Personaje</b>
+          <small>Relación (Ej. Mejor amigo / Rival)</small>
+          <p>"Apodo en el teléfono"</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. APP: CAMBIAR FONDO -->
+    <div class="rp-view rp-subapp" data-view="settings">
+      <div class="rp-app-head">
+        <button type="button" class="rp-back" data-go="home">‹ Inicio</button>
+        <b>Fondos</b>
+        <span></span>
+      </div>
+      <div class="rp-wall-grid">
+        <button type="button" class="rp-wall-btn" data-set-wall="default">Predeterminado</button>
+        <button type="button" class="rp-wall-btn" data-set-wall="nebula">Nebulosa</button>
+        <button type="button" class="rp-wall-btn" data-set-wall="rose">Rosa Cristal</button>
+        <button type="button" class="rp-wall-btn" data-set-wall="midnight">Medianoche</button>
+      </div>
+    </div>
+
+    <!-- Barra Home inferior -->
+    <div class="rp-home-bar" data-go="home" title="Inicio"><span></span></div>
+  </div>
+</div>
+
