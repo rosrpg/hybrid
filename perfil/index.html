@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HYBRID — perfil</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="skin1.css">
+<link rel="stylesheet" href="perfil1.css">
+</head>
+<body>
+<div class="topline">stay wild, stay weird <span>✳</span></div>
+<header class="masthead">
+  <div class="photo left"></div><div class="photo right"></div><div class="shade"></div>
+  <div class="mast-copy"><small>YOU LEARN TO LIVE LIKE AN ANIMAL</small><a class="logo" href="index.html">HYBRID<span>.</span></a><p>in the jungle where we play</p></div>
+  <div class="mast-foot"><span>COMUNIDAD<b>·</b> SEMI-PRIVADA</span><span>COZY / DARK FANTASY</span></div>
+  <label class="mast-index">SEOUL, SOUTH KOREA</label>
+</header>
+<div class="nav-shell">
+  <nav class="nav">
+    <a href="index.html">⌂　HOME</a><a href="memberlist.html">MIEMBROS</a><a href="grupos.html">GRUPOS</a><a class="active" href="#">PERFIL</a><a href="#">MENSAJES <sup>2</sup></a><a href="#">LOGOUT</a>
+    <div class="nav-tools"><button id="themeToggle" type="button" title="Cambiar tema" aria-label="Cambiar tema">☾</button><button id="searchToggle" type="button" title="Buscar">⌕</button><button id="weatherToggle" type="button" title="Consultar el clima" aria-expanded="false">🌡</button></div>
+  </nav>
+  <section class="weather-popup" id="weatherPopup" hidden>
+    <div class="weather-popup-heading"><button id="closeWeather" aria-label="Cerrar">×</button></div>
+    <div class="welcome-copy"><span class="eyebrow">✳　KNOW WHERE YOU ARE?</span><h2>You're in the<br><em>JUNGLE</em>, baby.</h2></div>
+    <div class="weather-compact"><div class="weather-top"><span>SEOUL, SOUTH KOREA</span><span>37° 33′ N</span></div><div class="weather-main"><div class="weather-icon">☾</div><div><strong>−2°</strong><span>PARTLY CLOUDY</span></div></div><div class="weather-bottom"><span>FEELS LIKE −5°</span><span>WINTER / 21:40 KST</span></div><small>UPDATE AS YOU LIKE</small></div><i class="decor-star">✧</i>
+  </section>
+</div>
+<section class="search-panel" id="searchPanel" hidden>
+  <div class="search-heading"><span>FIND YOUR NEXT STORY</span><button id="closeSearch" type="button">×</button></div>
+  <form class="search-fields" id="searchForm"><input id="searchInput" type="search" placeholder="Busca temas, personajes, grupos o palabras clave…"><button type="submit">SEARCH ↗</button></form>
+  <small class="search-note">BUSCADOR DE DEMOSTRACIÓN.</small>
+</section>
+
+<main class="hybrid-profile">
+
+  <div class="hp-shell">
+
+    <!-- Doodles SVG flotantes exteriores -->
+    <svg class="hp-doodle d-paw" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <ellipse cx="32" cy="40" rx="11" ry="8" stroke="currentColor" stroke-width="2.4"/>
+      <circle cx="17" cy="27" r="4.5" stroke="currentColor" stroke-width="2.2"/>
+      <circle cx="26" cy="20" r="4.5" stroke="currentColor" stroke-width="2.2"/>
+      <circle cx="38" cy="20" r="4.5" stroke="currentColor" stroke-width="2.2"/>
+      <circle cx="47" cy="27" r="4.5" stroke="currentColor" stroke-width="2.2"/>
+    </svg>
+
+    <svg class="hp-doodle d-sparkle" viewBox="0 0 70 70" fill="none" aria-hidden="true">
+      <path d="M35 6L39 28L61 32L39 36L35 58L31 36L9 32L31 28L35 6Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+      <circle cx="56" cy="14" r="2.5" fill="currentColor"/>
+    </svg>
+
+    <!-- Pestaña superior central con corona/orejitas SVG -->
+    <div class="hp-top-crest">
+      <svg viewBox="0 0 80 42" fill="none" aria-hidden="true">
+        <path d="M16 34L22 10L36 26C39 25 41 25 44 26L58 10L64 34" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M40 5L41.5 11L47.5 12.5L41.5 14L40 20L38.5 14L32.5 12.5L38.5 11L40 5Z" fill="currentColor"/>
+      </svg>
+    </div>
+
+    <!-- Barra estilo navegador -->
+    <div class="hp-browser-bar">
+      <div class="hp-browser-dots"><span></span><span></span><span></span></div>
+      <div class="hp-browser-url">https://hybrid-rpg.com // dossier-personaje</div>
+      <div class="hp-browser-actions"><span>—</span><span>▢</span><span>✕</span></div>
+    </div>
+
+    <!-- CABECERA: DOS IMÁGENES DE 200x125 + NOMBRE Y RANGO -->
+    <header class="hp-dual-header">
+      <div class="hp-dual-gallery">
+        <figure class="hp-mini-banner">
+          <img src="assets/banner-200x125-1.jpg" alt="Estética 1">
+          <span>200 × 125</span>
+        </figure>
+        <figure class="hp-mini-banner alt">
+          <img src="assets/banner-200x125-2.jpg" alt="Estética 2">
+          <span>200 × 125</span>
+        </figure>
+      </div>
+
+        <h1>Nombre Personaje</h1>
+        <span class="hp-rank-badge"> RANGO / ESPECIE</span>
+    </header>
+
+    <!-- FRANJA INTERMEDIA: FRASE + STATS -->
+    <section class="hp-intro-strip">
+      <div class="hp-quote-box">
+        <p><em>Aquí puedes poner una frase bonita. Puedes usar formato BBCode.</em></p>
+      </div>
+
+    <!-- Estadísticas -->
+    <div class="hp-intro-stats">
+    <div class="hp-mini-stat">
+    <i class="sf sf-coin-o"></i>
+    <div>
+      <small>WONS</small>
+      <strong>115</strong>
+    </div>
+    </div>
+
+    <div class="hp-mini-stat">
+    <i class="sf sf-edit-o"></i>
+    <div>
+      <small>MENSAJES</small>
+      <strong>44</strong>
+    </div>
+    </div>
+
+  </div>
+  </section>
+
+    <!-- CUERPO PRINCIPAL DE 2 COLUMNAS (Datos + Retrato 250x400) -->
+    <div class="hp-main-grid">
+
+    <!-- COLUMNA 1: ÚLTIMA CONEXIÓN + 8 CAMPOS + (PREMIOS | BOTONES) -->
+    <section class="hp-register-col">
+      
+<!-- Última conexión -->
+<div class="hp-register-header">
+<div class="hp-top-connection">
+<i class="sf sf-clock-o"></i>
+<span>Última conexión: <b>Hoy a las 21:09</b> · <a href="#">Ver temas del personaje ↗</a></span>
+</div>
+</div>
+
+<div class="hp-fields-grid">
+<div class="hp-field">
+<label><i class="sf sf-hourglass-o"></i> EDAD</label>
+<span>24 años</span>
+</div>
+
+<div class="hp-field">
+<label><i class="sf sf-globe-o"></i> NACIONALIDAD</label>
+<span>Surcoreana</span>
+</div>
+
+<div class="hp-field">
+<label><i class="sf sf-briefcase-o"></i> OCUPACIÓN</label>
+<span>Botánico / Rastreador</span>
+</div>
+
+<div class="hp-field">
+<label><i class="sf sf-heart-o"></i> ORIENTACIÓN SEXUAL</label>
+<span>Bisexual</span>
+</div>
+
+<div class="hp-field">
+<label><i class="sf sf-tag-o"></i> ORIENTACIÓN ROMÁNTICA</label>
+<span>Aromático</span>
+</div>
+
+<div class="hp-field">
+<label><i class="sf sf-sparkles-o"></i> GENERO</label>
+<span>F/M/No binario</span>
+</div>
+
+<div class="hp-field span-2">
+<label><i class="sf sf-warning-o"></i> TRIGGER WARNING</label>
+<span>No tiene.</span>
+</div>
+
+<div class="hp-field">
+<label><i class="sf sf-users-o"></i> DISPONIBILIDAD</label>
+<span>3 / 5 tramas</span>
+</div>
+</div>
+
+    <!-- FILA DIVIDIDA: PREMIOS + WONS/MENSAJES/BOTONES -->
+    <div class="hp-mid-split">
+
+<!-- PREMIOS -->
+<div class="hp-collection-box hp-medals-box">
+<span class="hp-box-pill">PREMIOS</span>
+<div class="hp-items-scroll">
+<div class="hp-item-slot" title="Pionero del Santuario"><i class="sf sf-trophy-o"></i></div>
+<div class="hp-item-slot" title="Evento Luna Roja"><i class="sf sf-moon-o"></i></div>
+<div class="hp-item-slot" title="Pluma de Oro"><i class="sf sf-feather-o"></i></div>
+</div>
+</div>
+
+<!-- 6 BOTONES -->
+<div class="hp-compact-stats">
+<nav class="hp-inline-actions" aria-label="Acciones del perfil">
+<a href="#hp-dossier" title="Ir a Ficha"><i class="th th-folder-o"></i></a>
+<a href="#" title="Relaciones"><i class="sf sf-heart-o"></i></a>
+<a href="#" title="Cronología"><i class="sf sf-book-o"></i></a>
+<a href="#" title="Baúl"><i class="sf sf-star-o"></i></a>
+<a href="#" title="Buscar temas"><i class="sf sf-search-o"></i></a>
+<a href="#" title="Enviar MP"><i class="sf sf-mail-o"></i></a>
+</nav>
+</div>
+
+</div>
+</section>
+
+      <!-- COLUMNA 2: RETRATO VERTICAL (250x400) + DOODLES SVG -->
+      <aside class="hp-portrait-col">
+        <!-- Doodle 1: Mariposa lunar / polilla flotando a la izquierda del retrato -->
+        <svg class="hp-portrait-doodle d-moth" viewBox="0 0 76 64" fill="none" aria-hidden="true">
+          <path d="M38 22V48M35 20C32 14 27 11 23 12M41 20C44 14 49 11 53 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M36 27C25 18 10 20 12 31C13 38 24 40 35 36M40 27C51 18 66 20 64 31C63 38 52 40 41 36" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M35 38C25 40 18 47 23 53C27 57 34 52 37 45M41 38C51 40 58 47 53 53C49 57 42 52 39 45" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="22" cy="29" r="2" fill="currentColor"/>
+          <circle cx="54" cy="29" r="2" fill="currentColor"/>
+        </svg>
+
+        <!-- Doodle 2: Ramita con hojitas y destello en la esquina inferior izquierda del marco -->
+        <svg class="hp-portrait-doodle d-branch" viewBox="0 0 80 70" fill="none" aria-hidden="true">
+          <path d="M14 58C26 42 42 28 64 14" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+          <path d="M28 43C20 41 16 35 20 30C25 27 30 33 28 43ZM42 30C34 28 31 22 35 17C40 14 44 20 42 30ZM36 37C44 39 49 45 45 50C40 53 35 47 36 37ZM50 24C58 26 63 32 59 37C54 40 49 34 50 24Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M66 42L67.5 47L72.5 48.5L67.5 50L66 55L64.5 50L59.5 48.5L64.5 47L66 42Z" fill="currentColor"/>
+        </svg>
+
+        <div class="hp-portrait-frame">
+          <img src="assets/portrait-250x400.jpg" alt="Retrato 250x400">
+          <span class="hp-portrait-tag">250 × 400</span>
+        </div>
+      </aside>
+
+    </div>
+
+    <!-- ==================================================
+         FICHA DE PERSONAJE (Historia + Extras)
+         ================================================ -->
+    <section class="hp-dossier-section" id="hp-dossier">
+
+      <div class="hp-dossier-head">
+        <div>
+          <span class="hp-eyebrow">✳ ARCHIVO BIOGRÁFICO &amp; NATURALEZA</span>
+          <h3>Ficha del <em>personaje</em></h3>
+        </div>
+
+        <!-- SVG silueta de cola/espíritu animal decorativa -->
+        <svg class="hp-dossier-svg" viewBox="0 0 110 44" fill="none" aria-hidden="true">
+          <path d="M8 34C24 10 46 36 68 14C80 4 94 10 100 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M90 12L100 24L86 28" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="12" r="2" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <div class="hp-dossier-grid">
+
+  <!-- Bloque 1: Historia (Ahora ocupa todo el ancho amarillo) -->
+  <article class="hp-dossier-card hp-story-card">
+    <div class="hp-card-label">
+      <i class="sf sf-book-o"></i>
+      <span>HISTORIA &amp; TRASFONDO</span>
+    </div>
+    <div class="hp-scroll-text">
+      <p>
+        Escribe aquí la historia completa de tu personaje: sus orígenes, cómo creció entre humanos o en su manada, los sucesos que marcaron su carácter y qué lo llevó hasta su situación actual.
+      </p>
+      <p>
+        Este contenedor tiene desplazamiento interno (scroll) para que puedas escribir todo lo que necesites sin deformar la estructura del perfil.
+      </p>
+    </div>
+  </article>
+
+  <!-- Bloque 2: Datos Extras + Forma Animal unidos en la columna derecha -->
+  <article class="hp-dossier-card hp-extras-card">
+    <div class="hp-card-label">
+      <i class="sf sf-star-o"></i>
+      <span>DATOS EXTRAS &amp; NATURALEZA</span>
+    </div>
+
+    <div class="hp-animal-tags">
+      <span><b>ESPECIE:</b> Zorro / Serpiente / Ave</span>
+      <span><b>TAMAÑO:</b> Mediano (1.15m)</span>
+    </div>
+
+    <div class="hp-scroll-text">
+      <ul class="hp-extras-list">
+        <li><b>Rasgos visibles:</b> Conserva el color de ojos característico, marcas sutiles o garras retráctiles.</li>
+        <li><b>Instintos:</b> Olfato y oído desarrollados, agilidad nocturna. <i>(Si es 100% humano, indicar "No aplica").</i></li>
+        <li><b>Personalidad:</b> Reservado al principio, leal con su círculo cercano y muy observador.</li>
+        <li><b>Gustos:</b> Las noches lluviosas, el té amargo, los lugares altos y el silencio del bosque.</li>
+        <li><b>Disgustos:</b> Los ruidos estridentes, las multitudes y los espacios cerrados.</li>
+        <li><b>Curiosidad:</b> Emite un sonido grave involuntario cuando está completamente relajado.</li>
+      </ul>
+    </div>
+  </article>
+
+</div>
+</section>
+
+    <!-- Fila inferior: Pareja + Inventario -->
+    <footer class="hp-bottom-grid">
+
+  <!-- Bloque Pareja con enlace  -->
+  <a href="#" class="hp-partner-box" title="Ver perfil de la pareja">
+    <div class="hp-partner-ava">
+      <img src="assets/partner-avatar.jpg" alt="Pareja">
+      <span class="hp-heart-badge">♥</span>
+    </div>
+    <div class="hp-partner-info">
+      <small>VÍNCULO / PAREJA</small>
+      <b>Nombre Pareja</b>
+      <span>Tipo de relación · Ver perfil ↗</span>
+    </div>
+  </a>
+
+      <!-- Inventario -->
+<div class="hp-collection-box">
+<span class="hp-box-pill">INVENTARIO</span>
+<div class="hp-items-scroll">
+<div class="hp-item-slot" title="Amuleto del Bosque"><i class="sf sf-leaf-o"></i></div>
+<div class="hp-item-slot" title="Poción de Niebla"><i class="sf sf-flask-o"></i></div>
+<div class="hp-item-slot" title="Brújula Antigua"><i class="sf sf-compass-o"></i></div>
+<div class="hp-item-slot" title="Llave del Archivo"><i class="sf sf-key-o"></i></div>
+</div>
+</div>
+
+      <!-- Registro + Doodles -->
+      <div class="hp-regdate-box">
+<!-- SVG Doodle de espíritu animal / estrellitas -->
+<svg class="hp-regdate-svg" viewBox="0 0 90 64" fill="none" aria-hidden="true">
+<path d="M22 44C20 32 25 22 35 20L32 9L44 17C48 16 52 16 56 17L68 9L65 20C75 22 80 32 78 44" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 31C42 29 45 29 47 31M53 31C55 29 58 29 60 31" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<path d="M14 16L15.5 21L20.5 22.5L15.5 24L14 29L12.5 24L7.5 22.5L12.5 21L14 16Z" fill="currentColor"/>
+<circle cx="80" cy="14" r="2.2" fill="currentColor"/>
+</svg>
+
+<div class="hp-regdate-copy">
+<small>MIEMBRO DESDE</small>
+<b>18 de Agosto, 2026</b>
+</div>
+</div>
+
+</footer>
+
+  </div>
+
+</main>
+
+<footer class="page-footer"><span>STAY CURIOUS. STAY KIND. <b>HYBRID © 20XX</b></span></footer>
+<script src="skin.js"></script>
+</body>
+</html>
