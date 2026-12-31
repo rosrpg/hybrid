@@ -994,9 +994,9 @@
 }
 
 
-/* =========================================
+/* ==================================
    13. RESPONSIVE — MÓVILES
-   ======================================= */
+   ================================ */
 
 @media (max-width: 650px) {
 
@@ -1051,7 +1051,7 @@
     margin-top: -8px;
   }
 
-  /* Frase y reproductor */
+  /* Frase y stats */
 
   .hp-intro-strip {
     grid-template-columns: 1fr;
@@ -1065,6 +1065,19 @@
     border-left: 0;
     border-top: 1px solid var(--line);
   }
+
+  .hp-intro-stats {
+  justify-content: center;
+  border-left: 0;
+  border-top: 1px solid var(--line);
+  padding: 14px 0 0;
+  gap: 35px;
+}
+
+  .hp-inline-actions {
+  grid-template-columns: repeat(3, 46px);
+  justify-content: center;
+}
 
   /* Cuerpo */
 
