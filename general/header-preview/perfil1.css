@@ -1059,25 +1059,18 @@
     text-align: center;
   }
 
-  .hp-player-box {
-    align-items: center;
-    padding: 10px 0 0;
+  .hp-intro-stats {
+    justify-content: center;
     border-left: 0;
     border-top: 1px solid var(--line);
+    padding: 14px 0 0;
+    gap: 35px;
   }
 
-  .hp-intro-stats {
-  justify-content: center;
-  border-left: 0;
-  border-top: 1px solid var(--line);
-  padding: 14px 0 0;
-  gap: 35px;
-}
-
   .hp-inline-actions {
-  grid-template-columns: repeat(3, 46px);
-  justify-content: center;
-}
+    grid-template-columns: repeat(3, 46px);
+    justify-content: center;
+  }
 
   /* Cuerpo */
 
@@ -1168,11 +1161,6 @@
 
   .hp-counters-pair {
     justify-content: space-between;
-  }
-
-  .hp-inline-actions {
-    flex-wrap: wrap;
-    justify-content: center;
   }
 
   .hp-register-header {
