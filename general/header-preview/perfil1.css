@@ -1,4 +1,4 @@
-/* =================================
+/* ===============================
    PERFIL DE PERSONAJE
    Estructura general
    ============================== */
@@ -29,7 +29,7 @@
 }
 
 
-/* =======================================
+/* =====================================
    01. DECORACIONES EXTERIORES
    ================================== */
 
@@ -224,9 +224,9 @@
 }
 
 
-/* =======================================
-   04. FRASE + REPRODUCTOR
-   ================================== */
+/* ==================================
+   04. FRASE + STATS
+   ================================ */
 
 .hp-intro-strip {
   display: grid;
@@ -245,62 +245,54 @@
   color: var(--text);
 }
 
-/* Reproductor */
+/* Estadísticas */
 
-.hp-player-box {
+.hp-intro-stats {
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 7px;
-  padding-left: 16px;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 28px;
+  padding-left: 20px;
   border-left: 1px solid var(--line);
 }
 
-.hp-player-wave {
+.hp-intro-stats .hp-mini-stat {
   display: flex;
   align-items: center;
-  gap: 6px;
-  font-size: 8px;
-  font-weight: 600;
+  gap: 10px;
+}
+
+.hp-intro-stats .hp-mini-stat i {
+  width: 42px;
+  height: 42px;
+  flex: none;
+  border-radius: 13px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+}
+
+.hp-intro-stats .hp-mini-stat small {
+  display: block;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
   color: var(--muted);
 }
 
-.hp-player-wave i {
-  color: var(--accent);
-  font-size: 13px;
-}
-
-.hp-player-controls {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
-
-.hp-player-controls button {
-  width: 25px;
-  height: 25px;
-  border-radius: 50%;
-  border: 1px solid var(--line);
-  background: var(--panel);
+.hp-intro-stats .hp-mini-stat strong {
+  display: block;
+  font: 700 20px/1.1 var(--display);
   color: var(--text);
-  font-size: 10px;
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-  transition: .2s ease;
-}
-
-.hp-player-controls button:hover,
-.hp-player-controls .hp-play-btn {
-  background: var(--accent);
-  color: var(--bg);
-  border-color: var(--accent);
 }
 
 
-/* ==========================================================
+/* ===================================
    05. CUERPO PRINCIPAL
-   ========================================================== */
+   ==================================== */
 
 .hp-main-grid {
   display: grid;
