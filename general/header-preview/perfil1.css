@@ -501,12 +501,10 @@
   min-height: 100%;
 
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 10px;
+  align-items: center;
+  justify-content: center;
 
-  padding: 16px 18px;
-
+  padding: 18px;
   border-radius: 16px;
   background: var(--panel2);
   border: 1px solid var(--line);
@@ -558,25 +556,27 @@
 /* Botones */
 
 .hp-inline-actions {
-  display: flex;
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
   align-items: center;
-  justify-content: space-between;
-  gap: 6px;
+  gap: 14px 10px;
 }
 
 .hp-inline-actions a {
-  width: 32px;
-  height: 32px;
-  flex: none;
+  width: 46px;
+  height: 46px;
 
-  border-radius: 11px;
+  border-radius: 14px;
   background: var(--accent);
   color: var(--bg);
 
   display: grid;
   place-items: center;
-  font-size: 14px;
 
+  font-size: 19px;
   transition: .25s ease;
 }
 
@@ -587,8 +587,8 @@
 }
 
 .hp-inline-actions a:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px var(--accent-glow);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 14px var(--accent-glow);
 }
 
 /* ====================================
