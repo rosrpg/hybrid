@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vista Previa - Baúl de Personaje</title>
+  
+  <!-- Fuentes de tu foro -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <!-- Tu archivo CSS en el mismo repositorio -->
+  <link rel="stylesheet" href="skin1.css">
+  <link rel="stylesheet" href="baul.css">
+  </head>
+<body>
+
+<!-- INICIO BAÚL DE PERSONAJE -->
+<!-- El usuario solo cambia la URL dentro de --baul-bg para su fondo -->
+<div class="baul-search-wrap" style="--baul-bg: url('https://unsplash.com');">
+  
+  <!-- Barra superior decorativa estilo navegador -->
+  <div class="baul-topbar">
+    <div class="baul-dots"><span></span><span></span><span></span></div>
+    <div class="baul-url">https://foroactivo.com</div>
+    <span class="baul-tag">ARCHIVE // 01</span>
+  </div>
+
+  <!-- Contenido central -->
+  <div class="baul-center">
+    
+    <!-- Título / Logo del personaje -->
+    <div class="baul-logo">
+      <small>EXPEDIENTE CONFIDENCIAL DE</small>
+      <h2>Nombre <em>Apellido</em></h2>
+    </div>
+
+    <!-- Caja del Buscador -->
+    <div class="baul-box" id="baulBox">
+      <div class="baul-input-row" id="baulTrigger">
+        <i class="sf sf-search"></i>
+        <input type="text" id="baulFilter" placeholder="Buscar en el baúl del personaje..." autocomplete="off">
+        <span class="baul-clear" title="Abrir/Cerrar accesos">▾</span>
+      </div>
+
+      <!-- Lista desplegable de accesos rápidos (Editable por el usuario) -->
+      <div class="baul-dropdown" id="baulDropdown">
+        <div class="baul-drop-head">
+          <span>ACCESOS RÁPIDOS</span>
+          <small>SELECCIONA UN ARCHIVO</small>
+        </div>
+        
+        <ul class="baul-links" id="baulLinks">
+          <!-- El usuario copia y pega estos <li> para agregar más enlaces -->
+          <li>
+            <a href="LINK_AQUI">
+              <i class="sf sf-user"></i>
+              <span><b>Ficha de Personaje</b><small>Datos básicos, historia y psicología</small></span>
+              <em>↗</em>
+            </a>
+          </li>
+          <li>
+            <a href="LINK_AQUI">
+              <i class="sf sf-calendar"></i>
+              <span><b>Cronología</b><small>Temas activos, cerrados y línea temporal</small></span>
+              <em>↗</em>
+            </a>
+          </li>
+          <li>
+            <a href="LINK_AQUI">
+              <i class="sf sf-heart"></i>
+              <span><b>Relaciones</b><small>Vínculos, amigos, enemigos y familia</small></span>
+              <em>↗</em>
+            </a>
+          </li>
+          <li>
+            <a href="LINK_AQUI">
+              <i class="sf sf-folder"></i>
+              <span><b>Inventario & Extras</b><small>Pertenencias, galería y playlist</small></span>
+              <em>↗</em>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Nota rápida / Post-it opcional debajo del buscador -->
+    <div class="baul-note">
+      <b>ESTADO ACTUAL:</b> «Escribe aquí una frase corta, estado de ánimo o nota rápida de tu personaje.»
+    </div>
+
+  </div>
+</div>
+<!-- FIN BAÚL DE PERSONAJE -->
+  <script src="baul.js"></script>
+</body>
+</html>
